@@ -13,93 +13,74 @@ import org.springframework.http.*;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;
 
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Map;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.*;
+import java.util.*;
+import java.util.concurrent.TimeUnit;
 
 @Service
 public class CodeExecutionService {
+
+    private static final String PORTABLE_CPP_HEADERS = """
+        #include <iostream>
+        #include <vector>
+        #include <string>
+        #include <algorithm>
+        #include <unordered_map>
+        #include <unordered_set>
+        #include <map>
+        #include <set>
+        #include <queue>
+        #include <stack>
+        #include <cmath>
+        #include <numeric>
+        #include <climits>
+        using namespace std;
+        """;
 
     private final SheetQuestionRepository sheetQuestionRepository;
     private final AttemptService attemptService;
     private final ErrorHintService errorHintService;
     private final ObjectMapper objectMapper;
     private final RestTemplate restTemplate;
-    private final String pistonUrl;
+    private final String wandboxUrl;
 
     public CodeExecutionService(
         SheetQuestionRepository sheetQuestionRepository,
         AttemptService attemptService,
         ErrorHintService errorHintService,
         ObjectMapper objectMapper,
-        @Value("${app.runner.piston-url:https://emkc.org/api/v2/piston/execute}") String pistonUrl
+        @Value("${app.runner.wandbox-url:https://wandbox.org/api/compile.json}") String wandboxUrl
     ) {
         this.sheetQuestionRepository = sheetQuestionRepository;
         this.attemptService = attemptService;
         this.errorHintService = errorHintService;
         this.objectMapper = objectMapper;
         this.restTemplate = new RestTemplate();
-        this.pistonUrl = pistonUrl;
+        this.wandboxUrl = wandboxUrl;
     }
 
     public ExecuteCodeResponse execute(Long userId, Long sheetQuestionId, ExecuteCodeRequest req) {
         SheetQuestion sq = sheetQuestionRepository.findByIdWithDetails(sheetQuestionId)
             .orElseThrow(() -> new ResourceNotFoundException("Sheet question not found: " + sheetQuestionId));
 
-        LangSpec spec = mapLanguage(req.language());
         String wrappedCode = wrapWithDriverIfNeeded(req.language(), req.code(), sq.getQuestion().getFunctionMeta());
-        Map<String, Object> payload = Map.of(
-            "language", spec.pistonLang(),
-            "version", spec.version(),
-            "files", List.of(Map.of("name", spec.fileName(), "content", wrappedCode)),
-            "stdin", req.stdin() != null ? req.stdin() : "",
-            "run_timeout", 5000,
-            "compile_timeout", 10000
-        );
+        String stdin = req.stdin() != null ? req.stdin() : "";
 
-        String stdout = "";
-        String stderr = "";
-        String compileOutput = "";
-        Integer exitCode = null;
-        AttemptResult result;
-
-        try {
-            HttpHeaders headers = new HttpHeaders();
-            headers.setContentType(MediaType.APPLICATION_JSON);
-            HttpEntity<Map<String, Object>> entity = new HttpEntity<>(payload, headers);
-            ResponseEntity<String> resp = restTemplate.postForEntity(pistonUrl, entity, String.class);
-
-            JsonNode root = objectMapper.readTree(resp.getBody());
-            JsonNode compileNode = root.path("compile");
-            if (!compileNode.isMissingNode() && compileNode.path("code").asInt(0) != 0) {
-                compileOutput = compileNode.path("stderr").asText("") + compileNode.path("stdout").asText("");
-                exitCode = compileNode.path("code").asInt(1);
-                result = AttemptResult.COMPILATION_ERROR;
-            } else {
-                JsonNode runNode = root.path("run");
-                stdout = runNode.path("stdout").asText("");
-                stderr = runNode.path("stderr").asText("");
-                exitCode = runNode.path("code").asInt(0);
-                String signal = runNode.path("signal").asText("");
-
-                if ("SIGKILL".equalsIgnoreCase(signal) || stderr.toLowerCase().contains("timed out")) {
-                    result = AttemptResult.TIME_LIMIT_EXCEEDED;
-                } else if (exitCode != 0) {
-                    result = AttemptResult.RUNTIME_ERROR;
-                } else if (req.expectedOutput() != null && !req.expectedOutput().isBlank()) {
-                    String actualNorm = normalize(stdout);
-                    String expectedNorm = normalize(req.expectedOutput());
-                    result = actualNorm.equals(expectedNorm) ? AttemptResult.ACCEPTED : AttemptResult.WRONG_ANSWER;
-                } else {
-                    result = AttemptResult.ACCEPTED;
-                }
-            }
-        } catch (Exception ex) {
-            stderr = "Compiler service unreachable (" + ex.getMessage() + "). Ensure outbound network is enabled or record attempt manually.";
-            result = AttemptResult.OTHER;
+        RunOutcome outcome = tryLocalExecution(req.language(), wrappedCode, stdin);
+        if (outcome == null) {
+            outcome = executeViaWandbox(req.language(), wrappedCode, stdin);
         }
 
-        String hint = errorHintService.generateHint(result, req.language(), stderr, compileOutput, sq);
+        AttemptResult result = outcome.result();
+        if (result == AttemptResult.ACCEPTED && req.expectedOutput() != null && !req.expectedOutput().isBlank()) {
+            String actualNorm = normalize(outcome.stdout());
+            String expectedNorm = normalize(req.expectedOutput());
+            result = actualNorm.equals(expectedNorm) ? AttemptResult.ACCEPTED : AttemptResult.WRONG_ANSWER;
+        }
+
+        String hint = errorHintService.generateHint(result, req.language(), outcome.stderr(), outcome.compileOutput(), sq);
 
         boolean recorded = false;
         Integer attemptNumber = null;
@@ -114,7 +95,166 @@ public class CodeExecutionService {
             attemptNumber = saved.attemptNumber();
         }
 
-        return new ExecuteCodeResponse(result, stdout, stderr, compileOutput, exitCode, hint, recorded, attemptNumber);
+        return new ExecuteCodeResponse(
+            result,
+            outcome.stdout(),
+            outcome.stderr(),
+            outcome.compileOutput(),
+            outcome.exitCode(),
+            hint,
+            recorded,
+            attemptNumber
+        );
+    }
+
+    private record RunOutcome(AttemptResult result, String stdout, String stderr, String compileOutput, Integer exitCode) {}
+
+    private RunOutcome tryLocalExecution(String language, String code, String stdin) {
+        String lang = language.trim().toLowerCase();
+        Path tempDir = null;
+        try {
+            tempDir = Files.createTempDirectory("basecase_run_");
+            return switch (lang) {
+                case "c++", "cpp" -> runLocalCpp(tempDir, code, stdin);
+                case "java" -> runLocalJava(tempDir, code, stdin);
+                case "python", "python3" -> runLocalInterpreted(tempDir, "main.py", "python3", code, stdin);
+                case "javascript", "js", "node" -> runLocalInterpreted(tempDir, "main.js", "node", code, stdin);
+                default -> null;
+            };
+        } catch (IOException e) {
+            return null;
+        } finally {
+            if (tempDir != null) {
+                try (var walk = Files.walk(tempDir)) {
+                    walk.sorted(Comparator.reverseOrder()).forEach(p -> {
+                        try { Files.deleteIfExists(p); } catch (IOException ignored) {}
+                    });
+                } catch (IOException ignored) {}
+            }
+        }
+    }
+
+    private RunOutcome runLocalCpp(Path dir, String code, String stdin) throws IOException {
+        Path src = dir.resolve("main.cpp");
+        Path bin = dir.resolve("main");
+        Files.writeString(src, code, StandardCharsets.UTF_8);
+
+        ProcessResult comp = runProcess(dir, List.of("g++", "-std=c++17", "-O2", src.toString(), "-o", bin.toString()), "", 10);
+        if (comp == null) return null; // g++ not installed
+        if (comp.timedOut() || comp.exitCode() != 0) {
+            return new RunOutcome(AttemptResult.COMPILATION_ERROR, "", "", comp.stderr() + comp.stdout(), comp.exitCode());
+        }
+
+        ProcessResult run = runProcess(dir, List.of(bin.toString()), stdin, 5);
+        if (run == null) return null;
+        if (run.timedOut()) {
+            return new RunOutcome(AttemptResult.TIME_LIMIT_EXCEEDED, run.stdout(), "Time Limit Exceeded (5s)", "", 124);
+        }
+        AttemptResult res = run.exitCode() == 0 ? AttemptResult.ACCEPTED : AttemptResult.RUNTIME_ERROR;
+        return new RunOutcome(res, run.stdout(), run.stderr(), "", run.exitCode());
+    }
+
+    private RunOutcome runLocalJava(Path dir, String code, String stdin) throws IOException {
+        Path src = dir.resolve("Main.java");
+        Files.writeString(src, code, StandardCharsets.UTF_8);
+
+        ProcessResult comp = runProcess(dir, List.of("javac", src.toString()), "", 10);
+        if (comp == null) return null;
+        if (comp.timedOut() || comp.exitCode() != 0) {
+            return new RunOutcome(AttemptResult.COMPILATION_ERROR, "", "", comp.stderr() + comp.stdout(), comp.exitCode());
+        }
+
+        ProcessResult run = runProcess(dir, List.of("java", "-cp", dir.toString(), "Main"), stdin, 5);
+        if (run == null) return null;
+        if (run.timedOut()) {
+            return new RunOutcome(AttemptResult.TIME_LIMIT_EXCEEDED, run.stdout(), "Time Limit Exceeded (5s)", "", 124);
+        }
+        AttemptResult res = run.exitCode() == 0 ? AttemptResult.ACCEPTED : AttemptResult.RUNTIME_ERROR;
+        return new RunOutcome(res, run.stdout(), run.stderr(), "", run.exitCode());
+    }
+
+    private RunOutcome runLocalInterpreted(Path dir, String fileName, String cmd, String code, String stdin) throws IOException {
+        Path src = dir.resolve(fileName);
+        Files.writeString(src, code, StandardCharsets.UTF_8);
+
+        ProcessResult run = runProcess(dir, List.of(cmd, src.toString()), stdin, 5);
+        if (run == null) return null;
+        if (run.timedOut()) {
+            return new RunOutcome(AttemptResult.TIME_LIMIT_EXCEEDED, run.stdout(), "Time Limit Exceeded (5s)", "", 124);
+        }
+        AttemptResult res = run.exitCode() == 0 ? AttemptResult.ACCEPTED : AttemptResult.RUNTIME_ERROR;
+        return new RunOutcome(res, run.stdout(), run.stderr(), "", run.exitCode());
+    }
+
+    private record ProcessResult(int exitCode, String stdout, String stderr, boolean timedOut) {}
+
+    private ProcessResult runProcess(Path workDir, List<String> cmd, String stdin, int timeoutSeconds) {
+        try {
+            ProcessBuilder pb = new ProcessBuilder(cmd);
+            pb.directory(workDir.toFile());
+            Process proc = pb.start();
+            try (var os = proc.getOutputStream()) {
+                os.write(stdin.getBytes(StandardCharsets.UTF_8));
+                os.flush();
+            }
+            boolean finished = proc.waitFor(timeoutSeconds, TimeUnit.SECONDS);
+            if (!finished) {
+                proc.destroyForcibly();
+                return new ProcessResult(124, "", "Process timed out", true);
+            }
+            String stdout = new String(proc.getInputStream().readAllBytes(), StandardCharsets.UTF_8);
+            String stderr = new String(proc.getErrorStream().readAllBytes(), StandardCharsets.UTF_8);
+            return new ProcessResult(proc.exitValue(), stdout, stderr, false);
+        } catch (IOException e) {
+            return null; // Binary not installed locally -> fallback to Wandbox
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            return new ProcessResult(1, "", "Execution interrupted", false);
+        }
+    }
+
+    private RunOutcome executeViaWandbox(String language, String code, String stdin) {
+        String compiler = switch (language.trim().toLowerCase()) {
+            case "c++", "cpp" -> "gcc-head";
+            case "java" -> "openjdk-head";
+            case "python", "python3" -> "cpython-head";
+            case "javascript", "js", "node" -> "nodejs-head";
+            default -> "gcc-head";
+        };
+        try {
+            HttpHeaders headers = new HttpHeaders();
+            headers.setContentType(MediaType.APPLICATION_JSON);
+            Map<String, Object> payload = Map.of(
+                "compiler", compiler,
+                "code", code,
+                "stdin", stdin
+            );
+            ResponseEntity<String> resp = restTemplate.postForEntity(wandboxUrl, new HttpEntity<>(payload, headers), String.class);
+            JsonNode root = objectMapper.readTree(resp.getBody());
+
+            String compErr = root.path("compiler_error").asText("");
+            String compMsg = root.path("compiler_message").asText("");
+            String statusStr = root.path("status").asText("0");
+            int exitCode = statusStr.isBlank() ? 0 : Integer.parseInt(statusStr);
+            String stdout = root.path("program_output").asText("");
+            String stderr = root.path("program_error").asText("");
+
+            if (!compErr.isBlank() || (exitCode != 0 && stdout.isBlank() && stderr.isBlank() && !compMsg.isBlank())) {
+                return new RunOutcome(AttemptResult.COMPILATION_ERROR, "", "", compErr.isBlank() ? compMsg : compErr, exitCode);
+            }
+            if (exitCode != 0) {
+                return new RunOutcome(AttemptResult.RUNTIME_ERROR, stdout, stderr, "", exitCode);
+            }
+            return new RunOutcome(AttemptResult.ACCEPTED, stdout, stderr, "", 0);
+        } catch (Exception ex) {
+            return new RunOutcome(
+                AttemptResult.OTHER,
+                "",
+                "Compiler service unreachable (" + ex.getMessage() + "). Ensure outbound network is enabled or record attempt manually.",
+                "",
+                1
+            );
+        }
     }
 
     private String normalize(String s) {
@@ -176,7 +316,7 @@ public class CodeExecutionService {
                 if (canUseMeta && userCode.contains(meta.name() + "(")) {
                     yield buildCppDriver(userCode, meta);
                 }
-                yield "#include <bits/stdc++.h>\nusing namespace std;\n\n" + userCode
+                yield PORTABLE_CPP_HEADERS + "\n" + userCode
                     + "\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    Solution sol;\n    sol.solve();\n    return 0;\n}\n";
             }
             case "java" -> {
@@ -231,7 +371,7 @@ public class CodeExecutionService {
 
     private String buildCppDriver(String userCode, FunctionMeta meta) {
         StringBuilder sb = new StringBuilder();
-        sb.append("#include <bits/stdc++.h>\nusing namespace std;\n\n");
+        sb.append(PORTABLE_CPP_HEADERS).append("\n");
         sb.append(userCode).append("\n\n");
         sb.append("""
             static vector<int> _parseIntVec(const string& s) {
@@ -372,17 +512,5 @@ public class CodeExecutionService {
         }
         sb.append("    }\n}\n");
         return sb.toString();
-    }
-
-    private record LangSpec(String pistonLang, String version, String fileName) {}
-
-    private LangSpec mapLanguage(String lang) {
-        return switch (lang.trim().toLowerCase()) {
-            case "c++", "cpp" -> new LangSpec("c++", "10.2.0", "main.cpp");
-            case "java" -> new LangSpec("java", "15.0.2", "Main.java");
-            case "python", "python3" -> new LangSpec("python", "3.10.0", "main.py");
-            case "javascript", "js", "node" -> new LangSpec("javascript", "18.15.0", "main.js");
-            default -> new LangSpec("c++", "10.2.0", "main.cpp");
-        };
     }
 }

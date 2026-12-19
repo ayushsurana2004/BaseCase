@@ -16,7 +16,7 @@ function ProtectedRoute({ children }) {
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-[#f4f6fb] text-sm text-slate-500">
-        Loading KODEX // DSA...
+        Loading BaseCase...
       </div>
     );
   }

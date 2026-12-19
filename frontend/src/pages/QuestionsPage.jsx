@@ -327,7 +327,7 @@ export default function QuestionsPage() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
         <div>
           <h1 className="text-2xl font-bold text-slate-900 dark:text-white">Problems</h1>
-          <p className="text-sm text-slate-500 dark:text-slate-400">KODEX // DSA — Problem Bank, A to Z &amp; Master Plan</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400">BaseCase — Problem Bank, A to Z &amp; Master Plan</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
           {/* Single Expand All / Collapse All Toggle */}

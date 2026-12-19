@@ -156,10 +156,10 @@ export default function DashboardPage() {
               <span>{todayStr}</span>
             </div>
             <h1 className="text-2xl font-display font-bold text-zinc-900 dark:text-white tracking-tight">
-              DSA Mastery &amp; Pattern Telemetry
+              Start small. Recurse to mastery.
             </h1>
             <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5 leading-relaxed">
-              Independent tracking across KODEX A to Z &amp; Master Plan with live submission history.
+              Independent tracking across A to Z &amp; Master Plan with live submission history.
               {range !== 'all' && (
                 <span className="ml-1.5 text-emerald-600 dark:text-amber-400 font-mono font-semibold">
                   [{range === '7d' ? '7D_FILTER' : '30D_FILTER'}]
@@ -174,7 +174,7 @@ export default function DashboardPage() {
           <div className="space-y-1.5 min-w-0">
             <div className="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-wider text-emerald-400 dark:text-amber-400">
               <span className="w-2 h-2 rounded-full bg-emerald-400 dark:bg-amber-400 animate-pulse" />
-              {nextRecommended?.status === 'ATTEMPTED' ? 'RESUME_IN_PROGRESS' : 'NEXT_RECOMMENDED'}
+              {nextRecommended?.status === 'ATTEMPTED' ? 'RESUME_BASE_CASE' : 'NEXT_BASE_CASE'}
             </div>
             {nextRecommended ? (
               <>

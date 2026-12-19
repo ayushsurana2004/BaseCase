@@ -594,26 +594,59 @@ export default function QuestionDetailPage() {
             className="w-full p-4 rounded-xl bg-[#0f172a] text-slate-100 font-mono text-xs leading-relaxed border border-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 resize-y"
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Custom Input (stdin)</label>
-              <textarea
-                rows={2}
-                value={stdin}
-                onChange={(e) => setStdin(e.target.value)}
-                placeholder="e.g., [2,7,11,15]&#10;9"
-                className="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-mono text-xs"
-              />
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-[11px] font-mono font-semibold text-zinc-500 dark:text-zinc-400">
+                TEST_BASE_CASES:
+              </span>
+              <div className="flex flex-wrap gap-1.5">
+                {detail.sampleInput && (
+                  <button
+                    type="button"
+                    onClick={() => { setStdin(detail.sampleInput); setExpectedOutput(detail.sampleOutput || ''); }}
+                    className="px-2 py-0.5 rounded text-[11px] font-mono bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 hover:opacity-80"
+                  >
+                    Sample
+                  </button>
+                )}
+                {[
+                  { label: 'Empty []', val: '[]' },
+                  { label: 'Single [1]', val: '[1]' },
+                  { label: 'Negatives', val: '[-1,-2,-3]' },
+                  { label: 'Zero (0)', val: '0' },
+                ].map((bc) => (
+                  <button
+                    key={bc.label}
+                    type="button"
+                    onClick={() => { setStdin(bc.val); setExpectedOutput(''); }}
+                    className="px-2 py-0.5 rounded text-[11px] font-mono bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-700 hover:border-zinc-400"
+                  >
+                    {bc.label}
+                  </button>
+                ))}
+              </div>
             </div>
-            <div>
-              <label className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Expected Output (optional)</label>
-              <textarea
-                rows={2}
-                value={expectedOutput}
-                onChange={(e) => setExpectedOutput(e.target.value)}
-                placeholder="Leave blank to just run & inspect stdout"
-                className="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-mono text-xs"
-              />
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Custom Input (stdin)</label>
+                <textarea
+                  rows={2}
+                  value={stdin}
+                  onChange={(e) => setStdin(e.target.value)}
+                  placeholder="e.g., [2,7,11,15]&#10;9"
+                  className="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-mono text-xs"
+                />
+              </div>
+              <div>
+                <label className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Expected Output (optional)</label>
+                <textarea
+                  rows={2}
+                  value={expectedOutput}
+                  onChange={(e) => setExpectedOutput(e.target.value)}
+                  placeholder="Leave blank to just run & inspect stdout"
+                  className="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-mono text-xs"
+                />
+              </div>
             </div>
           </div>
 

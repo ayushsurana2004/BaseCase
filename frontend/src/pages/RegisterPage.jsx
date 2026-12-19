@@ -34,8 +34,8 @@ export default function RegisterPage() {
             <Code2 className="w-6 h-6" />
           </div>
           <div>
-            <h1 className="text-xl font-bold text-zinc-900 dark:text-white">Create KODEX Account</h1>
-            <p className="text-xs text-zinc-500 dark:text-zinc-400">Start solving Practice Plans &amp; Problem Bank</p>
+            <h1 className="text-xl font-bold text-zinc-900 dark:text-white">Join BaseCase</h1>
+            <p className="text-xs text-zinc-500 dark:text-zinc-400">Every big problem starts with a base case.</p>
           </div>
         </div>
 

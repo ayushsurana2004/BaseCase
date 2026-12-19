@@ -62,7 +62,7 @@ public class ErrorHintService {
         }
 
         if (result == AttemptResult.WRONG_ANSWER) {
-            return "Wrong Answer Hint: Compare your output with Expected Output. Common culprits in `" + pattern + "`: integer overflow (use `long long` / `long`), 0-based vs 1-based indexing, duplicate elements, or single-element/empty edge cases.";
+            return "Base Case Check (Wrong Answer): Compare stdout vs Expected Output. Verify your base cases in `" + pattern + "` — empty input, single element, duplicates, negative numbers, and integer overflow (`long long` / `long`).";
         }
 
         return "Debugging Hint: Review your logic for `" + pattern + "` and test with a small custom input.";

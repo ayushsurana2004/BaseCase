@@ -46,8 +46,8 @@ export default function LoginPage() {
             <Code2 className="w-6 h-6" />
           </div>
           <div>
-            <h1 className="text-xl font-bold text-zinc-900 dark:text-white">KODEX // DSA</h1>
-            <p className="text-xs text-zinc-500 dark:text-zinc-400">Practice Plans + Full Problem Bank</p>
+            <h1 className="text-xl font-bold text-zinc-900 dark:text-white">BaseCase</h1>
+            <p className="text-xs text-zinc-500 dark:text-zinc-400">Every big problem starts with a base case.</p>
           </div>
         </div>
 

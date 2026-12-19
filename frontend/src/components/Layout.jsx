@@ -67,7 +67,7 @@ export default function Layout({ children, range, onRangeChange, searchQuery, on
                   <Terminal className="w-4 h-4" />
                 </div>
                 <span className="font-display font-bold text-sm tracking-tight text-zinc-900 dark:text-white">
-                  KODEX <span className="text-emerald-600 dark:text-amber-400 font-mono">//</span> DSA
+                  BaseCase <span className="text-emerald-600 dark:text-amber-400 font-mono text-xs">// 0→1</span>
                 </span>
               </NavLink>
             </div>

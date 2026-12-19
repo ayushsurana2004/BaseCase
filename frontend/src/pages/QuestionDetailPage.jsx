@@ -429,19 +429,6 @@ export default function QuestionDetailPage() {
                 Personal Notes
               </button>
             </div>
-
-            {(detail.sampleInput || detail.sampleOutput) && leftTab === 'description' && (
-              <button
-                type="button"
-                onClick={() => {
-                  setStdin(detail.sampleInput || '');
-                  setExpectedOutput(detail.sampleOutput || '');
-                }}
-                className="text-xs font-semibold text-emerald-600 dark:text-amber-400 hover:text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-lg"
-              >
-                Load Sample
-              </button>
-            )}
           </div>
 
           {leftTab === 'description' ? (

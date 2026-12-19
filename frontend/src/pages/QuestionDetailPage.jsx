@@ -835,7 +835,7 @@ export default function QuestionDetailPage() {
                   <select
                     value={language}
                     onChange={(e) => setLanguage(e.target.value)}
-                    className="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"
+                    className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder-slate-400 text-sm"
                   >
                     <option value="C++">C++</option>
                     <option value="Java">Java</option>
@@ -849,7 +849,7 @@ export default function QuestionDetailPage() {
                   <select
                     value={result}
                     onChange={(e) => setResult(e.target.value)}
-                    className="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"
+                    className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder-slate-400 text-sm"
                   >
                     <option value="ACCEPTED">Accepted</option>
                     <option value="WRONG_ANSWER">Wrong Answer</option>
@@ -868,7 +868,7 @@ export default function QuestionDetailPage() {
                   value={attemptNotes}
                   onChange={(e) => setAttemptNotes(e.target.value)}
                   placeholder="e.g., Missed overflow edge case on 10^9"
-                  className="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder-slate-400 text-sm"
                 />
               </div>
 
@@ -879,7 +879,7 @@ export default function QuestionDetailPage() {
                   value={submittedCode}
                   onChange={(e) => setSubmittedCode(e.target.value)}
                   placeholder="// Paste your solution code..."
-                  className="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs font-mono"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder-slate-400 text-xs font-mono"
                 />
               </div>
 

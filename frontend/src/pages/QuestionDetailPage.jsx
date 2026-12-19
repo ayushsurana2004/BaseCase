@@ -155,14 +155,83 @@ export default function QuestionDetailPage() {
       if (!running) handleExecute(false);
       return;
     }
+
+    const el = e.target;
+    const start = el.selectionStart;
+    const end = el.selectionEnd;
+
     if (e.key === 'Tab') {
       e.preventDefault();
-      const start = e.target.selectionStart;
-      const end = e.target.selectionEnd;
       const next = code.substring(0, start) + '    ' + code.substring(end);
       updateCode(next);
       setTimeout(() => {
-        e.target.selectionStart = e.target.selectionEnd = start + 4;
+        el.selectionStart = el.selectionEnd = start + 4;
+      }, 0);
+      return;
+    }
+
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+
+    const PAIRS = {
+      '{': '}',
+      '(': ')',
+      '[': ']',
+      '<': '>',
+      '"': '"',
+      "'": "'",
+    };
+    const CLOSING = new Set(['}', ')', ']', '>', '"', "'"]);
+
+    // Skip over existing closing bracket/quote
+    if (start === end && CLOSING.has(e.key) && code[start] === e.key) {
+      e.preventDefault();
+      setTimeout(() => {
+        el.selectionStart = el.selectionEnd = start + 1;
+      }, 0);
+      return;
+    }
+
+    // Auto-close opening bracket or quote (and wrap selection if any)
+    if (PAIRS[e.key]) {
+      e.preventDefault();
+      const closeChar = PAIRS[e.key];
+      const selected = code.substring(start, end);
+      const next = code.substring(0, start) + e.key + selected + closeChar + code.substring(end);
+      updateCode(next);
+      setTimeout(() => {
+        if (selected.length > 0) {
+          el.selectionStart = start + 1;
+          el.selectionEnd = end + 1;
+        } else {
+          el.selectionStart = el.selectionEnd = start + 1;
+        }
+      }, 0);
+      return;
+    }
+
+    // Backspace deletes empty pair like () or {} or ""
+    if (e.key === 'Backspace' && start === end && start > 0 && PAIRS[code[start - 1]] === code[start]) {
+      e.preventDefault();
+      const next = code.substring(0, start - 1) + code.substring(start + 1);
+      updateCode(next);
+      setTimeout(() => {
+        el.selectionStart = el.selectionEnd = start - 1;
+      }, 0);
+      return;
+    }
+
+    // Enter inside {} auto-indents
+    if (e.key === 'Enter' && start === end && code[start - 1] === '{' && code[start] === '}') {
+      e.preventDefault();
+      const lineStart = code.lastIndexOf('\n', start - 1) + 1;
+      const indentMatch = code.slice(lineStart, start).match(/^\s*/);
+      const baseIndent = indentMatch ? indentMatch[0] : '';
+      const innerIndent = baseIndent + '    ';
+      const next = code.substring(0, start) + '\n' + innerIndent + '\n' + baseIndent + code.substring(end);
+      updateCode(next);
+      setTimeout(() => {
+        const pos = start + 1 + innerIndent.length;
+        el.selectionStart = el.selectionEnd = pos;
       }, 0);
     }
   };

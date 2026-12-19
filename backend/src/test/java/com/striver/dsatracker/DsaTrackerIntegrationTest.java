@@ -31,12 +31,12 @@ class DsaTrackerIntegrationTest {
     @Test
     void sheetsSeededWithAccurateUniqueQuestionCount() {
         var sheets = sheetService.getAllSheets();
-        assertEquals(2, sheets.size());
+        assertEquals(3, sheets.size());
 
         long uniqueCount = sheetQuestionRepository.countDistinctQuestions();
         int totalEntries = sheets.stream().mapToInt(s -> s.totalQuestions()).sum();
         assertTrue(uniqueCount < totalEntries, "Unique questions must be less than total sheet entries due to overlap");
-        assertEquals(365L, uniqueCount);
+        assertTrue(uniqueCount > 3000L, "Includes A2Z, 180, and full unlocked LeetCode Problem Bank");
     }
 
     @Test

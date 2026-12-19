@@ -75,10 +75,32 @@ public class DataSeeder implements CommandLineRunner {
             seedSheetsAndQuestions();
         } else {
             syncQuestionMetadata();
+            ensureLeetCodeBankSeeded();
         }
         if (userRepository.count() == 0) {
             seedDemoUserAndSampleActivity();
         }
+    }
+
+    private void ensureLeetCodeBankSeeded() throws Exception {
+        if (sheetRepository.findBySlug("leetcode-bank").isPresent()) {
+            return;
+        }
+        Map<String, Topic> topicCache = new HashMap<>();
+        for (Topic t : topicRepository.findAll()) topicCache.put(t.getSlug(), t);
+        Map<String, Question> questionCache = new HashMap<>();
+        for (Question q : questionRepository.findAll()) questionCache.put(q.getSlug(), q);
+
+        List<SeedQuestionItem> bankItems = loadJson("data/leetcode_bank.json");
+        Sheet bankSheet = new Sheet();
+        bankSheet.setName("LeetCode Problem Bank");
+        bankSheet.setSlug("leetcode-bank");
+        bankSheet.setDescription("All unlocked LeetCode problems organized by topic and difficulty (Easy, Medium, Hard).");
+        bankSheet.setSourceUrl("https://leetcode.com/problemset/");
+        bankSheet.setTotalQuestions(bankItems.size());
+        bankSheet = sheetRepository.save(bankSheet);
+
+        seedSheetItems(bankSheet, bankItems, topicCache, questionCache);
     }
 
     private void syncQuestionMetadata() throws Exception {
@@ -120,9 +142,10 @@ public class DataSeeder implements CommandLineRunner {
 
         List<SeedQuestionItem> a2zItems = loadJson("data/a2z_questions.json");
         List<SeedQuestionItem> s180Items = loadJson("data/striver_180_questions.json");
+        List<SeedQuestionItem> bankItems = loadJson("data/leetcode_bank.json");
 
         Sheet a2zSheet = new Sheet();
-        a2zSheet.setName("Striver's A2Z DSA Sheet");
+        a2zSheet.setName("A2Z Practice Plan");
         a2zSheet.setSlug("striver-a2z");
         a2zSheet.setDescription("Complete step-by-step A2Z DSA curriculum from basics to advanced algorithms.");
         a2zSheet.setSourceUrl("https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/");
@@ -130,15 +153,24 @@ public class DataSeeder implements CommandLineRunner {
         a2zSheet = sheetRepository.save(a2zSheet);
 
         Sheet s180Sheet = new Sheet();
-        s180Sheet.setName("Striver's 180 - Master DSA Patterns");
+        s180Sheet.setName("180 Patterns Practice Plan");
         s180Sheet.setSlug("striver-180");
-        s180Sheet.setDescription("High-yield interview patterns and curated SDE sheet problems.");
+        s180Sheet.setDescription("High-yield interview patterns and curated 180 DSA pattern problems.");
         s180Sheet.setSourceUrl("https://takeuforward.org/prep-hub/strivers-180-master-dsa-patterns?open=2217%2C2218");
         s180Sheet.setTotalQuestions(s180Items.size());
         s180Sheet = sheetRepository.save(s180Sheet);
 
+        Sheet bankSheet = new Sheet();
+        bankSheet.setName("LeetCode Problem Bank");
+        bankSheet.setSlug("leetcode-bank");
+        bankSheet.setDescription("All unlocked LeetCode problems organized by topic and difficulty (Easy, Medium, Hard).");
+        bankSheet.setSourceUrl("https://leetcode.com/problemset/");
+        bankSheet.setTotalQuestions(bankItems.size());
+        bankSheet = sheetRepository.save(bankSheet);
+
         seedSheetItems(a2zSheet, a2zItems, topicCache, questionCache);
         seedSheetItems(s180Sheet, s180Items, topicCache, questionCache);
+        seedSheetItems(bankSheet, bankItems, topicCache, questionCache);
     }
 
     private List<SeedQuestionItem> loadJson(String path) throws Exception {

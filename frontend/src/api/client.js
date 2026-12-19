@@ -45,6 +45,7 @@ export const api = {
   getSheets: () => request('/sheets'),
   getQuestions: (sheetId) => request(sheetId ? `/sheets/${sheetId}/questions` : '/sheet-questions'),
   getQuestionDetail: (id) => request(`/sheet-questions/${id}`),
+  getEditorial: (id) => request(`/sheet-questions/${id}/editorial`),
 
   // Progress
   updateProgress: (id, body) => request(`/sheet-questions/${id}/progress`, { method: 'PUT', body: JSON.stringify(body) }),

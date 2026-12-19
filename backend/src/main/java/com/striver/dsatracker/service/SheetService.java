@@ -18,17 +18,20 @@ public class SheetService {
     private final SheetQuestionRepository sheetQuestionRepository;
     private final UserQuestionProgressRepository progressRepository;
     private final QuestionAttemptRepository attemptRepository;
+    private final LeetCodeSyncService leetCodeSyncService;
 
     public SheetService(
         SheetRepository sheetRepository,
         SheetQuestionRepository sheetQuestionRepository,
         UserQuestionProgressRepository progressRepository,
-        QuestionAttemptRepository attemptRepository
+        QuestionAttemptRepository attemptRepository,
+        LeetCodeSyncService leetCodeSyncService
     ) {
         this.sheetRepository = sheetRepository;
         this.sheetQuestionRepository = sheetQuestionRepository;
         this.progressRepository = progressRepository;
         this.attemptRepository = attemptRepository;
+        this.leetCodeSyncService = leetCodeSyncService;
     }
 
     public List<SheetSummaryDto> getAllSheets() {
@@ -92,9 +95,11 @@ public class SheetService {
         }).toList();
     }
 
+    @Transactional
     public SheetQuestionDetailDto getQuestionDetail(Long userId, Long sheetQuestionId) {
         SheetQuestion sq = sheetQuestionRepository.findByIdWithDetails(sheetQuestionId)
             .orElseThrow(() -> new ResourceNotFoundException("Sheet question not found: " + sheetQuestionId));
+        Question q = leetCodeSyncService.ensureDetailsLoaded(sq.getQuestion());
         UserQuestionProgress p = progressRepository.findByUserIdAndSheetQuestionId(userId, sheetQuestionId).orElse(null);
 
         return new SheetQuestionDetailDto(
@@ -102,22 +107,22 @@ public class SheetService {
             sq.getSheet().getId(),
             sq.getSheet().getName(),
             sq.getSheet().getSlug(),
-            sq.getQuestion().getId(),
-            sq.getQuestion().getTitle(),
-            sq.getQuestion().getSlug(),
-            sq.getQuestion().getDifficulty(),
-            sq.getQuestion().getDescription(),
+            q.getId(),
+            q.getTitle(),
+            q.getSlug(),
+            q.getDifficulty(),
+            q.getDescription(),
             sq.getQuestionNumber(),
             sq.getTopic().getName(),
             sq.getChapter(),
             sq.getSection(),
             sq.getPattern(),
-            sq.getQuestion().getLeetcodeUrl(),
-            sq.getQuestion().getGfgUrl(),
-            sq.getQuestion().getTufUrl(),
-            sq.getQuestion().getSampleInput(),
-            sq.getQuestion().getSampleOutput(),
-            sq.getQuestion().getStarterCode(),
+            q.getLeetcodeUrl(),
+            q.getGfgUrl(),
+            q.getTufUrl(),
+            q.getSampleInput(),
+            q.getSampleOutput(),
+            q.getStarterCode(),
             p != null ? p.getStatus() : SolvingStatus.NOT_STARTED,
             p != null && p.isFavourite(),
             p != null && p.isNeedsRevision(),

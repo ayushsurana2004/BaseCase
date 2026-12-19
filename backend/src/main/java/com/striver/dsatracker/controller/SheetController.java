@@ -4,6 +4,7 @@ import com.striver.dsatracker.dto.DashboardDto.SheetProgressCard;
 import com.striver.dsatracker.dto.SheetDto.*;
 import com.striver.dsatracker.entity.User;
 import com.striver.dsatracker.service.DashboardService;
+import com.striver.dsatracker.service.EditorialService;
 import com.striver.dsatracker.service.SheetService;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.*;
@@ -16,10 +17,12 @@ public class SheetController {
 
     private final SheetService sheetService;
     private final DashboardService dashboardService;
+    private final EditorialService editorialService;
 
-    public SheetController(SheetService sheetService, DashboardService dashboardService) {
+    public SheetController(SheetService sheetService, DashboardService dashboardService, EditorialService editorialService) {
         this.sheetService = sheetService;
         this.dashboardService = dashboardService;
+        this.editorialService = editorialService;
     }
 
     @GetMapping("/sheets")
@@ -56,5 +59,10 @@ public class SheetController {
     @GetMapping("/sheet-questions/{id}")
     public SheetQuestionDetailDto getSheetQuestionDetail(@AuthenticationPrincipal User user, @PathVariable Long id) {
         return sheetService.getQuestionDetail(user.getId(), id);
+    }
+
+    @GetMapping("/sheet-questions/{id}/editorial")
+    public EditorialService.EditorialDto getEditorial(@PathVariable Long id) {
+        return editorialService.getEditorial(id);
     }
 }

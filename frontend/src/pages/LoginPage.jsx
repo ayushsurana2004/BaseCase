@@ -46,8 +46,8 @@ export default function LoginPage() {
             <Code2 className="w-6 h-6" />
           </div>
           <div>
-            <h1 className="text-xl font-bold text-slate-900 dark:text-white">Striver DSA Tracker</h1>
-            <p className="text-xs text-slate-500 dark:text-slate-400">A2Z DSA Sheet + Striver&apos;s 180 Unified</p>
+            <h1 className="text-xl font-bold text-zinc-900 dark:text-white">KODEX // DSA</h1>
+            <p className="text-xs text-zinc-500 dark:text-zinc-400">Practice Plans + Full Problem Bank</p>
           </div>
         </div>
 

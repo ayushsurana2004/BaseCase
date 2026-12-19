@@ -36,6 +36,8 @@ export default function QuestionsPage() {
   const [revOnly, setRevOnly] = useState(searchParams.get('rev') === 'true');
   const [search, setSearch] = useState(searchParams.get('q') || '');
   const [sortBy, setSortBy] = useState('number-asc');
+  const [page, setPage] = useState(1);
+  const PAGE_SIZE = 60;
 
   // Accordion open state: keys like "ch:<chapterKey>" and "sec:<chapterKey>::<sectionKey>"
   const [openChapters, setOpenChapters] = useState({});
@@ -245,6 +247,17 @@ export default function QuestionsPage() {
 
   const a2zCount = sheets.find((s) => s.slug === 'striver-a2z')?.totalQuestions ?? 0;
   const s180Count = sheets.find((s) => s.slug === 'striver-180')?.totalQuestions ?? 0;
+  const bankCount = sheets.find((s) => s.slug === 'leetcode-bank')?.totalQuestions ?? 0;
+
+  useEffect(() => {
+    setPage(1);
+  }, [sheetFilter, topicFilter, patternFilter, diffFilter, statusFilter, favOnly, revOnly, search, sortBy]);
+
+  const pagedList = useMemo(() => {
+    const start = (page - 1) * PAGE_SIZE;
+    return filtered.slice(start, start + PAGE_SIZE);
+  }, [filtered, page]);
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
 
   return (
     <Layout searchQuery={search} onSearchSubmit={(val) => setSearch(val)}>
@@ -318,16 +331,20 @@ export default function QuestionsPage() {
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-zinc-800 pb-3">
           <div className="flex flex-wrap gap-2">
             {[
-              { key: 'all', label: `All Sheets (${a2zCount + s180Count})` },
-              { key: 'striver-a2z', label: `A2Z DSA Sheet (${a2zCount})` },
-              { key: 'striver-180', label: `Striver's 180 (${s180Count})` },
+              { key: 'all', label: `All (${a2zCount + s180Count + bankCount})` },
+              { key: 'striver-a2z', label: `Plan: A2Z (${a2zCount})` },
+              { key: 'striver-180', label: `Plan: 180 (${s180Count})` },
+              { key: 'leetcode-bank', label: `Problem Bank (${bankCount})` },
             ].map((tab) => (
               <button
                 key={tab.key}
-                onClick={() => setSheetFilter(tab.key)}
-                className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold transition ${
+                onClick={() => {
+                  setSheetFilter(tab.key);
+                  if (tab.key === 'leetcode-bank') setViewMode('accordion');
+                }}
+                className={`px-3.5 py-1.5 rounded-xl text-xs font-mono font-semibold transition ${
                   sheetFilter === tab.key
-                    ? 'bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white shadow-sm'
+                    ? 'bg-zinc-900 dark:bg-amber-500 text-white dark:text-zinc-950 shadow-sm'
                     : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200/70'
                 }`}
               >
@@ -626,9 +643,10 @@ export default function QuestionsPage() {
           })}
         </div>
       ) : (
-        /* Flat List View */
-        <div className="bg-white dark:bg-[#121216] rounded-2xl border border-slate-200/70 dark:border-zinc-800 shadow-sm overflow-hidden divide-y divide-slate-100 dark:divide-slate-800">
-          {filtered.map((q) => (
+        /* Flat List View (Paginated for 3,300+ Problems) */
+        <div className="space-y-3">
+          <div className="bg-white dark:bg-[#121216] rounded-2xl border border-slate-200/70 dark:border-zinc-800 shadow-sm overflow-hidden divide-y divide-slate-100 dark:divide-slate-800">
+            {pagedList.map((q) => (
             <div
               key={q.id}
               className="flex flex-col md:flex-row md:items-center justify-between gap-3 px-5 py-3.5 hover:bg-slate-50/70 dark:bg-slate-800/60 transition"
@@ -691,6 +709,31 @@ export default function QuestionsPage() {
               </div>
             </div>
           ))}
+          </div>
+
+          {totalPages > 1 && (
+            <div className="flex items-center justify-between bg-white dark:bg-[#121216] border border-zinc-200 dark:border-zinc-800 rounded-xl px-4 py-2.5 text-xs font-mono">
+              <span className="text-zinc-500">
+                Page {page} of {totalPages} ({filtered.length} problems)
+              </span>
+              <div className="flex items-center gap-2">
+                <button
+                  disabled={page <= 1}
+                  onClick={() => setPage((p) => Math.max(1, p - 1))}
+                  className="px-3 py-1 rounded-lg border border-zinc-200 dark:border-zinc-700 disabled:opacity-40"
+                >
+                  Prev
+                </button>
+                <button
+                  disabled={page >= totalPages}
+                  onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                  className="px-3 py-1 rounded-lg border border-zinc-200 dark:border-zinc-700 disabled:opacity-40"
+                >
+                  Next
+                </button>
+              </div>
+            </div>
+          )}
         </div>
       )}
     </Layout>

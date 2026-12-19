@@ -59,7 +59,9 @@ export default function QuestionDetailPage() {
   const [detail, setDetail] = useState(null);
   const [history, setHistory] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [leftTab, setLeftTab] = useState('description'); // 'description' | 'notes'
+  const [leftTab, setLeftTab] = useState('description'); // 'description' | 'editorial' | 'notes'
+  const [editorial, setEditorial] = useState(null);
+  const [editorialLang, setEditorialLang] = useState('cpp');
   const [showHistoryDrawer, setShowHistoryDrawer] = useState(false);
   const [notes, setNotes] = useState('');
   const [savingNotes, setSavingNotes] = useState(false);
@@ -121,6 +123,7 @@ export default function QuestionDetailPage() {
       if (d.sampleInput) setStdin(d.sampleInput);
       if (d.sampleOutput) setExpectedOutput(d.sampleOutput);
       setCode(getStarterForLang(d, editorLang));
+      api.getEditorial(id).then(setEditorial).catch(() => {});
     } finally {
       setLoading(false);
     }
@@ -423,6 +426,14 @@ export default function QuestionDetailPage() {
                 Description
               </button>
               <button
+                onClick={() => setLeftTab('editorial')}
+                className={`pb-1 border-b-2 transition ${
+                  leftTab === 'editorial' ? 'border-emerald-600 dark:border-amber-400 text-emerald-600 dark:text-amber-400' : 'border-transparent text-slate-500'
+                }`}
+              >
+                Optimal Solution
+              </button>
+              <button
                 onClick={() => setLeftTab('notes')}
                 className={`pb-1 border-b-2 transition ${
                   leftTab === 'notes' ? 'border-emerald-600 dark:border-amber-400 text-emerald-600 dark:text-amber-400' : 'border-transparent text-slate-500'
@@ -461,6 +472,67 @@ export default function QuestionDetailPage() {
                   </a>
                 )}
               </div>
+            </div>
+          ) : leftTab === 'editorial' ? (
+            <div className="space-y-4">
+              {editorial ? (
+                <>
+                  <div className="rounded-xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200 dark:border-zinc-800 p-3.5 space-y-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="text-xs font-mono font-bold text-emerald-600 dark:text-amber-400">
+                        {editorial.pattern}
+                      </span>
+                      <div className="flex gap-2 text-[11px] font-mono">
+                        <span className="px-2 py-0.5 rounded bg-zinc-200/70 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200">
+                          Time: {editorial.timeComplexity}
+                        </span>
+                        <span className="px-2 py-0.5 rounded bg-zinc-200/70 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200">
+                          Space: {editorial.spaceComplexity}
+                        </span>
+                      </div>
+                    </div>
+                    <p className="text-xs text-zinc-600 dark:text-zinc-300 leading-relaxed">{editorial.approach}</p>
+                  </div>
+
+                  <div className="flex items-center justify-between">
+                    <div className="inline-flex bg-zinc-100 dark:bg-zinc-900 p-0.5 rounded-lg border border-zinc-200 dark:border-zinc-800 text-xs font-mono font-semibold">
+                      {[
+                        { k: 'cpp', label: 'C++' },
+                        { k: 'java', label: 'Java' },
+                        { k: 'python', label: 'Python' },
+                      ].map((l) => (
+                        <button
+                          key={l.k}
+                          onClick={() => setEditorialLang(l.k)}
+                          className={`px-2.5 py-1 rounded-md ${
+                            editorialLang === l.k ? 'bg-zinc-900 text-white dark:bg-amber-500 dark:text-zinc-950' : 'text-zinc-500'
+                          }`}
+                        >
+                          {l.label}
+                        </button>
+                      ))}
+                    </div>
+
+                    <button
+                      onClick={() => {
+                        const map = { cpp: 'C++', java: 'Java', python: 'Python' };
+                        const codeMap = { cpp: editorial.cppCode, java: editorial.javaCode, python: editorial.pythonCode };
+                        setEditorLang(map[editorialLang]);
+                        updateCode(codeMap[editorialLang]);
+                      }}
+                      className="text-xs font-mono font-semibold text-emerald-600 dark:text-amber-400 hover:underline"
+                    >
+                      Copy to Editor →
+                    </button>
+                  </div>
+
+                  <pre className="p-4 rounded-xl bg-[#0f172a] text-slate-100 font-mono text-xs overflow-x-auto leading-relaxed">
+                    {editorialLang === 'cpp' ? editorial.cppCode : editorialLang === 'java' ? editorial.javaCode : editorial.pythonCode}
+                  </pre>
+                </>
+              ) : (
+                <div className="text-xs font-mono text-zinc-500 py-6 text-center">Loading optimal solution...</div>
+              )}
             </div>
           ) : (
             <div className="flex flex-col">

@@ -34,8 +34,8 @@ export default function RegisterPage() {
             <Code2 className="w-6 h-6" />
           </div>
           <div>
-            <h1 className="text-xl font-bold text-slate-900 dark:text-white">Create Account</h1>
-            <p className="text-xs text-slate-500 dark:text-slate-400">Start tracking Striver&apos;s A2Z & 180</p>
+            <h1 className="text-xl font-bold text-zinc-900 dark:text-white">Create KODEX Account</h1>
+            <p className="text-xs text-zinc-500 dark:text-zinc-400">Start solving Practice Plans &amp; Problem Bank</p>
           </div>
         </div>
 

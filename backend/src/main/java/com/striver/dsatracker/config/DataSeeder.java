@@ -105,6 +105,12 @@ public class DataSeeder implements CommandLineRunner {
     }
 
     private void syncQuestionMetadata() throws Exception {
+        boolean alreadySynced = questionRepository.findBySlug("user-input-output")
+            .map(q -> q.getGfgUrl() != null && !q.getGfgUrl().isBlank())
+            .orElse(false);
+        if (alreadySynced) {
+            return;
+        }
         Map<String, Question> questionCache = new HashMap<>();
         for (Question q : questionRepository.findAll()) {
             questionCache.put(q.getSlug(), q);

@@ -18,15 +18,15 @@ export default function NotesPage() {
   return (
     <Layout>
       <div className="mb-6">
-        <h1 className="text-2xl font-bold text-slate-900">Revision & Favourites</h1>
-        <p className="text-sm text-slate-500">Quick access to problems marked for revision or favourited.</p>
+        <h1 className="text-2xl font-bold text-slate-900 dark:text-white">Revision & Favourites</h1>
+        <p className="text-sm text-slate-500 dark:text-slate-400">Quick access to problems marked for revision or favourited.</p>
       </div>
 
-      <div className="bg-white rounded-2xl border border-slate-200/70 shadow-sm divide-y divide-slate-100">
+      <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/70 dark:border-slate-800 shadow-sm divide-y divide-slate-100 dark:divide-slate-800">
         {loading ? (
-          <div className="p-8 text-center text-sm text-slate-500">Loading...</div>
+          <div className="p-8 text-center text-sm text-slate-500 dark:text-slate-400">Loading...</div>
         ) : questions.length === 0 ? (
-          <div className="p-10 text-center text-sm text-slate-500">
+          <div className="p-10 text-center text-sm text-slate-500 dark:text-slate-400">
             No favourite or revision questions yet. Mark questions on the Questions page!
           </div>
         ) : (
@@ -34,11 +34,11 @@ export default function NotesPage() {
             <Link
               key={q.id}
               to={`/questions/${q.id}`}
-              className="flex items-center justify-between gap-4 px-5 py-4 hover:bg-slate-50 transition"
+              className="flex items-center justify-between gap-4 px-5 py-4 hover:bg-slate-50 dark:bg-slate-800/70 transition"
             >
               <div>
-                <div className="font-semibold text-sm text-slate-900">{q.title}</div>
-                <div className="text-xs text-slate-500 mt-0.5">{q.topicName} • {q.pattern}</div>
+                <div className="font-semibold text-sm text-slate-900 dark:text-white">{q.title}</div>
+                <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">{q.topicName} • {q.pattern}</div>
               </div>
               <div className="flex items-center gap-2.5">
                 <DifficultyBadge difficulty={q.difficulty} />

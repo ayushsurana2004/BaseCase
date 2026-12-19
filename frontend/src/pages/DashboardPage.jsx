@@ -138,12 +138,12 @@ export default function DashboardPage() {
           <div className="h-32 bg-slate-200 rounded-3xl" />
           <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4">
             {[...Array(6)].map((_, i) => (
-              <div key={i} className="h-28 bg-white rounded-2xl border border-slate-100" />
+              <div key={i} className="h-28 bg-white dark:bg-slate-900 rounded-2xl border border-slate-100 dark:border-slate-800" />
             ))}
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-            <div className="h-36 bg-white rounded-2xl" />
-            <div className="h-36 bg-white rounded-2xl" />
+            <div className="h-36 bg-white dark:bg-slate-900 rounded-2xl" />
+            <div className="h-36 bg-white dark:bg-slate-900 rounded-2xl" />
           </div>
         </div>
       </Layout>
@@ -162,14 +162,14 @@ export default function DashboardPage() {
       {/* 1. Header + Motivational Hero Action Bar */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
         <div>
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             Hey {user?.name || 'Ayush'}! 👋
           </h1>
-          <p className="text-sm text-slate-500 mt-1">
+          <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
             Track your progress, sharpen weak patterns, and conquer today&apos;s problems.
           </p>
         </div>
-        <div className="text-xs font-medium text-slate-500 bg-white px-3.5 py-2 rounded-xl border border-slate-200/80 shadow-sm self-start sm:self-auto">
+        <div className="text-xs font-medium text-slate-500 dark:text-slate-400 bg-white dark:bg-slate-900 px-3.5 py-2 rounded-xl border border-slate-200/80 dark:border-slate-700 shadow-sm self-start sm:self-auto">
           {todayStr}
           {range !== 'all' && (
             <span className="ml-2 text-indigo-600 font-semibold">
@@ -184,7 +184,7 @@ export default function DashboardPage() {
         <div className="absolute -right-12 -top-12 w-56 h-56 rounded-full bg-purple-500/20 blur-2xl pointer-events-none" />
         <div className="relative flex flex-col lg:flex-row lg:items-center justify-between gap-5">
           <div className="space-y-2">
-            <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-indigo-200 bg-white/10 px-3 py-1 rounded-full">
+            <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-indigo-200 bg-white dark:bg-slate-900/10 px-3 py-1 rounded-full">
               <Flame className="w-3.5 h-3.5 text-amber-400" />
               {nextRecommended?.status === 'ATTEMPTED' ? 'Resume In-Progress Problem' : 'Recommended Next Problem'}
             </div>
@@ -192,7 +192,7 @@ export default function DashboardPage() {
               <div>
                 <h2 className="text-lg sm:text-xl font-bold text-white flex flex-wrap items-center gap-2.5">
                   {nextRecommended.title}
-                  <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white/15 text-indigo-100">
+                  <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white dark:bg-slate-900/15 text-indigo-100">
                     {nextRecommended.sheetSlug === 'striver-a2z' ? 'A2Z Sheet' : "Striver's 180"}
                   </span>
                 </h2>
@@ -208,14 +208,14 @@ export default function DashboardPage() {
           <div className="flex flex-wrap items-center gap-3 shrink-0">
             <button
               onClick={pickRandomUnsolved}
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold border border-white/15 transition"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900/10 hover:bg-white dark:bg-slate-900/20 text-white text-xs sm:text-sm font-semibold border border-white/15 transition"
             >
               <Shuffle className="w-4 h-4" /> Random Problem
             </button>
             {nextRecommended && (
               <Link
                 to={`/questions/${nextRecommended.id}`}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-indigo-950 hover:bg-indigo-50 text-xs sm:text-sm font-bold shadow-md transition"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white dark:bg-slate-900 text-indigo-950 hover:bg-indigo-50 text-xs sm:text-sm font-bold shadow-md transition"
               >
                 <Zap className="w-4 h-4 text-indigo-600" /> Solve Now <ArrowRight className="w-4 h-4" />
               </Link>
@@ -226,77 +226,77 @@ export default function DashboardPage() {
 
       {/* 2. Overall Statistics Cards */}
       <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4 mb-6">
-        <div className="bg-white rounded-2xl p-4 border border-slate-200/70 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
-          <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+        <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+          <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
             <span className="w-7 h-7 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center">
               <Layers className="w-3.5 h-3.5" />
             </span>
             Total Entries
           </div>
-          <div className="mt-3 text-2xl font-extrabold text-slate-900">{overview?.totalSheetEntries ?? 0}</div>
+          <div className="mt-3 text-2xl font-extrabold text-slate-900 dark:text-white">{overview?.totalSheetEntries ?? 0}</div>
           <div className="text-xs text-slate-400 mt-0.5">A2Z + Striver 180</div>
         </div>
 
-        <div className="bg-gradient-to-br from-blue-50/90 to-white rounded-2xl p-4 border border-blue-100 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
-          <div className="flex items-center gap-2 text-xs font-semibold text-slate-600">
+        <div className="bg-gradient-to-br from-blue-50/90 to-white dark:from-blue-950/40 dark:to-slate-900 rounded-2xl p-4 border border-blue-100 dark:border-blue-900/60 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+          <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 dark:text-slate-400">
             <span className="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center">
               <Sparkles className="w-3.5 h-3.5" />
             </span>
             Unique Qs
           </div>
-          <div className="mt-3 text-2xl font-extrabold text-slate-900">{overview?.totalUniqueQuestions ?? 0}</div>
+          <div className="mt-3 text-2xl font-extrabold text-slate-900 dark:text-white">{overview?.totalUniqueQuestions ?? 0}</div>
           <div className="text-xs text-blue-600 font-semibold mt-0.5">
             {overview?.solvedUniqueQuestions ?? 0} unique solved
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl p-4 border border-slate-200/70 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
-          <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+        <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+          <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
             <span className="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
               <CheckCircle2 className="w-3.5 h-3.5" />
             </span>
             Solved Entries
           </div>
-          <div className="mt-3 text-2xl font-extrabold text-slate-900">{overview?.solvedSheetEntries ?? 0}</div>
-          <div className="text-xs text-slate-500 mt-0.5">
+          <div className="mt-3 text-2xl font-extrabold text-slate-900 dark:text-white">{overview?.solvedSheetEntries ?? 0}</div>
+          <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
             <span className="text-emerald-600 font-semibold">{solvedPct}%</span> • {overview?.unsolvedSheetEntries ?? 0} left
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl p-4 border border-slate-200/70 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
-          <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+        <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+          <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
             <span className="w-7 h-7 rounded-lg bg-violet-50 text-violet-600 flex items-center justify-center">
               <Play className="w-3.5 h-3.5" />
             </span>
             Total Attempts
           </div>
-          <div className="mt-3 text-2xl font-extrabold text-slate-900">{overview?.totalSubmissions ?? 0}</div>
-          <div className="text-xs text-slate-500 mt-0.5">
+          <div className="mt-3 text-2xl font-extrabold text-slate-900 dark:text-white">{overview?.totalSubmissions ?? 0}</div>
+          <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
             {overview?.avgAttemptsPerQuestion != null ? `Avg: ${overview.avgAttemptsPerQuestion} per Q` : 'No attempts yet'}
           </div>
         </div>
 
-        <div className="bg-gradient-to-br from-emerald-50/80 to-white rounded-2xl p-4 border border-emerald-100 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
-          <div className="flex items-center gap-2 text-xs font-semibold text-slate-600">
+        <div className="bg-gradient-to-br from-emerald-50/80 to-white dark:from-emerald-950/40 dark:to-slate-900 rounded-2xl p-4 border border-emerald-100 dark:border-emerald-900/60 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+          <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 dark:text-slate-400">
             <span className="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center">
               <Target className="w-3.5 h-3.5" />
             </span>
             Accuracy
           </div>
-          <div className="mt-3 text-2xl font-extrabold text-slate-900">{formatAccuracy(accPct)}</div>
-          <div className="text-xs text-slate-500 mt-0.5">
+          <div className="mt-3 text-2xl font-extrabold text-slate-900 dark:text-white">{formatAccuracy(accPct)}</div>
+          <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
             {overview?.acceptedSubmissions ?? 0} / {overview?.totalSubmissions ?? 0} accepted
           </div>
         </div>
 
-        <div className="bg-gradient-to-br from-rose-50/70 to-white rounded-2xl p-4 border border-rose-100 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
-          <div className="flex items-center gap-2 text-xs font-semibold text-slate-600">
+        <div className="bg-gradient-to-br from-rose-50/70 to-white dark:from-rose-950/40 dark:to-slate-900 rounded-2xl p-4 border border-rose-100 dark:border-rose-900/60 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+          <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 dark:text-slate-400">
             <span className="w-7 h-7 rounded-lg bg-rose-100 text-rose-500 flex items-center justify-center">
               <Heart className="w-3.5 h-3.5 fill-rose-500" />
             </span>
             Favourites
           </div>
-          <div className="mt-3 text-2xl font-extrabold text-slate-900">{overview?.favouriteQuestions ?? 0}</div>
+          <div className="mt-3 text-2xl font-extrabold text-slate-900 dark:text-white">{overview?.favouriteQuestions ?? 0}</div>
           <Link to="/questions?fav=true" className="text-xs font-semibold text-indigo-600 hover:underline mt-0.5 inline-block">
             View all →
           </Link>
@@ -310,7 +310,7 @@ export default function DashboardPage() {
           return (
             <div
               key={s.sheetId}
-              className="bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm hover:shadow-md transition-all"
+              className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm hover:shadow-md transition-all"
             >
               <div className="flex items-center justify-between mb-3.5">
                 <div className="flex items-center gap-3">
@@ -320,9 +320,9 @@ export default function DashboardPage() {
                     {isA2Z ? 'A2Z' : <Trophy className="w-4 h-4" />}
                   </div>
                   <div>
-                    <h2 className="font-bold text-slate-900 text-base">{s.sheetName}</h2>
+                    <h2 className="font-bold text-slate-900 dark:text-white text-base">{s.sheetName}</h2>
                     <span className="text-xs text-slate-400">
-                      Submission Accuracy: <strong className="text-slate-600">{formatAccuracy(s.accuracyPercent)}</strong> ({s.acceptedSubmissions}/{s.totalSubmissions})
+                      Submission Accuracy: <strong className="text-slate-600 dark:text-slate-400">{formatAccuracy(s.accuracyPercent)}</strong> ({s.acceptedSubmissions}/{s.totalSubmissions})
                     </span>
                   </div>
                 </div>
@@ -335,7 +335,7 @@ export default function DashboardPage() {
               </div>
 
               <div className="flex items-center gap-3 mb-3.5">
-                <div className="flex-1 h-3 bg-slate-100 rounded-full overflow-hidden">
+                <div className="flex-1 h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                   <div
                     className={`h-full rounded-full transition-all duration-500 ${
                       isA2Z ? 'bg-gradient-to-r from-blue-500 to-indigo-600' : 'bg-gradient-to-r from-violet-500 to-purple-600'
@@ -343,11 +343,11 @@ export default function DashboardPage() {
                     style={{ width: `${s.completionPercent}%` }}
                   />
                 </div>
-                <span className="text-sm font-extrabold text-slate-800 w-14 text-right">{s.completionPercent}%</span>
+                <span className="text-sm font-extrabold text-slate-800 dark:text-slate-100 w-14 text-right">{s.completionPercent}%</span>
               </div>
 
               <div className="flex flex-wrap items-center gap-2 text-xs">
-                <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-semibold">
+                <span className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-semibold">
                   Total: {s.totalQuestions}
                 </span>
                 <span className="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 font-semibold">
@@ -356,7 +356,7 @@ export default function DashboardPage() {
                 <span className="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 font-semibold">
                   Attempted: {s.attempted}
                 </span>
-                <span className="px-2.5 py-1 rounded-lg bg-slate-50 text-slate-500 font-medium">
+                <span className="px-2.5 py-1 rounded-lg bg-slate-50 dark:bg-slate-800/70 text-slate-500 dark:text-slate-400 font-medium">
                   Not Started: {s.notStarted}
                 </span>
               </div>
@@ -367,13 +367,13 @@ export default function DashboardPage() {
 
       {/* 4. Difficulty Distribution & 5. Your DSA Pattern Analysis */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 mb-6">
-        <div className="xl:col-span-5 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm flex flex-col justify-between">
+        <div className="xl:col-span-5 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm flex flex-col justify-between">
           <div className="flex items-center justify-between gap-2 mb-5">
             <div className="flex items-center gap-2">
               <BarChart2 className="w-4 h-4 text-indigo-600" />
-              <h2 className="font-bold text-slate-900 text-base">Difficulty Distribution</h2>
+              <h2 className="font-bold text-slate-900 dark:text-white text-base">Difficulty Distribution</h2>
             </div>
-            <div className="inline-flex bg-slate-100 p-1 rounded-xl text-xs font-semibold">
+            <div className="inline-flex bg-slate-100 dark:bg-slate-800 p-1 rounded-xl text-xs font-semibold">
               {[
                 { key: 'combined', label: 'Combined' },
                 { key: 'a2z', label: 'A2Z' },
@@ -383,7 +383,7 @@ export default function DashboardPage() {
                   key={t.key}
                   onClick={() => setDiffTab(t.key)}
                   className={`px-2.5 py-1 rounded-lg transition ${
-                    diffTab === t.key ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
+                    diffTab === t.key ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white'
                   }`}
                 >
                   {t.label}
@@ -401,18 +401,18 @@ export default function DashboardPage() {
               }[item.difficulty];
               return (
                 <div key={item.difficulty} className={`rounded-xl p-3.5 border ${cfg.bg}`}>
-                  <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-700 mb-2">
+                  <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300 mb-2">
                     <span className={`w-2 h-2 rounded-full ${cfg.dot}`} />
                     {cfg.label}
                   </div>
-                  <div className="text-xs text-slate-500">
-                    <strong className="text-slate-900 text-base">{item.solved}</strong> / {item.total}
+                  <div className="text-xs text-slate-500 dark:text-slate-400">
+                    <strong className="text-slate-900 dark:text-white text-base">{item.solved}</strong> / {item.total}
                   </div>
-                  <div className="text-xl font-extrabold text-slate-900 mt-1 mb-2">{item.completionPercent}%</div>
-                  <div className="h-1.5 bg-white rounded-full overflow-hidden mb-2">
+                  <div className="text-xl font-extrabold text-slate-900 dark:text-white mt-1 mb-2">{item.completionPercent}%</div>
+                  <div className="h-1.5 bg-white dark:bg-slate-900 rounded-full overflow-hidden mb-2">
                     <div className={`h-full rounded-full ${cfg.bar}`} style={{ width: `${item.completionPercent}%` }} />
                   </div>
-                  <div className="text-[11px] text-slate-500">
+                  <div className="text-[11px] text-slate-500 dark:text-slate-400">
                     Acc: <strong>{formatAccuracy(item.accuracyPercent)}</strong>
                   </div>
                 </div>
@@ -421,26 +421,26 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        <div className="xl:col-span-7 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm">
+        <div className="xl:col-span-7 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
             <div>
-              <h2 className="font-bold text-slate-900 text-base flex items-center gap-2">
+              <h2 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2">
                 <span className="text-amber-500">💡</span>
                 Your DSA Pattern Analysis
               </h2>
               <p className="text-xs text-slate-400 mt-0.5">Click any bar to practice that topic directly</p>
             </div>
             <div className="flex items-center gap-2">
-              <div className="inline-flex bg-slate-100 p-0.5 rounded-lg text-xs font-medium">
+              <div className="inline-flex bg-slate-100 dark:bg-slate-800 p-0.5 rounded-lg text-xs font-medium">
                 <button
                   onClick={() => setTopicView('solved')}
-                  className={`px-2.5 py-1 rounded-md ${topicView === 'solved' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500'}`}
+                  className={`px-2.5 py-1 rounded-md ${topicView === 'solved' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}`}
                 >
                   Solved
                 </button>
                 <button
                   onClick={() => setTopicView('distribution')}
-                  className={`px-2.5 py-1 rounded-md ${topicView === 'distribution' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500'}`}
+                  className={`px-2.5 py-1 rounded-md ${topicView === 'distribution' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}`}
                 >
                   Total Qs
                 </button>
@@ -448,7 +448,7 @@ export default function DashboardPage() {
               <select
                 value={topicSort}
                 onChange={(e) => setTopicSort(e.target.value)}
-                className="text-xs font-medium text-slate-700 bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5"
+                className="text-xs font-medium text-slate-700 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1.5"
               >
                 <option value="most-solved">Most Solved</option>
                 <option value="least-solved">Least Solved</option>
@@ -471,8 +471,8 @@ export default function DashboardPage() {
                   title={`${t.topicName}: ${t.solved}/${t.totalQuestions} solved (${t.completionPercent}%), Accuracy: ${formatAccuracy(t.accuracyPercent)}`}
                   className="group flex flex-col items-center h-full justify-end focus:outline-none"
                 >
-                  <span className="text-xs font-bold text-slate-700 mb-1 group-hover:text-indigo-600 transition">{val}</span>
-                  <div className="w-full max-w-[40px] bg-slate-100 rounded-t-xl flex items-end h-28 overflow-hidden">
+                  <span className="text-xs font-bold text-slate-700 dark:text-slate-300 mb-1 group-hover:text-indigo-600 transition">{val}</span>
+                  <div className="w-full max-w-[40px] bg-slate-100 dark:bg-slate-800 rounded-t-xl flex items-end h-28 overflow-hidden">
                     <div
                       className={`w-full rounded-t-xl transition-all duration-300 group-hover:brightness-110 ${
                         topicView === 'solved'
@@ -482,7 +482,7 @@ export default function DashboardPage() {
                       style={{ height: `${pct}%` }}
                     />
                   </div>
-                  <span className="text-[11px] font-medium text-slate-600 mt-2 truncate w-full text-center group-hover:text-indigo-600">
+                  <span className="text-[11px] font-medium text-slate-600 dark:text-slate-400 mt-2 truncate w-full text-center group-hover:text-indigo-600">
                     {t.topicName.replace('Dynamic Programming', 'DP').replace('Binary Search Trees', 'BST').replace('Stacks and Queues', 'Stacks')}
                   </span>
                 </button>
@@ -494,9 +494,9 @@ export default function DashboardPage() {
 
       {/* 6. Overall Performance + 7. Topics to Improve + 8. Recent Activity */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <div className="lg:col-span-4 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm">
+        <div className="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
           <div className="flex items-center justify-between mb-4">
-            <h2 className="font-bold text-slate-900 text-base">Overall Performance</h2>
+            <h2 className="font-bold text-slate-900 dark:text-white text-base">Overall Performance</h2>
             <span
               title="Submission Accuracy = Accepted Submissions / Total Submissions × 100"
               className="text-xs text-slate-400 flex items-center gap-1 cursor-help"
@@ -521,39 +521,39 @@ export default function DashboardPage() {
                 />
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center">
-                <span className="text-lg font-extrabold text-slate-900">{formatAccuracy(accPct)}</span>
+                <span className="text-lg font-extrabold text-slate-900 dark:text-white">{formatAccuracy(accPct)}</span>
                 <span className="text-[10px] text-slate-400 font-medium">Accuracy</span>
               </div>
             </div>
 
             <div className="space-y-1.5 text-xs flex-1">
               <div className="flex items-center justify-between">
-                <span className="flex items-center gap-1.5 text-slate-600">
+                <span className="flex items-center gap-1.5 text-slate-600 dark:text-slate-400">
                   <span className="w-2 h-2 rounded-full bg-emerald-500" /> Accepted
                 </span>
-                <strong className="text-slate-900">{overview?.acceptedSubmissions ?? 0}</strong>
+                <strong className="text-slate-900 dark:text-white">{overview?.acceptedSubmissions ?? 0}</strong>
               </div>
               <div className="flex items-center justify-between">
-                <span className="flex items-center gap-1.5 text-slate-600">
+                <span className="flex items-center gap-1.5 text-slate-600 dark:text-slate-400">
                   <span className="w-2 h-2 rounded-full bg-rose-500" /> Failed
                 </span>
-                <strong className="text-slate-900">{overview?.failedSubmissions ?? 0}</strong>
+                <strong className="text-slate-900 dark:text-white">{overview?.failedSubmissions ?? 0}</strong>
               </div>
-              <div className="flex items-center justify-between pt-1 border-t border-slate-100">
-                <span className="text-slate-500">Total Submissions</span>
-                <strong className="text-slate-900">{overview?.totalSubmissions ?? 0}</strong>
+              <div className="flex items-center justify-between pt-1 border-t border-slate-100 dark:border-slate-800">
+                <span className="text-slate-500 dark:text-slate-400">Total Submissions</span>
+                <strong className="text-slate-900 dark:text-white">{overview?.totalSubmissions ?? 0}</strong>
               </div>
               <div className="flex items-center justify-between pt-1">
-                <span className="text-slate-500">Avg Attempts to Solve</span>
+                <span className="text-slate-500 dark:text-slate-400">Avg Attempts to Solve</span>
                 <strong className="text-indigo-600">{overview?.averageAttemptsToSolve ?? 'N/A'}</strong>
               </div>
             </div>
           </div>
 
           {attemptStats && (
-            <div className="pt-3 border-t border-slate-100 flex flex-wrap gap-2">
+            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-2">
               {Object.entries(attemptStats.byLanguage || {}).map(([lang, m]) => (
-                <span key={lang} className="text-[11px] bg-slate-50 border border-slate-200 px-2.5 py-1 rounded-lg text-slate-700 font-medium">
+                <span key={lang} className="text-[11px] bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 px-2.5 py-1 rounded-lg text-slate-700 dark:text-slate-300 font-medium">
                   {lang}: <strong>{formatAccuracy(m.accuracyPercent)}</strong> ({m.accepted}/{m.total})
                 </span>
               ))}
@@ -561,14 +561,14 @@ export default function DashboardPage() {
           )}
         </div>
 
-        <div className="lg:col-span-4 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm">
+        <div className="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
           <div className="flex items-center gap-2 mb-4">
             <AlertTriangle className="w-4 h-4 text-rose-500" />
-            <h2 className="font-bold text-slate-900 text-base">Topics to Improve</h2>
+            <h2 className="font-bold text-slate-900 dark:text-white text-base">Topics to Improve</h2>
           </div>
 
           {weakAreas.length === 0 ? (
-            <div className="text-sm text-slate-500 py-8 text-center">
+            <div className="text-sm text-slate-500 dark:text-slate-400 py-8 text-center">
               Great job! Record more attempts to uncover pattern-level weak areas.
             </div>
           ) : (
@@ -577,10 +577,10 @@ export default function DashboardPage() {
                 <button
                   key={w.topicId}
                   onClick={() => navigate(`/questions?topic=${w.topicSlug}`)}
-                  className="w-full text-left p-3 rounded-xl bg-amber-50/50 hover:bg-amber-50 border border-amber-100/80 transition flex items-start justify-between gap-2 group"
+                  className="w-full text-left p-3 rounded-xl bg-amber-50/50 dark:bg-amber-950/30 hover:bg-amber-50 dark:hover:bg-amber-950/50 border border-amber-100/80 dark:border-amber-900/50 transition flex items-start justify-between gap-2 group"
                 >
                   <div>
-                    <div className="font-semibold text-sm text-slate-900 flex items-center gap-2">
+                    <div className="font-semibold text-sm text-slate-900 dark:text-white flex items-center gap-2">
                       {w.topicName}
                       {w.accuracyPercent != null && (
                         <span className="text-xs font-semibold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full">
@@ -588,7 +588,7 @@ export default function DashboardPage() {
                         </span>
                       )}
                     </div>
-                    <p className="text-xs text-slate-600 mt-1 leading-relaxed">{w.insight}</p>
+                    <p className="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">{w.insight}</p>
                   </div>
                   <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-indigo-600 shrink-0 mt-1 transition" />
                 </button>
@@ -597,11 +597,11 @@ export default function DashboardPage() {
           )}
         </div>
 
-        <div className="lg:col-span-4 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm">
+        <div className="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2">
               <Clock className="w-4 h-4 text-indigo-600" />
-              <h2 className="font-bold text-slate-900 text-base">Recent Activity</h2>
+              <h2 className="font-bold text-slate-900 dark:text-white text-base">Recent Activity</h2>
             </div>
             <Link to="/questions" className="text-xs font-semibold text-indigo-600 hover:underline">
               View all →
@@ -609,7 +609,7 @@ export default function DashboardPage() {
           </div>
 
           {recent.length === 0 ? (
-            <div className="text-sm text-slate-500 py-8 text-center">
+            <div className="text-sm text-slate-500 dark:text-slate-400 py-8 text-center">
               No activity yet. Start solving questions!
             </div>
           ) : (
@@ -618,7 +618,7 @@ export default function DashboardPage() {
                 <Link
                   key={`${item.sheetQuestionId}-${idx}`}
                   to={`/questions/${item.sheetQuestionId}`}
-                  className="flex items-start justify-between gap-3 p-2 rounded-xl hover:bg-slate-50 transition"
+                  className="flex items-start justify-between gap-3 p-2 rounded-xl hover:bg-slate-50 dark:bg-slate-800/70 transition"
                 >
                   <div className="min-w-0">
                     <div className="flex items-center gap-2">
@@ -627,7 +627,7 @@ export default function DashboardPage() {
                       }`}>
                         {item.type === 'SOLVED' ? 'Solved' : 'Attempted'}
                       </span>
-                      <span className="text-sm font-semibold text-slate-800 truncate">{item.questionTitle}</span>
+                      <span className="text-sm font-semibold text-slate-800 dark:text-slate-100 truncate">{item.questionTitle}</span>
                     </div>
                     <div className="flex items-center gap-2 mt-1">
                       <SheetBadge sheetSlug={item.sheetSlug} sheetName={item.sheetName} />

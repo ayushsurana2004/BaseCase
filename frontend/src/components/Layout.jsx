@@ -12,11 +12,15 @@ import {
   Code2,
   Menu,
   X,
+  Sun,
+  Moon,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { useTheme } from '../context/ThemeContext';
 
 export default function Layout({ children, range, onRangeChange, searchQuery, onSearchSubmit }) {
   const { user, logout } = useAuth();
+  const { dark, toggleTheme } = useTheme();
   const navigate = useNavigate();
   const [localSearch, setLocalSearch] = useState(searchQuery || '');
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -104,7 +108,7 @@ export default function Layout({ children, range, onRangeChange, searchQuery, on
   );
 
   return (
-    <div className="min-h-screen flex bg-[#f4f6fb]">
+    <div className="min-h-screen flex bg-[#f4f6fb] dark:bg-[#0b0f19] text-slate-900 dark:text-slate-100 transition-colors">
       {/* Desktop Sidebar */}
       <aside className="hidden lg:block shrink-0">
         <div className="sticky top-0 h-screen">
@@ -131,11 +135,11 @@ export default function Layout({ children, range, onRangeChange, searchQuery, on
       {/* Main Column */}
       <div className="flex-1 flex flex-col min-w-0">
         {/* Topbar */}
-        <header className="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200/80 px-4 sm:px-8 py-3.5 flex items-center justify-between gap-4">
+        <header className="sticky top-0 z-30 bg-white/90 dark:bg-[#111827]/90 backdrop-blur border-b border-slate-200/80 dark:border-slate-800 px-4 sm:px-8 py-3.5 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3 flex-1 max-w-xl">
             <button
               onClick={() => setMobileOpen(true)}
-              className="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100"
+              className="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
             >
               <Menu className="w-5 h-5" />
             </button>
@@ -146,7 +150,7 @@ export default function Layout({ children, range, onRangeChange, searchQuery, on
                 value={localSearch}
                 onChange={(e) => setLocalSearch(e.target.value)}
                 placeholder="Search questions across A2Z & 180..."
-                className="w-full pl-10 pr-4 py-2 text-sm bg-slate-100/80 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500/30 focus:bg-white transition"
+                className="w-full pl-10 pr-4 py-2 text-sm bg-slate-100/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 placeholder-slate-400 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500/30 focus:bg-white dark:focus:bg-slate-800 transition"
               />
             </form>
           </div>
@@ -156,16 +160,23 @@ export default function Layout({ children, range, onRangeChange, searchQuery, on
               <select
                 value={range || 'all'}
                 onChange={(e) => onRangeChange(e.target.value)}
-                className="text-sm font-medium text-slate-700 bg-white border border-slate-200 rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500/30"
+                className="text-sm font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500/30"
               >
                 <option value="all">All Time</option>
                 <option value="7d">Last 7 Days</option>
                 <option value="30d">Last 30 Days</option>
               </select>
             )}
+            <button
+              onClick={toggleTheme}
+              title={dark ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+              className="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-amber-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition"
+            >
+              {dark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
             <div
               title={user?.name}
-              className="w-9 h-9 rounded-full bg-[#13162b] text-white font-semibold text-sm flex items-center justify-center shadow-sm"
+              className="w-9 h-9 rounded-full bg-[#13162b] dark:bg-indigo-600 text-white font-semibold text-sm flex items-center justify-center shadow-sm"
             >
               {initials}
             </div>

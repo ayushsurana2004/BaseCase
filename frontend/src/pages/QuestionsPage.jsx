@@ -250,15 +250,15 @@ export default function QuestionsPage() {
     <Layout searchQuery={search} onSearchSubmit={(val) => setSearch(val)}>
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">Questions</h1>
-          <p className="text-sm text-slate-500">Independent tracking for Striver&apos;s A2Z & Striver&apos;s 180</p>
+          <h1 className="text-2xl font-bold text-slate-900 dark:text-white">Questions</h1>
+          <p className="text-sm text-slate-500 dark:text-slate-400">Independent tracking for Striver&apos;s A2Z & Striver&apos;s 180</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <div className="inline-flex bg-white border border-slate-200 p-0.5 rounded-xl text-xs font-semibold">
+          <div className="inline-flex bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 p-0.5 rounded-xl text-xs font-semibold">
             <button
               onClick={() => setViewMode('accordion')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition ${
-                viewMode === 'accordion' ? 'bg-indigo-600 text-white' : 'text-slate-600 hover:text-slate-900'
+                viewMode === 'accordion' ? 'bg-indigo-600 text-white' : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white'
               }`}
             >
               <Layers className="w-3.5 h-3.5" /> Pattern View
@@ -266,7 +266,7 @@ export default function QuestionsPage() {
             <button
               onClick={() => setViewMode('list')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition ${
-                viewMode === 'list' ? 'bg-indigo-600 text-white' : 'text-slate-600 hover:text-slate-900'
+                viewMode === 'list' ? 'bg-indigo-600 text-white' : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white'
               }`}
             >
               <List className="w-3.5 h-3.5" /> List View
@@ -276,13 +276,13 @@ export default function QuestionsPage() {
             <>
               <button
                 onClick={expandAll}
-                className="text-xs font-semibold text-slate-600 hover:text-slate-900 bg-white border border-slate-200 px-3 py-2 rounded-xl"
+                className="text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
               >
                 Expand All
               </button>
               <button
                 onClick={collapseAll}
-                className="text-xs font-semibold text-slate-600 hover:text-slate-900 bg-white border border-slate-200 px-3 py-2 rounded-xl"
+                className="text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
               >
                 Collapse All
               </button>
@@ -290,7 +290,7 @@ export default function QuestionsPage() {
           )}
           <button
             onClick={resetFilters}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900 bg-white border border-slate-200 px-3 py-2 rounded-xl"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
           >
             <RotateCcw className="w-3.5 h-3.5" /> Reset
           </button>
@@ -298,24 +298,24 @@ export default function QuestionsPage() {
       </div>
 
       {/* Compact Progress Summary */}
-      <div className="bg-white rounded-2xl p-4 border border-slate-200/70 shadow-sm mb-5 flex flex-wrap items-center justify-between gap-4">
+      <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm mb-5 flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-wrap items-center gap-5 text-sm">
-          <span>Showing: <strong className="text-slate-900">{summary.total}</strong></span>
+          <span>Showing: <strong className="text-slate-900 dark:text-white">{summary.total}</strong></span>
           <span>Solved: <strong className="text-emerald-600">{summary.solved}</strong></span>
           <span>Attempted: <strong className="text-amber-600">{summary.attempted}</strong></span>
-          <span>Not Started: <strong className="text-slate-600">{summary.notStarted}</strong></span>
+          <span>Not Started: <strong className="text-slate-600 dark:text-slate-400">{summary.notStarted}</strong></span>
         </div>
         <div className="flex items-center gap-3 w-full sm:w-64">
-          <div className="flex-1 h-2 bg-slate-100 rounded-full overflow-hidden">
+          <div className="flex-1 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
             <div className="h-full bg-indigo-600 rounded-full transition-all" style={{ width: `${summary.pct}%` }} />
           </div>
-          <span className="text-xs font-bold text-slate-800">{summary.pct}%</span>
+          <span className="text-xs font-bold text-slate-800 dark:text-slate-100">{summary.pct}%</span>
         </div>
       </div>
 
       {/* Sheet Selector Tabs + Filters */}
-      <div className="bg-white rounded-2xl p-4 border border-slate-200/70 shadow-sm mb-5 space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-3">
+      <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm mb-5 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-3">
           <div className="flex flex-wrap gap-2">
             {[
               { key: 'all', label: `All Sheets (${a2zCount + s180Count})` },
@@ -328,7 +328,7 @@ export default function QuestionsPage() {
                 className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold transition ${
                   sheetFilter === tab.key
                     ? 'bg-indigo-600 text-white shadow-sm'
-                    : 'bg-slate-100 text-slate-600 hover:bg-slate-200/70'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200/70'
                 }`}
               >
                 {tab.label}
@@ -340,7 +340,7 @@ export default function QuestionsPage() {
             <button
               onClick={() => setFavOnly(!favOnly)}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
-                favOnly ? 'bg-rose-50 text-rose-600 border-rose-200' : 'bg-white text-slate-600 border-slate-200'
+                favOnly ? 'bg-rose-50 text-rose-600 border-rose-200' : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
               }`}
             >
               <Heart className={`w-3.5 h-3.5 ${favOnly ? 'fill-rose-500 text-rose-500' : ''}`} />
@@ -349,7 +349,7 @@ export default function QuestionsPage() {
             <button
               onClick={() => setRevOnly(!revOnly)}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
-                revOnly ? 'bg-amber-50 text-amber-700 border-amber-200' : 'bg-white text-slate-600 border-slate-200'
+                revOnly ? 'bg-amber-50 text-amber-700 border-amber-200' : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
               }`}
             >
               <Bookmark className={`w-3.5 h-3.5 ${revOnly ? 'fill-amber-500 text-amber-500' : ''}`} />
@@ -362,7 +362,7 @@ export default function QuestionsPage() {
           <select
             value={topicFilter}
             onChange={(e) => { setTopicFilter(e.target.value); setPatternFilter('all'); }}
-            className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl px-3 py-2"
+            className="text-xs font-medium bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2"
           >
             <option value="all">All Topics</option>
             {topics.map(([slug, name]) => (
@@ -373,7 +373,7 @@ export default function QuestionsPage() {
           <select
             value={patternFilter}
             onChange={(e) => setPatternFilter(e.target.value)}
-            className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl px-3 py-2"
+            className="text-xs font-medium bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2"
           >
             <option value="all">All Patterns</option>
             {patterns.map((p) => (
@@ -384,7 +384,7 @@ export default function QuestionsPage() {
           <select
             value={diffFilter}
             onChange={(e) => setDiffFilter(e.target.value)}
-            className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl px-3 py-2"
+            className="text-xs font-medium bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2"
           >
             <option value="all">All Difficulties</option>
             <option value="EASY">Easy</option>
@@ -395,7 +395,7 @@ export default function QuestionsPage() {
           <select
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
-            className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl px-3 py-2"
+            className="text-xs font-medium bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2"
           >
             <option value="all">All Statuses</option>
             <option value="SOLVED">Solved</option>
@@ -409,7 +409,7 @@ export default function QuestionsPage() {
               setSortBy(e.target.value);
               if (e.target.value !== 'number-asc') setViewMode('list');
             }}
-            className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl px-3 py-2"
+            className="text-xs font-medium bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2"
           >
             <option value="number-asc">Sort: Sheet Order</option>
             <option value="diff-asc">Sort: Easy to Hard</option>
@@ -424,11 +424,11 @@ export default function QuestionsPage() {
       </div>
 
       {loading ? (
-        <div className="bg-white rounded-2xl p-8 text-center text-sm text-slate-500 border border-slate-200/70">
+        <div className="bg-white dark:bg-slate-900 rounded-2xl p-8 text-center text-sm text-slate-500 dark:text-slate-400 border border-slate-200/70 dark:border-slate-800">
           Loading questions...
         </div>
       ) : filtered.length === 0 ? (
-        <div className="bg-white rounded-2xl p-10 text-center text-sm text-slate-500 border border-slate-200/70">
+        <div className="bg-white dark:bg-slate-900 rounded-2xl p-10 text-center text-sm text-slate-500 dark:text-slate-400 border border-slate-200/70 dark:border-slate-800">
           No questions match your current filters.
         </div>
       ) : viewMode === 'accordion' ? (
@@ -440,7 +440,7 @@ export default function QuestionsPage() {
             return (
               <div
                 key={ch.key}
-                className="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden"
+                className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-700 shadow-sm overflow-hidden"
               >
                 {/* Chapter Header */}
                 <button
@@ -449,16 +449,16 @@ export default function QuestionsPage() {
                 >
                   <div className="flex items-center gap-3 min-w-0">
                     <SheetBadge sheetSlug={ch.sheetSlug} sheetName={ch.sheetName} />
-                    <span className="font-bold text-slate-900 text-sm sm:text-base truncate">{ch.title}</span>
+                    <span className="font-bold text-slate-900 dark:text-white text-sm sm:text-base truncate">{ch.title}</span>
                   </div>
                   <div className="flex items-center gap-4 shrink-0">
-                    <div className="hidden sm:block w-36 h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div className="hidden sm:block w-36 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                       <div
                         className="h-full bg-indigo-600 rounded-full transition-all"
                         style={{ width: `${chPct}%` }}
                       />
                     </div>
-                    <span className="text-xs font-bold text-slate-600 tabular-nums">
+                    <span className="text-xs font-bold text-slate-600 dark:text-slate-400 tabular-nums">
                       {ch.solved} / {ch.total}
                     </span>
                     {isChOpen ? (
@@ -471,28 +471,28 @@ export default function QuestionsPage() {
 
                 {/* Nested Sections / Patterns */}
                 {isChOpen && (
-                  <div className="px-4 pb-4 space-y-2.5 border-t border-slate-100 pt-3 bg-slate-50/40">
+                  <div className="px-4 pb-4 space-y-2.5 border-t border-slate-100 dark:border-slate-800 pt-3 bg-slate-50/40">
                     {ch.sections.map((sec) => {
                       const isSecOpen = !!openSections[sec.key];
                       const secPct = sec.total === 0 ? 0 : Math.round((sec.solved * 100) / sec.total);
                       return (
                         <div
                           key={sec.key}
-                          className="bg-white rounded-xl border border-slate-200/80 overflow-hidden"
+                          className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-700 overflow-hidden"
                         >
                           <button
                             onClick={() => toggleSection(sec.key)}
-                            className="w-full px-4 py-3 flex items-center justify-between gap-4 hover:bg-slate-50 transition text-left"
+                            className="w-full px-4 py-3 flex items-center justify-between gap-4 hover:bg-slate-50 dark:bg-slate-800/70 transition text-left"
                           >
-                            <span className="font-semibold text-sm text-slate-800">{sec.title}</span>
+                            <span className="font-semibold text-sm text-slate-800 dark:text-slate-100">{sec.title}</span>
                             <div className="flex items-center gap-3 shrink-0">
-                              <div className="hidden sm:block w-28 h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                              <div className="hidden sm:block w-28 h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                                 <div
                                   className="h-full bg-emerald-500 rounded-full transition-all"
                                   style={{ width: `${secPct}%` }}
                                 />
                               </div>
-                              <span className="text-xs font-semibold text-slate-500 tabular-nums">
+                              <span className="text-xs font-semibold text-slate-500 dark:text-slate-400 tabular-nums">
                                 {sec.solved} / {sec.total}
                               </span>
                               {isSecOpen ? (
@@ -504,10 +504,10 @@ export default function QuestionsPage() {
                           </button>
 
                           {isSecOpen && (
-                            <div className="overflow-x-auto border-t border-slate-100">
+                            <div className="overflow-x-auto border-t border-slate-100 dark:border-slate-800">
                               <table className="w-full text-left text-sm">
                                 <thead>
-                                  <tr className="bg-slate-50/70 text-[11px] text-slate-400 font-semibold border-b border-slate-100">
+                                  <tr className="bg-slate-50/70 dark:bg-slate-800/60 text-[11px] text-slate-400 font-semibold border-b border-slate-100 dark:border-slate-800">
                                     <th className="py-2.5 pl-4 pr-2 w-10">Done</th>
                                     <th className="py-2.5 px-3">Topic / Problem</th>
                                     <th className="py-2.5 px-2 text-center">Difficulty</th>
@@ -519,9 +519,9 @@ export default function QuestionsPage() {
                                     <th className="py-2.5 pl-2 pr-4 text-center">Rev</th>
                                   </tr>
                                 </thead>
-                                <tbody className="divide-y divide-slate-100">
+                                <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
                                   {sec.items.map((q) => (
-                                    <tr key={q.id} className="hover:bg-slate-50/70 transition">
+                                    <tr key={q.id} className="hover:bg-slate-50/70 dark:bg-slate-800/60 transition">
                                       <td className="py-3 pl-4 pr-2">
                                         <button
                                           onClick={() => toggleSolvedCheckbox(q)}
@@ -540,7 +540,7 @@ export default function QuestionsPage() {
                                       <td className="py-3 px-3">
                                         <Link
                                           to={`/questions/${q.id}`}
-                                          className="font-semibold text-slate-900 hover:text-indigo-600 transition"
+                                          className="font-semibold text-slate-900 dark:text-white hover:text-indigo-600 transition"
                                         >
                                           {q.title}
                                         </Link>
@@ -578,7 +578,7 @@ export default function QuestionsPage() {
                                       <td className="py-3 px-2 text-center">
                                         <Link
                                           to={`/questions/${q.id}`}
-                                          className="text-xs font-semibold text-slate-600 hover:text-indigo-600"
+                                          className="text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-indigo-600"
                                         >
                                           {q.attemptCount > 0 ? q.attemptCount : '—'}
                                         </Link>
@@ -586,7 +586,7 @@ export default function QuestionsPage() {
                                       <td className="py-3 px-2 text-center">
                                         <Link
                                           to={`/questions/${q.id}`}
-                                          className="inline-flex p-1.5 rounded-lg text-slate-500 hover:text-indigo-600 hover:bg-slate-100"
+                                          className="inline-flex p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-indigo-600 hover:bg-slate-100 dark:bg-slate-800"
                                           title="Notes & Attempts"
                                         >
                                           <FileText className="w-4 h-4" />
@@ -595,7 +595,7 @@ export default function QuestionsPage() {
                                       <td className="py-3 px-2 text-center">
                                         <button
                                           onClick={() => toggleFav(q)}
-                                          className="p-1.5 rounded-lg hover:bg-slate-100"
+                                          className="p-1.5 rounded-lg hover:bg-slate-100 dark:bg-slate-800"
                                           title="Favourite"
                                         >
                                           <Heart className={`w-4 h-4 ${q.isFavourite ? 'fill-rose-500 text-rose-500' : 'text-slate-300'}`} />
@@ -604,7 +604,7 @@ export default function QuestionsPage() {
                                       <td className="py-3 pl-2 pr-4 text-center">
                                         <button
                                           onClick={() => toggleRev(q)}
-                                          className="p-1.5 rounded-lg hover:bg-slate-100"
+                                          className="p-1.5 rounded-lg hover:bg-slate-100 dark:bg-slate-800"
                                           title="Bookmark for Revision"
                                         >
                                           <Bookmark className={`w-4 h-4 ${q.needsRevision ? 'fill-amber-500 text-amber-500' : 'text-slate-300'}`} />
@@ -627,22 +627,22 @@ export default function QuestionsPage() {
         </div>
       ) : (
         /* Flat List View */
-        <div className="bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden divide-y divide-slate-100">
+        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/70 dark:border-slate-800 shadow-sm overflow-hidden divide-y divide-slate-100 dark:divide-slate-800">
           {filtered.map((q) => (
             <div
               key={q.id}
-              className="flex flex-col md:flex-row md:items-center justify-between gap-3 px-5 py-3.5 hover:bg-slate-50/70 transition"
+              className="flex flex-col md:flex-row md:items-center justify-between gap-3 px-5 py-3.5 hover:bg-slate-50/70 dark:bg-slate-800/60 transition"
             >
               <div className="flex items-start gap-3 min-w-0 flex-1">
                 <span className="text-xs font-bold text-slate-400 w-8 pt-0.5 shrink-0">#{q.questionNumber}</span>
                 <div className="min-w-0">
                   <Link
                     to={`/questions/${q.id}`}
-                    className="font-semibold text-sm text-slate-900 hover:text-indigo-600 transition block truncate"
+                    className="font-semibold text-sm text-slate-900 dark:text-white hover:text-indigo-600 transition block truncate"
                   >
                     {q.title}
                   </Link>
-                  <div className="flex flex-wrap items-center gap-2 mt-1 text-xs text-slate-500">
+                  <div className="flex flex-wrap items-center gap-2 mt-1 text-xs text-slate-500 dark:text-slate-400">
                     <span>{q.topicName}</span>
                     {q.pattern && (
                       <>
@@ -667,7 +667,7 @@ export default function QuestionsPage() {
                 <select
                   value={q.status}
                   onChange={(e) => changeStatus(q, e.target.value)}
-                  className="text-xs font-semibold rounded-lg border border-slate-200 bg-white px-2 py-1 text-slate-700"
+                  className="text-xs font-semibold rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1 text-slate-700 dark:text-slate-300"
                 >
                   <option value="NOT_STARTED">Not Started</option>
                   <option value="ATTEMPTED">Attempted</option>
@@ -676,16 +676,16 @@ export default function QuestionsPage() {
 
                 <Link
                   to={`/questions/${q.id}`}
-                  className="text-xs font-medium text-slate-500 hover:text-indigo-600 w-20 text-right"
+                  className="text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-indigo-600 w-20 text-right"
                 >
                   {q.attemptCount > 0 ? `${q.attemptCount} ${q.attemptCount === 1 ? 'attempt' : 'attempts'}` : '—'}
                 </Link>
 
-                <button onClick={() => toggleFav(q)} title="Toggle Favourite" className="p-1.5 rounded-lg hover:bg-slate-100">
+                <button onClick={() => toggleFav(q)} title="Toggle Favourite" className="p-1.5 rounded-lg hover:bg-slate-100 dark:bg-slate-800">
                   <Heart className={`w-4 h-4 ${q.isFavourite ? 'fill-rose-500 text-rose-500' : 'text-slate-300'}`} />
                 </button>
 
-                <button onClick={() => toggleRev(q)} title="Toggle Needs Revision" className="p-1.5 rounded-lg hover:bg-slate-100">
+                <button onClick={() => toggleRev(q)} title="Toggle Needs Revision" className="p-1.5 rounded-lg hover:bg-slate-100 dark:bg-slate-800">
                   <Bookmark className={`w-4 h-4 ${q.needsRevision ? 'fill-amber-500 text-amber-500' : 'text-slate-300'}`} />
                 </button>
               </div>

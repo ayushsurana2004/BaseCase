@@ -17,6 +17,7 @@ import {
   History,
   ChevronDown,
   ChevronUp,
+  RotateCcw,
 } from 'lucide-react';
 import Layout from '../components/Layout';
 import { DifficultyBadge, SheetBadge, StatusBadge, ResultBadge } from '../components/Badges';
@@ -83,6 +84,8 @@ export default function QuestionDetailPage() {
   const [expandedCodeId, setExpandedCodeId] = useState(null);
 
   const getStarterForLang = (d, lang) => {
+    const saved = localStorage.getItem(`dsa_code_${id}_${lang}`);
+    if (saved !== null) return saved;
     if (d?.starterCode) {
       try {
         const parsed = JSON.parse(d.starterCode);
@@ -90,6 +93,22 @@ export default function QuestionDetailPage() {
       } catch {}
     }
     return STARTER_CODE[lang] || '';
+  };
+
+  const resetStarterCode = () => {
+    localStorage.removeItem(`dsa_code_${id}_${editorLang}`);
+    if (detail?.starterCode) {
+      try {
+        const parsed = JSON.parse(detail.starterCode);
+        if (parsed[editorLang]) { setCode(parsed[editorLang]); return; }
+      } catch {}
+    }
+    setCode(STARTER_CODE[editorLang] || '');
+  };
+
+  const updateCode = (val) => {
+    setCode(val);
+    localStorage.setItem(`dsa_code_${id}_${editorLang}`, val);
   };
 
   const loadAll = async () => {
@@ -119,12 +138,17 @@ export default function QuestionDetailPage() {
   };
 
   const handleKeyDown = (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') {
+      e.preventDefault();
+      if (!running) handleExecute(false);
+      return;
+    }
     if (e.key === 'Tab') {
       e.preventDefault();
       const start = e.target.selectionStart;
       const end = e.target.selectionEnd;
       const next = code.substring(0, start) + '    ' + code.substring(end);
-      setCode(next);
+      updateCode(next);
       setTimeout(() => {
         e.target.selectionStart = e.target.selectionEnd = start + 4;
       }, 0);
@@ -226,37 +250,37 @@ export default function QuestionDetailPage() {
       </Link>
 
       {/* Top Header + Compact Submission History Banner */}
-      <div className="bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm mb-4">
+      <div className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm mb-4">
         <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
           <div>
             <div className="flex flex-wrap items-center gap-2 mb-1.5">
               <span className="text-xs font-bold text-slate-400">#{detail.questionNumber}</span>
               <SheetBadge sheetSlug={detail.sheetSlug} sheetName={detail.sheetName} />
-              <span className="text-xs font-semibold bg-slate-100 text-slate-700 px-2.5 py-0.5 rounded-full">
+              <span className="text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-2.5 py-0.5 rounded-full">
                 {detail.topicName}
               </span>
               {detail.pattern && (
-                <span className="text-xs font-medium bg-indigo-50 text-indigo-700 px-2.5 py-0.5 rounded-full">
+                <span className="text-xs font-medium bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 px-2.5 py-0.5 rounded-full">
                   {detail.pattern}
                 </span>
               )}
               <DifficultyBadge difficulty={detail.difficulty} />
               <StatusBadge status={detail.status} />
             </div>
-            <h1 className="text-xl sm:text-2xl font-bold text-slate-900">{detail.title}</h1>
+            <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">{detail.title}</h1>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
             {/* Compact Submission History Banner Pill */}
-            <div className="flex flex-wrap items-center gap-3 bg-slate-50 border border-slate-200/80 rounded-xl px-3.5 py-1.5 text-xs">
-              <span className="text-slate-500">
-                Attempts: <strong className="text-slate-900">{history?.totalAttempts ?? 0}</strong>
+            <div className="flex flex-wrap items-center gap-3 bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 rounded-xl px-3.5 py-1.5 text-xs">
+              <span className="text-slate-500 dark:text-slate-400">
+                Attempts: <strong className="text-slate-900 dark:text-white">{history?.totalAttempts ?? 0}</strong>
               </span>
-              <span className="text-slate-300">|</span>
-              <span className="text-emerald-700">
+              <span className="text-slate-300 dark:text-slate-600">|</span>
+              <span className="text-emerald-700 dark:text-emerald-400">
                 AC: <strong>{history?.acceptedAttempts ?? 0}</strong>
               </span>
-              <span className="text-rose-700">
+              <span className="text-rose-700 dark:text-rose-400">
                 Fail: <strong>{history?.failedAttempts ?? 0}</strong>
               </span>
               {history?.attemptsBeforeFirstAcceptance != null && (
@@ -387,8 +411,8 @@ export default function QuestionDetailPage() {
       {/* Side-by-Side Split: Left = Description & Notes | Right = Code Editor & Compiler */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Left Pane: Problem Description & Personal Notes */}
-        <div className="lg:col-span-5 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm flex flex-col">
-          <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-3 mb-4">
+        <div className="lg:col-span-5 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm flex flex-col">
+          <div className="flex items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3 mb-4">
             <div className="flex gap-4 text-sm font-semibold">
               <button
                 onClick={() => setLeftTab('description')}
@@ -462,27 +486,37 @@ export default function QuestionDetailPage() {
         </div>
 
         {/* Right Pane: Code Editor & Compiler */}
-        <div className="lg:col-span-7 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm space-y-4">
-          <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-            <div className="flex items-center gap-2 font-bold text-slate-900 text-sm">
-              <Terminal className="w-4 h-4 text-indigo-600" /> Code Editor &amp; Compiler
+        <div className="lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm space-y-4">
+          <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
+            <div className="flex items-center gap-2 font-bold text-slate-900 dark:text-white text-sm">
+              <Terminal className="w-4 h-4 text-indigo-600 dark:text-indigo-400" /> Code Editor &amp; Compiler
             </div>
-            <select
-              value={editorLang}
-              onChange={(e) => handleLangChange(e.target.value)}
-              className="text-xs font-semibold bg-slate-100 border border-slate-200 rounded-lg px-2.5 py-1.5 text-slate-800"
-            >
-              <option value="C++">C++ (GCC)</option>
-              <option value="Java">Java (15)</option>
-              <option value="Python">Python 3</option>
-              <option value="JavaScript">JavaScript (Node)</option>
-            </select>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={resetStarterCode}
+                title="Reset to starter template"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white px-2 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+              >
+                <RotateCcw className="w-3.5 h-3.5" /> Reset
+              </button>
+              <select
+                value={editorLang}
+                onChange={(e) => handleLangChange(e.target.value)}
+                className="text-xs font-semibold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-800 dark:text-slate-200"
+              >
+                <option value="C++">C++ (GCC)</option>
+                <option value="Java">Java (15)</option>
+                <option value="Python">Python 3</option>
+                <option value="JavaScript">JavaScript (Node)</option>
+              </select>
+            </div>
           </div>
 
           <textarea
             rows={16}
             value={code}
-            onChange={(e) => setCode(e.target.value)}
+            onChange={(e) => updateCode(e.target.value)}
             onKeyDown={handleKeyDown}
             spellCheck={false}
             className="w-full p-4 rounded-xl bg-[#0f172a] text-slate-100 font-mono text-xs leading-relaxed border border-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 resize-y"
@@ -490,30 +524,30 @@ export default function QuestionDetailPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label className="block text-[11px] font-semibold text-slate-500 mb-1">Custom Input (stdin)</label>
+              <label className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Custom Input (stdin)</label>
               <textarea
                 rows={2}
                 value={stdin}
                 onChange={(e) => setStdin(e.target.value)}
                 placeholder="e.g., [2,7,11,15]&#10;9"
-                className="w-full p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-xs"
+                className="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-mono text-xs"
               />
             </div>
             <div>
-              <label className="block text-[11px] font-semibold text-slate-500 mb-1">Expected Output (optional)</label>
+              <label className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Expected Output (optional)</label>
               <textarea
                 rows={2}
                 value={expectedOutput}
                 onChange={(e) => setExpectedOutput(e.target.value)}
                 placeholder="Leave blank to just run & inspect stdout"
-                className="w-full p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-xs"
+                className="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-mono text-xs"
               />
             </div>
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-3">
             <span className="text-xs text-slate-400">
-              Tip: Press <kbd className="px-1.5 py-0.5 bg-slate-100 rounded border text-[10px]">Tab</kbd> to indent
+              <kbd className="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded border dark:border-slate-700 text-[10px]">Ctrl/Cmd + Enter</kbd> to Run • <kbd className="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded border dark:border-slate-700 text-[10px]">Tab</kbd> to indent
             </span>
             <div className="flex items-center gap-2.5">
               <button

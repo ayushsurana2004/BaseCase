@@ -1,0 +1,64 @@
+const BASE_URL = '/api';
+
+function getToken() {
+  return localStorage.getItem('dsa_token');
+}
+
+async function request(path, options = {}) {
+  const token = getToken();
+  const headers = {
+    'Content-Type': 'application/json',
+    ...(options.headers || {}),
+  };
+  if (token) {
+    headers['Authorization'] = `Bearer ${token}`;
+  }
+
+  const res = await fetch(`${BASE_URL}${path}`, {
+    ...options,
+    headers,
+  });
+
+  if (res.status === 401 || res.status === 403) {
+    if (!path.startsWith('/auth/')) {
+      localStorage.removeItem('dsa_token');
+      localStorage.removeItem('dsa_user');
+      window.location.href = '/login';
+    }
+  }
+
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(data.error || `Request failed (${res.status})`);
+  }
+  return data;
+}
+
+export const api = {
+  // Auth
+  register: (body) => request('/auth/register', { method: 'POST', body: JSON.stringify(body) }),
+  login: (body) => request('/auth/login', { method: 'POST', body: JSON.stringify(body) }),
+  demoLogin: () => request('/auth/demo', { method: 'POST' }),
+  me: () => request('/auth/me'),
+
+  // Sheets & Questions
+  getSheets: () => request('/sheets'),
+  getQuestions: (sheetId) => request(sheetId ? `/sheets/${sheetId}/questions` : '/sheet-questions'),
+  getQuestionDetail: (id) => request(`/sheet-questions/${id}`),
+
+  // Progress
+  updateProgress: (id, body) => request(`/sheet-questions/${id}/progress`, { method: 'PUT', body: JSON.stringify(body) }),
+
+  // Attempts
+  getAttempts: (id) => request(`/sheet-questions/${id}/attempts`),
+  recordAttempt: (id, body) => request(`/sheet-questions/${id}/attempts`, { method: 'POST', body: JSON.stringify(body) }),
+  getAttemptStats: (range = 'all') => request(`/attempts/statistics?range=${range}`),
+
+  // Dashboard
+  getOverview: (range = 'all') => request(`/dashboard/overview?range=${range}`),
+  getDashboardSheets: (range = 'all') => request(`/dashboard/sheets?range=${range}`),
+  getDifficulty: (range = 'all') => request(`/dashboard/difficulty?range=${range}`),
+  getTopics: (range = 'all') => request(`/dashboard/topics?range=${range}`),
+  getWeakAreas: (range = 'all') => request(`/dashboard/weak-areas?range=${range}`),
+  getRecentActivity: (limit = 10) => request(`/dashboard/recent-activity?limit=${limit}`),
+};

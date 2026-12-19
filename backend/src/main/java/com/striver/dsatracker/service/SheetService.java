@@ -1,0 +1,127 @@
+package com.striver.dsatracker.service;
+
+import com.striver.dsatracker.dto.SheetDto.*;
+import com.striver.dsatracker.entity.*;
+import com.striver.dsatracker.exception.ResourceNotFoundException;
+import com.striver.dsatracker.repository.*;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.util.*;
+import java.util.stream.Collectors;
+
+@Service
+@Transactional(readOnly = true)
+public class SheetService {
+
+    private final SheetRepository sheetRepository;
+    private final SheetQuestionRepository sheetQuestionRepository;
+    private final UserQuestionProgressRepository progressRepository;
+    private final QuestionAttemptRepository attemptRepository;
+
+    public SheetService(
+        SheetRepository sheetRepository,
+        SheetQuestionRepository sheetQuestionRepository,
+        UserQuestionProgressRepository progressRepository,
+        QuestionAttemptRepository attemptRepository
+    ) {
+        this.sheetRepository = sheetRepository;
+        this.sheetQuestionRepository = sheetQuestionRepository;
+        this.progressRepository = progressRepository;
+        this.attemptRepository = attemptRepository;
+    }
+
+    public List<SheetSummaryDto> getAllSheets() {
+        return sheetRepository.findAll().stream()
+            .sorted(Comparator.comparing(Sheet::getId))
+            .map(s -> new SheetSummaryDto(s.getId(), s.getName(), s.getSlug(), s.getDescription(), s.getSourceUrl(), s.getTotalQuestions()))
+            .toList();
+    }
+
+    public SheetSummaryDto getSheetById(Long id) {
+        Sheet s = sheetRepository.findById(id)
+            .orElseThrow(() -> new ResourceNotFoundException("Sheet not found: " + id));
+        return new SheetSummaryDto(s.getId(), s.getName(), s.getSlug(), s.getDescription(), s.getSourceUrl(), s.getTotalQuestions());
+    }
+
+    public List<SheetQuestionDto> getQuestions(Long userId, Long sheetId) {
+        List<SheetQuestion> questions = (sheetId == null)
+            ? sheetQuestionRepository.findAllWithDetails()
+            : sheetQuestionRepository.findBySheetIdWithDetails(sheetId);
+
+        List<UserQuestionProgress> progressList = (sheetId == null)
+            ? progressRepository.findAllByUserIdWithDetails(userId)
+            : progressRepository.findByUserIdAndSheetIdWithDetails(userId, sheetId);
+
+        Map<Long, UserQuestionProgress> progressMap = progressList.stream()
+            .collect(Collectors.toMap(p -> p.getSheetQuestion().getId(), p -> p, (a, b) -> a));
+
+        Map<Long, Integer> attemptCounts = new HashMap<>();
+        for (QuestionAttempt qa : attemptRepository.findAllByUserIdWithDetails(userId)) {
+            attemptCounts.merge(qa.getSheetQuestion().getId(), 1, Integer::sum);
+        }
+
+        return questions.stream().map(sq -> {
+            UserQuestionProgress p = progressMap.get(sq.getId());
+            return new SheetQuestionDto(
+                sq.getId(),
+                sq.getSheet().getId(),
+                sq.getSheet().getName(),
+                sq.getSheet().getSlug(),
+                sq.getQuestion().getId(),
+                sq.getQuestion().getTitle(),
+                sq.getQuestion().getSlug(),
+                sq.getQuestion().getDifficulty(),
+                sq.getQuestionNumber(),
+                sq.getDisplayOrder(),
+                sq.getTopic().getId(),
+                sq.getTopic().getName(),
+                sq.getTopic().getSlug(),
+                sq.getChapter(),
+                sq.getSection(),
+                sq.getPattern(),
+                sq.getQuestion().getLeetcodeUrl(),
+                sq.getQuestion().getTufUrl(),
+                p != null ? p.getStatus() : SolvingStatus.NOT_STARTED,
+                p != null && p.isFavourite(),
+                p != null && p.isNeedsRevision(),
+                attemptCounts.getOrDefault(sq.getId(), 0),
+                p != null ? p.getLastAttemptedAt() : null,
+                p != null ? p.getSolvedAt() : null
+            );
+        }).toList();
+    }
+
+    public SheetQuestionDetailDto getQuestionDetail(Long userId, Long sheetQuestionId) {
+        SheetQuestion sq = sheetQuestionRepository.findByIdWithDetails(sheetQuestionId)
+            .orElseThrow(() -> new ResourceNotFoundException("Sheet question not found: " + sheetQuestionId));
+        UserQuestionProgress p = progressRepository.findByUserIdAndSheetQuestionId(userId, sheetQuestionId).orElse(null);
+
+        return new SheetQuestionDetailDto(
+            sq.getId(),
+            sq.getSheet().getId(),
+            sq.getSheet().getName(),
+            sq.getSheet().getSlug(),
+            sq.getQuestion().getId(),
+            sq.getQuestion().getTitle(),
+            sq.getQuestion().getSlug(),
+            sq.getQuestion().getDifficulty(),
+            sq.getQuestion().getDescription(),
+            sq.getQuestionNumber(),
+            sq.getTopic().getName(),
+            sq.getChapter(),
+            sq.getSection(),
+            sq.getPattern(),
+            sq.getQuestion().getLeetcodeUrl(),
+            sq.getQuestion().getGfgUrl(),
+            sq.getQuestion().getTufUrl(),
+            p != null ? p.getStatus() : SolvingStatus.NOT_STARTED,
+            p != null && p.isFavourite(),
+            p != null && p.isNeedsRevision(),
+            p != null ? p.getPersonalNotes() : "",
+            p != null ? p.getFirstAttemptedAt() : null,
+            p != null ? p.getLastAttemptedAt() : null,
+            p != null ? p.getSolvedAt() : null
+        );
+    }
+}

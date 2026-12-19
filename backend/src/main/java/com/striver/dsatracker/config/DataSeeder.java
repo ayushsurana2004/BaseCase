@@ -26,6 +26,7 @@ public class DataSeeder implements CommandLineRunner {
     private final QuestionAttemptRepository attemptRepository;
     private final PasswordEncoder passwordEncoder;
     private final ObjectMapper objectMapper;
+    private final com.striver.dsatracker.service.CatalogueCacheService catalogueCacheService;
 
     public DataSeeder(
         SheetRepository sheetRepository,
@@ -36,7 +37,8 @@ public class DataSeeder implements CommandLineRunner {
         UserQuestionProgressRepository progressRepository,
         QuestionAttemptRepository attemptRepository,
         PasswordEncoder passwordEncoder,
-        ObjectMapper objectMapper
+        ObjectMapper objectMapper,
+        com.striver.dsatracker.service.CatalogueCacheService catalogueCacheService
     ) {
         this.sheetRepository = sheetRepository;
         this.topicRepository = topicRepository;
@@ -47,6 +49,7 @@ public class DataSeeder implements CommandLineRunner {
         this.attemptRepository = attemptRepository;
         this.passwordEncoder = passwordEncoder;
         this.objectMapper = objectMapper;
+        this.catalogueCacheService = catalogueCacheService;
     }
 
     private record SeedQuestionItem(
@@ -81,6 +84,7 @@ public class DataSeeder implements CommandLineRunner {
         if (userRepository.count() == 0) {
             seedDemoUserAndSampleActivity();
         }
+        catalogueCacheService.evict();
     }
 
     private void ensureLeetCodeBankSeeded() throws Exception {

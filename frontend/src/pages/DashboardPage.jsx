@@ -54,9 +54,8 @@ export default function DashboardPage() {
       api.getWeakAreas(range),
       api.getRecentActivity(8),
       api.getAttemptStats(range),
-      api.getQuestions(),
     ])
-      .then(([ov, sh, df, tp, wk, rc, as, qs]) => {
+      .then(([ov, sh, df, tp, wk, rc, as]) => {
         if (!active) return;
         setOverview(ov);
         setSheets(sh);
@@ -65,9 +64,14 @@ export default function DashboardPage() {
         setWeakAreas(wk);
         setRecent(rc);
         setAttemptStats(as);
-        setAllQuestions(qs);
       })
       .finally(() => active && setLoading(false));
+
+    api.getQuestions()
+      .then((qs) => {
+        if (active) setAllQuestions(qs);
+      })
+      .catch(() => {});
     return () => { active = false; };
   }, [range]);
 

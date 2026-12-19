@@ -32,6 +32,7 @@ public class SheetDto {
         String section,
         String pattern,
         String leetcodeUrl,
+        String gfgUrl,
         String tufUrl,
         SolvingStatus status,
         boolean isFavourite,

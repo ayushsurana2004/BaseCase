@@ -4,6 +4,7 @@ import com.striver.dsatracker.dto.SheetDto.*;
 import com.striver.dsatracker.entity.*;
 import com.striver.dsatracker.exception.ResourceNotFoundException;
 import com.striver.dsatracker.repository.*;
+import com.striver.dsatracker.repository.SheetQuestionRepository.SheetQuestionLight;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -19,19 +20,22 @@ public class SheetService {
     private final UserQuestionProgressRepository progressRepository;
     private final QuestionAttemptRepository attemptRepository;
     private final LeetCodeSyncService leetCodeSyncService;
+    private final CatalogueCacheService catalogueCacheService;
 
     public SheetService(
         SheetRepository sheetRepository,
         SheetQuestionRepository sheetQuestionRepository,
         UserQuestionProgressRepository progressRepository,
         QuestionAttemptRepository attemptRepository,
-        LeetCodeSyncService leetCodeSyncService
+        LeetCodeSyncService leetCodeSyncService,
+        CatalogueCacheService catalogueCacheService
     ) {
         this.sheetRepository = sheetRepository;
         this.sheetQuestionRepository = sheetQuestionRepository;
         this.progressRepository = progressRepository;
         this.attemptRepository = attemptRepository;
         this.leetCodeSyncService = leetCodeSyncService;
+        this.catalogueCacheService = catalogueCacheService;
     }
 
     public List<SheetSummaryDto> getAllSheets() {
@@ -48,9 +52,7 @@ public class SheetService {
     }
 
     public List<SheetQuestionDto> getQuestions(Long userId, Long sheetId) {
-        List<SheetQuestion> questions = (sheetId == null)
-            ? sheetQuestionRepository.findAllWithDetails()
-            : sheetQuestionRepository.findBySheetIdWithDetails(sheetId);
+        List<SheetQuestionLight> questions = catalogueCacheService.getBySheetId(sheetId);
 
         List<UserQuestionProgress> progressList = (sheetId == null)
             ? progressRepository.findAllByUserIdWithDetails(userId)
@@ -65,30 +67,31 @@ public class SheetService {
         }
 
         return questions.stream().map(sq -> {
-            UserQuestionProgress p = progressMap.get(sq.getId());
+            UserQuestionProgress p = progressMap.get(sq.id());
             return new SheetQuestionDto(
-                sq.getId(),
-                sq.getSheet().getId(),
-                sq.getSheet().getName(),
-                sq.getSheet().getSlug(),
-                sq.getQuestion().getId(),
-                sq.getQuestion().getTitle(),
-                sq.getQuestion().getSlug(),
-                sq.getQuestion().getDifficulty(),
-                sq.getQuestionNumber(),
-                sq.getDisplayOrder(),
-                sq.getTopic().getId(),
-                sq.getTopic().getName(),
-                sq.getTopic().getSlug(),
-                sq.getChapter(),
-                sq.getSection(),
-                sq.getPattern(),
-                sq.getQuestion().getLeetcodeUrl(),
-                sq.getQuestion().getTufUrl(),
+                sq.id(),
+                sq.sheetId(),
+                sq.sheetName(),
+                sq.sheetSlug(),
+                sq.questionId(),
+                sq.title(),
+                sq.slug(),
+                sq.difficulty(),
+                sq.questionNumber(),
+                sq.displayOrder(),
+                sq.topicId(),
+                sq.topicName(),
+                sq.topicSlug(),
+                sq.chapter(),
+                sq.section(),
+                sq.pattern(),
+                sq.leetcodeUrl(),
+                sq.gfgUrl(),
+                sq.tufUrl(),
                 p != null ? p.getStatus() : SolvingStatus.NOT_STARTED,
                 p != null && p.isFavourite(),
                 p != null && p.isNeedsRevision(),
-                attemptCounts.getOrDefault(sq.getId(), 0),
+                attemptCounts.getOrDefault(sq.id(), 0),
                 p != null ? p.getLastAttemptedAt() : null,
                 p != null ? p.getSolvedAt() : null
             );

@@ -3,6 +3,7 @@ package com.striver.dsatracker.service;
 import com.striver.dsatracker.dto.DashboardDto.*;
 import com.striver.dsatracker.entity.*;
 import com.striver.dsatracker.repository.*;
+import com.striver.dsatracker.repository.SheetQuestionRepository.SheetQuestionLight;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -15,18 +16,18 @@ import java.util.stream.Collectors;
 public class DashboardService {
 
     private final SheetRepository sheetRepository;
-    private final SheetQuestionRepository sheetQuestionRepository;
+    private final CatalogueCacheService catalogueCacheService;
     private final UserQuestionProgressRepository progressRepository;
     private final QuestionAttemptRepository attemptRepository;
 
     public DashboardService(
         SheetRepository sheetRepository,
-        SheetQuestionRepository sheetQuestionRepository,
+        CatalogueCacheService catalogueCacheService,
         UserQuestionProgressRepository progressRepository,
         QuestionAttemptRepository attemptRepository
     ) {
         this.sheetRepository = sheetRepository;
-        this.sheetQuestionRepository = sheetQuestionRepository;
+        this.catalogueCacheService = catalogueCacheService;
         this.progressRepository = progressRepository;
         this.attemptRepository = attemptRepository;
     }
@@ -39,9 +40,9 @@ public class DashboardService {
     }
 
     public OverviewResponse getOverview(Long userId, String range) {
-        List<SheetQuestion> allSq = sheetQuestionRepository.findAllWithDetails();
+        List<SheetQuestionLight> allSq = catalogueCacheService.getAll();
         long totalSheetEntries = allSq.size();
-        long totalUniqueQuestions = allSq.stream().map(sq -> sq.getQuestion().getId()).distinct().count();
+        long totalUniqueQuestions = allSq.stream().map(SheetQuestionLight::questionId).distinct().count();
 
         List<UserQuestionProgress> progressList = progressRepository.findAllByUserIdWithDetails(userId);
 
@@ -108,7 +109,7 @@ public class DashboardService {
         List<Sheet> sheets = sheetRepository.findAll().stream()
             .sorted(Comparator.comparing(Sheet::getId))
             .toList();
-        List<SheetQuestion> allSq = sheetQuestionRepository.findAllWithDetails();
+        List<SheetQuestionLight> allSq = catalogueCacheService.getAll();
         List<UserQuestionProgress> progressList = progressRepository.findAllByUserIdWithDetails(userId);
         LocalDateTime since = resolveSince(range);
         List<QuestionAttempt> attempts = (since == null)
@@ -120,14 +121,14 @@ public class DashboardService {
 
         List<SheetProgressCard> cards = new ArrayList<>();
         for (Sheet sheet : sheets) {
-            List<SheetQuestion> sheetSqs = allSq.stream()
-                .filter(sq -> sq.getSheet().getId().equals(sheet.getId()))
+            List<SheetQuestionLight> sheetSqs = allSq.stream()
+                .filter(sq -> sq.sheetId().equals(sheet.getId()))
                 .toList();
             long total = sheetSqs.size();
             long solved = 0;
             long attempted = 0;
-            for (SheetQuestion sq : sheetSqs) {
-                UserQuestionProgress p = progressMap.get(sq.getId());
+            for (SheetQuestionLight sq : sheetSqs) {
+                UserQuestionProgress p = progressMap.get(sq.id());
                 if (p != null) {
                     if (p.getStatus() == SolvingStatus.SOLVED) solved++;
                     else if (p.getStatus() == SolvingStatus.ATTEMPTED) attempted++;
@@ -161,7 +162,7 @@ public class DashboardService {
     }
 
     public DifficultyBreakdownResponse getDifficultyBreakdown(Long userId, String range) {
-        List<SheetQuestion> allSq = sheetQuestionRepository.findAllWithDetails();
+        List<SheetQuestionLight> allSq = catalogueCacheService.getAll();
         List<UserQuestionProgress> progressList = progressRepository.findAllByUserIdWithDetails(userId);
         LocalDateTime since = resolveSince(range);
         List<QuestionAttempt> attempts = (since == null)
@@ -173,12 +174,12 @@ public class DashboardService {
 
         List<DifficultyStatsItem> combined = computeDifficultyStats(allSq, progressMap, attempts);
         List<DifficultyStatsItem> a2z = computeDifficultyStats(
-            allSq.stream().filter(sq -> sq.getSheet().getSlug().equals("striver-a2z")).toList(),
+            allSq.stream().filter(sq -> sq.sheetSlug().equals("striver-a2z")).toList(),
             progressMap,
             attempts.stream().filter(a -> a.getSheetQuestion().getSheet().getSlug().equals("striver-a2z")).toList()
         );
         List<DifficultyStatsItem> s180 = computeDifficultyStats(
-            allSq.stream().filter(sq -> sq.getSheet().getSlug().equals("striver-180")).toList(),
+            allSq.stream().filter(sq -> sq.sheetSlug().equals("striver-180")).toList(),
             progressMap,
             attempts.stream().filter(a -> a.getSheetQuestion().getSheet().getSlug().equals("striver-180")).toList()
         );
@@ -187,20 +188,20 @@ public class DashboardService {
     }
 
     private List<DifficultyStatsItem> computeDifficultyStats(
-        List<SheetQuestion> sqs,
+        List<SheetQuestionLight> sqs,
         Map<Long, UserQuestionProgress> progressMap,
         List<QuestionAttempt> attempts
     ) {
         List<DifficultyStatsItem> items = new ArrayList<>();
         for (Difficulty diff : Difficulty.values()) {
-            List<SheetQuestion> matching = sqs.stream()
-                .filter(sq -> sq.getQuestion().getDifficulty() == diff)
+            List<SheetQuestionLight> matching = sqs.stream()
+                .filter(sq -> sq.difficulty() == diff)
                 .toList();
             long total = matching.size();
             long solved = 0;
             long attempted = 0;
-            for (SheetQuestion sq : matching) {
-                UserQuestionProgress p = progressMap.get(sq.getId());
+            for (SheetQuestionLight sq : matching) {
+                UserQuestionProgress p = progressMap.get(sq.id());
                 if (p != null) {
                     if (p.getStatus() == SolvingStatus.SOLVED) solved++;
                     else if (p.getStatus() == SolvingStatus.ATTEMPTED) attempted++;
@@ -222,7 +223,7 @@ public class DashboardService {
     }
 
     public List<TopicAnalysisItem> getTopicAnalysis(Long userId, String range) {
-        List<SheetQuestion> allSq = sheetQuestionRepository.findAllWithDetails();
+        List<SheetQuestionLight> allSq = catalogueCacheService.getAll();
         List<UserQuestionProgress> progressList = progressRepository.findAllByUserIdWithDetails(userId);
         LocalDateTime since = resolveSince(range);
         List<QuestionAttempt> attempts = (since == null)
@@ -232,21 +233,21 @@ public class DashboardService {
         Map<Long, UserQuestionProgress> progressMap = progressList.stream()
             .collect(Collectors.toMap(p -> p.getSheetQuestion().getId(), p -> p, (a, b) -> a));
 
-        Map<Long, List<SheetQuestion>> byTopic = allSq.stream()
-            .collect(Collectors.groupingBy(sq -> sq.getTopic().getId(), LinkedHashMap::new, Collectors.toList()));
+        Map<Long, List<SheetQuestionLight>> byTopic = allSq.stream()
+            .collect(Collectors.groupingBy(SheetQuestionLight::topicId, LinkedHashMap::new, Collectors.toList()));
 
         Map<Long, List<QuestionAttempt>> attemptsByTopic = attempts.stream()
             .collect(Collectors.groupingBy(a -> a.getSheetQuestion().getTopic().getId()));
 
         List<TopicAnalysisItem> result = new ArrayList<>();
-        for (Map.Entry<Long, List<SheetQuestion>> entry : byTopic.entrySet()) {
-            List<SheetQuestion> sqs = entry.getValue();
-            Topic topic = sqs.get(0).getTopic();
+        for (Map.Entry<Long, List<SheetQuestionLight>> entry : byTopic.entrySet()) {
+            List<SheetQuestionLight> sqs = entry.getValue();
+            SheetQuestionLight first = sqs.get(0);
             long total = sqs.size();
             long solved = 0;
             long attempted = 0;
-            for (SheetQuestion sq : sqs) {
-                UserQuestionProgress p = progressMap.get(sq.getId());
+            for (SheetQuestionLight sq : sqs) {
+                UserQuestionProgress p = progressMap.get(sq.id());
                 if (p != null) {
                     if (p.getStatus() == SolvingStatus.SOLVED) solved++;
                     else if (p.getStatus() == SolvingStatus.ATTEMPTED) attempted++;
@@ -255,16 +256,16 @@ public class DashboardService {
             long notStarted = total - solved - attempted;
             double compPct = total == 0 ? 0.0 : round1((solved * 100.0) / total);
 
-            List<QuestionAttempt> topicAttempts = attemptsByTopic.getOrDefault(topic.getId(), List.of());
+            List<QuestionAttempt> topicAttempts = attemptsByTopic.getOrDefault(first.topicId(), List.of());
             long totalSub = topicAttempts.size();
             long accSub = topicAttempts.stream().filter(a -> a.getResult() == AttemptResult.ACCEPTED).count();
             Double accPct = totalSub == 0 ? null : round1((accSub * 100.0) / totalSub);
             Double avgAttempts = computeAvgAttemptsToSolve(topicAttempts);
 
             result.add(new TopicAnalysisItem(
-                topic.getId(),
-                topic.getName(),
-                topic.getSlug(),
+                first.topicId(),
+                first.topicName(),
+                first.topicSlug(),
                 total,
                 solved,
                 attempted,

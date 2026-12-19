@@ -59,6 +59,8 @@ public class SheetDto {
         String leetcodeUrl,
         String gfgUrl,
         String tufUrl,
+        String sampleInput,
+        String sampleOutput,
         SolvingStatus status,
         boolean isFavourite,
         boolean needsRevision,

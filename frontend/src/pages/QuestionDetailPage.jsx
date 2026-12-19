@@ -94,6 +94,8 @@ export default function QuestionDetailPage() {
       setDetail(d);
       setHistory(h);
       setNotes(d.personalNotes || '');
+      if (d.sampleInput) setStdin(d.sampleInput);
+      if (d.sampleOutput) setExpectedOutput(d.sampleOutput);
     } finally {
       setLoading(false);
     }
@@ -338,6 +340,30 @@ export default function QuestionDetailPage() {
 
           {tab === 'compiler' ? (
             <div className="space-y-4">
+              {/* Inline Problem Statement, Examples & Constraints */}
+              <div className="rounded-xl bg-slate-50 border border-slate-200/80 p-4">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                    Problem Statement &amp; Examples
+                  </span>
+                  {(detail.sampleInput || detail.sampleOutput) && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setStdin(detail.sampleInput || '');
+                        setExpectedOutput(detail.sampleOutput || '');
+                      }}
+                      className="text-xs font-semibold text-indigo-600 hover:text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-lg"
+                    >
+                      Load Sample Testcase
+                    </button>
+                  )}
+                </div>
+                <pre className="whitespace-pre-wrap font-sans text-xs sm:text-sm text-slate-700 leading-relaxed max-h-56 overflow-y-auto">
+                  {detail.description}
+                </pre>
+              </div>
+
               <textarea
                 rows={13}
                 value={code}

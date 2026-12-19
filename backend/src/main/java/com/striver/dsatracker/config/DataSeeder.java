@@ -61,7 +61,9 @@ public class DataSeeder implements CommandLineRunner {
         String slug,
         String leetcodeUrl,
         String tufUrl,
-        String description
+        String description,
+        String sampleInput,
+        String sampleOutput
     ) {}
 
     @Override
@@ -140,6 +142,8 @@ public class DataSeeder implements CommandLineRunner {
                 q.setDescription(item.description());
                 q.setLeetcodeUrl(item.leetcodeUrl());
                 q.setTufUrl(item.tufUrl());
+                q.setSampleInput(item.sampleInput());
+                q.setSampleOutput(item.sampleOutput());
                 return questionRepository.save(q);
             });
 

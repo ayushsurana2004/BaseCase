@@ -11,7 +11,9 @@
     "slug": "majority-element-i",
     "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
     "tufUrl": "https://takeuforward.org/practice/dsa/majority-element-i?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Majority Element-I' (EASY) under Arrays — Linear Scan pattern."
+    "description": "Given an array nums of size n, return the majority element.\nThe majority element is the element that appears more than ⌊n / 2⌋ times. You may assume that the majority element always exists in the array.\n\nExample 1:\nInput: nums = [3, 2, 3]\nOutput: 3\n\nExample 2:\nInput: nums = [2, 2, 1, 1, 1, 2, 2]\nOutput: 2\n\nConstraints:\n• 1 <= n <= 5 * 10^4\n• -10^9 <= nums[i] <= 10^9\n• Follow-up: Solve in O(n) time and O(1) space (Moore's Voting Algorithm).",
+    "sampleInput": "7\n2 2 1 1 1 2 2",
+    "sampleOutput": "2"
   },
   {
     "questionNumber": 2,
@@ -25,7 +27,9 @@
     "slug": "kadane-s-algorithm",
     "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
     "tufUrl": "https://takeuforward.org/practice/dsa/kadane-s-algorithm?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Kadane's Algorithm' (MEDIUM) under Arrays — Linear Scan pattern."
+    "description": "Given an integer array nums, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum.\n\nExample 1:\nInput: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]\nOutput: 6\nExplanation: The subarray [4, -1, 2, 1] has the largest sum 6.\n\nExample 2:\nInput: nums = [1]\nOutput: 1\n\nConstraints:\n• 1 <= nums.length <= 10^5\n• -10^4 <= nums[i] <= 10^4",
+    "sampleInput": "9\n-2 1 -3 4 -1 2 1 -5 4",
+    "sampleOutput": "6"
   },
   {
     "questionNumber": 3,
@@ -39,7 +43,9 @@
     "slug": "majority-element-ii",
     "leetcodeUrl": "https://leetcode.com/problems/majority-element-ii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/majority-element-ii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Majority Element-II' (MEDIUM) under Arrays — Linear Scan pattern."
+    "description": "Given an integer array of size n, find all elements that appear more than ⌊n / 3⌋ times.\n\nExample 1:\nInput: nums = [3, 2, 3]\nOutput: [3]\n\nExample 2:\nInput: nums = [1, 2]\nOutput: [1, 2]\n\nConstraints:\n• 1 <= nums.length <= 5 * 10^4\n• -10^9 <= nums[i] <= 10^9",
+    "sampleInput": "3\n3 2 3",
+    "sampleOutput": "3"
   },
   {
     "questionNumber": 4,
@@ -53,7 +59,9 @@
     "slug": "maximum-product-subarray-in-an-array",
     "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
     "tufUrl": "https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Maximum Product Subarray in an Array' (MEDIUM) under Arrays — Linear Scan pattern."
+    "description": "Given an integer array nums, find a subarray that has the largest product, and return the product.\n\nExample 1:\nInput: nums = [2, 3, -2, 4]\nOutput: 6\nExplanation: [2, 3] has the largest product 6.\n\nExample 2:\nInput: nums = [-2, 0, -1]\nOutput: 0\n\nConstraints:\n• 1 <= nums.length <= 2 * 10^4\n• -10 <= nums[i] <= 10",
+    "sampleInput": "4\n2 3 -2 4",
+    "sampleOutput": "6"
   },
   {
     "questionNumber": 5,
@@ -67,7 +75,9 @@
     "slug": "sort-an-array-of-0-s-1-s-and-2-s",
     "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
     "tufUrl": "https://takeuforward.org/practice/dsa/sort-an-array-of-0-s-1-s-and-2-s?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Sort an array of 0's 1's and 2's' (MEDIUM) under Arrays — Two Pointers pattern."
+    "description": "Given an array nums with n objects colored red (0), white (1), or blue (2), sort them in-place so that objects of the same color are adjacent, in the order 0, 1, and 2 (Dutch National Flag Algorithm).\n\nExample 1:\nInput: nums = [2, 0, 2, 1, 1, 0]\nOutput: [0, 0, 1, 1, 2, 2]\n\nExample 2:\nInput: nums = [2, 0, 1]\nOutput: [0, 1, 2]\n\nConstraints:\n• 1 <= n <= 300\n• nums[i] is 0, 1, or 2",
+    "sampleInput": "6\n2 0 2 1 1 0",
+    "sampleOutput": "0 0 1 1 2 2"
   },
   {
     "questionNumber": 6,
@@ -81,7 +91,9 @@
     "slug": "3-sum",
     "leetcodeUrl": "https://leetcode.com/problems/3sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/3-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve '3 Sum' (MEDIUM) under Arrays — Two Pointers pattern."
+    "description": "Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j, i != k, j != k, and nums[i] + nums[j] + nums[k] == 0. The solution set must not contain duplicate triplets.\n\nExample 1:\nInput: nums = [-1, 0, 1, 2, -1, -4]\nOutput: [[-1, -1, 2], [-1, 0, 1]]\n\nExample 2:\nInput: nums = [0, 1, 1]\nOutput: []\n\nConstraints:\n• 3 <= nums.length <= 3000\n• -10^5 <= nums[i] <= 10^5",
+    "sampleInput": "6\n-1 0 1 2 -1 -4",
+    "sampleOutput": "-1 -1 2\n-1 0 1"
   },
   {
     "questionNumber": 7,
@@ -95,7 +107,9 @@
     "slug": "next-permutation",
     "leetcodeUrl": "https://leetcode.com/problems/next-permutation/",
     "tufUrl": "https://takeuforward.org/practice/dsa/next-permutation?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Next Permutation' (MEDIUM) under Arrays — Two Pointers pattern."
+    "description": "Find the lexicographically next greater permutation of an integer array nums. If such arrangement is not possible, rearrange it as the lowest possible order (sorted in ascending order). Must be done in-place with O(1) extra memory.\n\nExample 1:\nInput: nums = [1, 2, 3]\nOutput: [1, 3, 2]\n\nExample 2:\nInput: nums = [3, 2, 1]\nOutput: [1, 2, 3]\n\nConstraints:\n• 1 <= nums.length <= 100\n• 0 <= nums[i] <= 100",
+    "sampleInput": "3\n1 2 3",
+    "sampleOutput": "1 3 2"
   },
   {
     "questionNumber": 8,
@@ -109,7 +123,9 @@
     "slug": "4-sum",
     "leetcodeUrl": "https://leetcode.com/problems/4sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/4-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve '4 Sum' (MEDIUM) under Arrays — Two Pointers pattern."
+    "description": "Given an array nums of n integers and an integer target, return all unique quadruplets [nums[a], nums[b], nums[c], nums[d]] such that their sum equals target.\n\nExample 1:\nInput: nums = [1, 0, -1, 0, -2, 2], target = 0\nOutput: [[-2, -1, 1, 2], [-2, 0, 0, 2], [-1, 0, 0, 1]]\n\nConstraints:\n• 1 <= nums.length <= 200\n• -10^9 <= nums[i], target <= 10^9",
+    "sampleInput": "6 0\n1 0 -1 0 -2 2",
+    "sampleOutput": "-2 -1 1 2\n-2 0 0 2\n-1 0 0 1"
   },
   {
     "questionNumber": 9,
@@ -123,7 +139,9 @@
     "slug": "merge-two-sorted-arrays-without-extra-space",
     "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
     "tufUrl": "https://takeuforward.org/practice/dsa/merge-two-sorted-arrays-without-extra-space?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Merge two sorted arrays without extra space' (EASY) under Arrays — Two Pointers pattern."
+    "description": "You are given two integer arrays nums1 and nums2, sorted in non-decreasing order, and two integers m and n. Merge nums1 and nums2 into a single sorted array in-place (or print the merged sorted array) using O(1) extra space.\n\nExample 1:\nInput: nums1 = [1, 2, 3], nums2 = [2, 5, 6]\nOutput: [1, 2, 2, 3, 5, 6]\n\nConstraints:\n• 0 <= m, n <= 200",
+    "sampleInput": "3 3\n1 2 3\n2 5 6",
+    "sampleOutput": "1 2 2 3 5 6"
   },
   {
     "questionNumber": 10,
@@ -137,7 +155,9 @@
     "slug": "trapping-rainwater",
     "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
     "tufUrl": "https://takeuforward.org/practice/dsa/trapping-rainwater?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Trapping Rainwater' (HARD) under Arrays — Two Pointers pattern."
+    "description": "Given n non-negative integers representing an elevation map where the width of each bar is 1, compute how much water it can trap after raining.\n\nExample 1:\nInput: height = [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]\nOutput: 6\n\nExample 2:\nInput: height = [4, 2, 0, 3, 2, 5]\nOutput: 9\n\nConstraints:\n• 1 <= n <= 2 * 10^4\n• 0 <= height[i] <= 10^5",
+    "sampleInput": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
+    "sampleOutput": "6"
   },
   {
     "questionNumber": 11,
@@ -151,7 +171,9 @@
     "slug": "count-inversions",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Inversions",
     "tufUrl": "https://takeuforward.org/practice/dsa/count-inversions?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Count Inversions' (HARD) under Arrays — Divide and Conquer pattern."
+    "description": "Count Inversions (HARD)\n\nTopic: Arrays • Pattern: Divide and Conquer\n\nProblem Statement:\nImplement an optimal solution for \"Count Inversions\" using the Divide and Conquer pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Arrays.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 12,
@@ -165,7 +187,9 @@
     "slug": "reverse-pairs",
     "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
     "tufUrl": "https://takeuforward.org/practice/dsa/reverse-pairs?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Reverse Pairs' (HARD) under Arrays — Divide and Conquer pattern."
+    "description": "Reverse Pairs (HARD)\n\nTopic: Arrays • Pattern: Divide and Conquer\n\nProblem Statement:\nImplement an optimal solution for \"Reverse Pairs\" using the Divide and Conquer pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Arrays.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 13,
@@ -179,7 +203,9 @@
     "slug": "two-sum",
     "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/two-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Two Sum' (EASY) under Hashing — Hashing pattern."
+    "description": "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target. You may assume each input has exactly one solution, and you may not use the same element twice.\n\nExample 1:\nInput: nums = [2, 7, 11, 15], target = 9\nOutput: [0, 1]\nExplanation: Because nums[0] + nums[1] == 9, we return [0, 1].\n\nExample 2:\nInput: nums = [3, 2, 4], target = 6\nOutput: [1, 2]\n\nConstraints:\n• 2 <= nums.length <= 10^4\n• -10^9 <= nums[i], target <= 10^9",
+    "sampleInput": "4 9\n2 7 11 15",
+    "sampleOutput": "0 1"
   },
   {
     "questionNumber": 14,
@@ -193,7 +219,9 @@
     "slug": "longest-consecutive-sequence",
     "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/",
     "tufUrl": "https://takeuforward.org/practice/dsa/longest-consecutive-sequence?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Longest Consecutive Sequence' (MEDIUM) under Hashing — Hashing pattern."
+    "description": "Given an unsorted array of integers nums, return the length of the longest consecutive elements sequence. You must write an algorithm that runs in O(n) time.\n\nExample 1:\nInput: nums = [100, 4, 200, 1, 3, 2]\nOutput: 4\nExplanation: The longest consecutive elements sequence is [1, 2, 3, 4]. Therefore its length is 4.\n\nConstraints:\n• 0 <= nums.length <= 10^5",
+    "sampleInput": "6\n100 4 200 1 3 2",
+    "sampleOutput": "4"
   },
   {
     "questionNumber": 15,
@@ -207,7 +235,9 @@
     "slug": "subarray-sum-equals-k",
     "leetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/",
     "tufUrl": "https://takeuforward.org/practice/dsa/subarray-sum-equals-k?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Subarray Sum Equals K' (MEDIUM) under Hashing — Prefix Sum + Hashing pattern."
+    "description": "Given an array of integers nums and an integer k, return the total number of subarrays whose sum equals to k.\n\nExample 1:\nInput: nums = [1, 1, 1], k = 2\nOutput: 2\n\nExample 2:\nInput: nums = [1, 2, 3], k = 3\nOutput: 2\n\nConstraints:\n• 1 <= nums.length <= 2 * 10^4",
+    "sampleInput": "3 2\n1 1 1",
+    "sampleOutput": "2"
   },
   {
     "questionNumber": 16,
@@ -221,7 +251,9 @@
     "slug": "largest-subarray-with-0-sum",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Largest%20Subarray%20with%200%20Sum",
     "tufUrl": "https://takeuforward.org/practice/dsa/largest-subarray-with-0-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Largest Subarray with 0 Sum' (MEDIUM) under Hashing — Prefix Sum + Hashing pattern."
+    "description": "Largest Subarray with 0 Sum (MEDIUM)\n\nTopic: Hashing • Pattern: Prefix Sum + Hashing\n\nProblem Statement:\nImplement an optimal solution for \"Largest Subarray with 0 Sum\" using the Prefix Sum + Hashing pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Hashing.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 17,
@@ -235,7 +267,9 @@
     "slug": "count-subarrays-with-given-xor-k",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Subarrays%20with%20Given%20XOR%20K",
     "tufUrl": "https://takeuforward.org/practice/dsa/count-subarrays-with-given-xor-k?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Count Subarrays with Given XOR K' (MEDIUM) under Hashing — Prefix XOR + Hashing pattern."
+    "description": "Count Subarrays with Given XOR K (MEDIUM)\n\nTopic: Hashing • Pattern: Prefix XOR + Hashing\n\nProblem Statement:\nImplement an optimal solution for \"Count Subarrays with Given XOR K\" using the Prefix XOR + Hashing pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Hashing.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 18,
@@ -249,7 +283,9 @@
     "slug": "find-first-and-last-position-of-element-in-sorted-array",
     "leetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
     "tufUrl": "https://takeuforward.org/practice/dsa/find-first-and-last-position-of-element-in-sorted-array?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Find First and Last Position of Element in Sorted Array' (MEDIUM) under Binary Search — Bounds pattern."
+    "description": "Find First and Last Position of Element in Sorted Array (MEDIUM)\n\nTopic: Binary Search • Pattern: Bounds\n\nProblem Statement:\nImplement an optimal solution for \"Find First and Last Position of Element in Sorted Array\" using the Bounds pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 19,
@@ -263,7 +299,9 @@
     "slug": "search-in-rotated-sorted-array",
     "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
     "tufUrl": "https://takeuforward.org/practice/dsa/search-in-rotated-sorted-array?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Search in Rotated Sorted Array' (MEDIUM) under Binary Search — Rotated Array pattern."
+    "description": "Search in Rotated Sorted Array (MEDIUM)\n\nTopic: Binary Search • Pattern: Rotated Array\n\nProblem Statement:\nImplement an optimal solution for \"Search in Rotated Sorted Array\" using the Rotated Array pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 20,
@@ -277,7 +315,9 @@
     "slug": "find-minimum-in-rotated-sorted-array",
     "leetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
     "tufUrl": "https://takeuforward.org/practice/dsa/find-minimum-in-rotated-sorted-array?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Find Minimum in Rotated Sorted Array' (MEDIUM) under Binary Search — Rotated Array pattern."
+    "description": "Find Minimum in Rotated Sorted Array (MEDIUM)\n\nTopic: Binary Search • Pattern: Rotated Array\n\nProblem Statement:\nImplement an optimal solution for \"Find Minimum in Rotated Sorted Array\" using the Rotated Array pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 21,
@@ -291,7 +331,9 @@
     "slug": "single-element-in-a-sorted-array",
     "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
     "tufUrl": "https://takeuforward.org/practice/dsa/single-element-in-a-sorted-array?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Single Element in a Sorted Array' (MEDIUM) under Binary Search — Index Parity pattern."
+    "description": "Single Element in a Sorted Array (MEDIUM)\n\nTopic: Binary Search • Pattern: Index Parity\n\nProblem Statement:\nImplement an optimal solution for \"Single Element in a Sorted Array\" using the Index Parity pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 22,
@@ -305,7 +347,9 @@
     "slug": "find-peak-element",
     "leetcodeUrl": "https://leetcode.com/problems/find-peak-element/",
     "tufUrl": "https://takeuforward.org/practice/dsa/find-peak-element?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Find Peak Element' (MEDIUM) under Binary Search — Peak Finding pattern."
+    "description": "Find Peak Element (MEDIUM)\n\nTopic: Binary Search • Pattern: Peak Finding\n\nProblem Statement:\nImplement an optimal solution for \"Find Peak Element\" using the Peak Finding pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 23,
@@ -319,7 +363,9 @@
     "slug": "find-nth-root-of-m",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20Nth%20Root%20of%20M",
     "tufUrl": "https://takeuforward.org/practice/dsa/find-nth-root-of-m?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Find Nth Root of M' (EASY) under Binary Search — BS on Answer pattern."
+    "description": "Find Nth Root of M (EASY)\n\nTopic: Binary Search • Pattern: BS on Answer\n\nProblem Statement:\nImplement an optimal solution for \"Find Nth Root of M\" using the BS on Answer pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 24,
@@ -333,7 +379,9 @@
     "slug": "koko-eating-bananas",
     "leetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/",
     "tufUrl": "https://takeuforward.org/practice/dsa/koko-eating-bananas?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Koko Eating Bananas' (MEDIUM) under Binary Search — BS on Answer pattern."
+    "description": "Koko Eating Bananas (MEDIUM)\n\nTopic: Binary Search • Pattern: BS on Answer\n\nProblem Statement:\nImplement an optimal solution for \"Koko Eating Bananas\" using the BS on Answer pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 25,
@@ -347,7 +395,9 @@
     "slug": "minimum-number-of-days-to-make-m-bouquets",
     "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
     "tufUrl": "https://takeuforward.org/practice/dsa/minimum-number-of-days-to-make-m-bouquets?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Minimum Number of Days to Make m Bouquets' (MEDIUM) under Binary Search — BS on Answer pattern."
+    "description": "Minimum Number of Days to Make m Bouquets (MEDIUM)\n\nTopic: Binary Search • Pattern: BS on Answer\n\nProblem Statement:\nImplement an optimal solution for \"Minimum Number of Days to Make m Bouquets\" using the BS on Answer pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 26,
@@ -361,7 +411,9 @@
     "slug": "aggressive-cows",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Aggressive%20Cows",
     "tufUrl": "https://takeuforward.org/practice/dsa/aggressive-cows?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Aggressive Cows' (HARD) under Binary Search — BS on Answer pattern."
+    "description": "Aggressive Cows (HARD)\n\nTopic: Binary Search • Pattern: BS on Answer\n\nProblem Statement:\nImplement an optimal solution for \"Aggressive Cows\" using the BS on Answer pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 27,
@@ -375,7 +427,9 @@
     "slug": "allocate-minimum-number-of-pages",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Allocate%20Minimum%20Number%20of%20Pages",
     "tufUrl": "https://takeuforward.org/practice/dsa/allocate-minimum-number-of-pages?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Allocate Minimum Number of Pages' (HARD) under Binary Search — BS on Answer pattern."
+    "description": "Allocate Minimum Number of Pages (HARD)\n\nTopic: Binary Search • Pattern: BS on Answer\n\nProblem Statement:\nImplement an optimal solution for \"Allocate Minimum Number of Pages\" using the BS on Answer pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 28,
@@ -389,7 +443,9 @@
     "slug": "median-of-two-sorted-arrays",
     "leetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
     "tufUrl": "https://takeuforward.org/practice/dsa/median-of-two-sorted-arrays?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Median of Two Sorted Arrays' (HARD) under Binary Search — BS on Answer pattern."
+    "description": "Median of Two Sorted Arrays (HARD)\n\nTopic: Binary Search • Pattern: BS on Answer\n\nProblem Statement:\nImplement an optimal solution for \"Median of Two Sorted Arrays\" using the BS on Answer pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 29,
@@ -403,7 +459,9 @@
     "slug": "search-a-2d-matrix",
     "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/",
     "tufUrl": "https://takeuforward.org/practice/dsa/search-a-2d-matrix?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Search a 2D Matrix' (MEDIUM) under Binary Search — 2D Binary Search pattern."
+    "description": "Search a 2D Matrix (MEDIUM)\n\nTopic: Binary Search • Pattern: 2D Binary Search\n\nProblem Statement:\nImplement an optimal solution for \"Search a 2D Matrix\" using the 2D Binary Search pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 30,
@@ -417,7 +475,9 @@
     "slug": "matrix-median",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Matrix%20Median",
     "tufUrl": "https://takeuforward.org/practice/dsa/matrix-median?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Matrix Median' (HARD) under Binary Search — 2D Binary Search pattern."
+    "description": "Matrix Median (HARD)\n\nTopic: Binary Search • Pattern: 2D Binary Search\n\nProblem Statement:\nImplement an optimal solution for \"Matrix Median\" using the 2D Binary Search pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 31,
@@ -431,7 +491,9 @@
     "slug": "longest-substring-without-repeating-characters",
     "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
     "tufUrl": "https://takeuforward.org/practice/dsa/longest-substring-without-repeating-characters?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Longest Substring Without Repeating Characters' (MEDIUM) under Sliding Window — Variable Window pattern."
+    "description": "Given a string s, find the length of the longest substring without repeating characters.\n\nExample 1:\nInput: s = \"abcabcbb\"\nOutput: 3\nExplanation: The answer is \"abc\", with the length of 3.\n\nExample 2:\nInput: s = \"bbbbb\"\nOutput: 1\n\nConstraints:\n• 0 <= s.length <= 5 * 10^4",
+    "sampleInput": "abcabcbb",
+    "sampleOutput": "3"
   },
   {
     "questionNumber": 32,
@@ -445,7 +507,9 @@
     "slug": "max-consecutive-ones-iii",
     "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/max-consecutive-ones-iii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Max Consecutive Ones III' (MEDIUM) under Sliding Window — Variable Window pattern."
+    "description": "Max Consecutive Ones III (MEDIUM)\n\nTopic: Sliding Window • Pattern: Variable Window\n\nProblem Statement:\nImplement an optimal solution for \"Max Consecutive Ones III\" using the Variable Window pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Sliding Window.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 33,
@@ -459,7 +523,9 @@
     "slug": "fruit-into-baskets",
     "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
     "tufUrl": "https://takeuforward.org/practice/dsa/fruit-into-baskets?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Fruit Into Baskets' (MEDIUM) under Sliding Window — Variable Window pattern."
+    "description": "Fruit Into Baskets (MEDIUM)\n\nTopic: Sliding Window • Pattern: Variable Window\n\nProblem Statement:\nImplement an optimal solution for \"Fruit Into Baskets\" using the Variable Window pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Sliding Window.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 34,
@@ -473,7 +539,9 @@
     "slug": "longest-repeating-character-replacement",
     "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
     "tufUrl": "https://takeuforward.org/practice/dsa/longest-repeating-character-replacement?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Longest Repeating Character Replacement' (MEDIUM) under Sliding Window — Variable Window pattern."
+    "description": "Longest Repeating Character Replacement (MEDIUM)\n\nTopic: Sliding Window • Pattern: Variable Window\n\nProblem Statement:\nImplement an optimal solution for \"Longest Repeating Character Replacement\" using the Variable Window pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Sliding Window.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 35,
@@ -487,7 +555,9 @@
     "slug": "maximum-points-you-can-obtain-from-cards",
     "leetcodeUrl": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
     "tufUrl": "https://takeuforward.org/practice/dsa/maximum-points-you-can-obtain-from-cards?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Maximum Points You Can Obtain from Cards' (MEDIUM) under Sliding Window — Fixed Window pattern."
+    "description": "Maximum Points You Can Obtain from Cards (MEDIUM)\n\nTopic: Sliding Window • Pattern: Fixed Window\n\nProblem Statement:\nImplement an optimal solution for \"Maximum Points You Can Obtain from Cards\" using the Fixed Window pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Sliding Window.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 36,
@@ -501,7 +571,9 @@
     "slug": "binary-subarrays-with-sum",
     "leetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/binary-subarrays-with-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Binary Subarrays With Sum' (MEDIUM) under Sliding Window — At Most K Pattern pattern."
+    "description": "Binary Subarrays With Sum (MEDIUM)\n\nTopic: Sliding Window • Pattern: At Most K Pattern\n\nProblem Statement:\nImplement an optimal solution for \"Binary Subarrays With Sum\" using the At Most K Pattern pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Sliding Window.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 37,
@@ -515,7 +587,9 @@
     "slug": "count-number-of-nice-subarrays",
     "leetcodeUrl": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
     "tufUrl": "https://takeuforward.org/practice/dsa/count-number-of-nice-subarrays?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Count Number of Nice Subarrays' (MEDIUM) under Sliding Window — At Most K Pattern pattern."
+    "description": "Count Number of Nice Subarrays (MEDIUM)\n\nTopic: Sliding Window • Pattern: At Most K Pattern\n\nProblem Statement:\nImplement an optimal solution for \"Count Number of Nice Subarrays\" using the At Most K Pattern pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Sliding Window.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 38,
@@ -529,7 +603,9 @@
     "slug": "subarrays-with-k-different-integers",
     "leetcodeUrl": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
     "tufUrl": "https://takeuforward.org/practice/dsa/subarrays-with-k-different-integers?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Subarrays with K Different Integers' (HARD) under Sliding Window — At Most K Pattern pattern."
+    "description": "Subarrays with K Different Integers (HARD)\n\nTopic: Sliding Window • Pattern: At Most K Pattern\n\nProblem Statement:\nImplement an optimal solution for \"Subarrays with K Different Integers\" using the At Most K Pattern pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Sliding Window.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 39,
@@ -543,7 +619,9 @@
     "slug": "minimum-window-substring",
     "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
     "tufUrl": "https://takeuforward.org/practice/dsa/minimum-window-substring?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Minimum Window Substring' (HARD) under Sliding Window — Variable Window pattern."
+    "description": "Minimum Window Substring (HARD)\n\nTopic: Sliding Window • Pattern: Variable Window\n\nProblem Statement:\nImplement an optimal solution for \"Minimum Window Substring\" using the Variable Window pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Sliding Window.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 40,
@@ -557,7 +635,9 @@
     "slug": "pow-x-n",
     "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
     "tufUrl": "https://takeuforward.org/practice/dsa/pow-x-n?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Pow(x, n)' (MEDIUM) under Recursion — Recursion pattern."
+    "description": "Pow(x, n) (MEDIUM)\n\nTopic: Recursion • Pattern: Recursion\n\nProblem Statement:\nImplement an optimal solution for \"Pow(x, n)\" using the Recursion pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Recursion.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 41,
@@ -571,7 +651,9 @@
     "slug": "generate-parentheses",
     "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
     "tufUrl": "https://takeuforward.org/practice/dsa/generate-parentheses?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Generate Parentheses' (MEDIUM) under Recursion — Subsequences pattern."
+    "description": "Generate Parentheses (MEDIUM)\n\nTopic: Recursion • Pattern: Subsequences\n\nProblem Statement:\nImplement an optimal solution for \"Generate Parentheses\" using the Subsequences pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Recursion.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 42,
@@ -585,7 +667,9 @@
     "slug": "subset-sums",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Subset%20Sums",
     "tufUrl": "https://takeuforward.org/practice/dsa/subset-sums?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Subset Sums' (MEDIUM) under Recursion — Subsequences pattern."
+    "description": "Subset Sums (MEDIUM)\n\nTopic: Recursion • Pattern: Subsequences\n\nProblem Statement:\nImplement an optimal solution for \"Subset Sums\" using the Subsequences pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Recursion.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 43,
@@ -599,7 +683,9 @@
     "slug": "subsets-ii",
     "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/subsets-ii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Subsets II' (MEDIUM) under Recursion — Subsequences pattern."
+    "description": "Subsets II (MEDIUM)\n\nTopic: Recursion • Pattern: Subsequences\n\nProblem Statement:\nImplement an optimal solution for \"Subsets II\" using the Subsequences pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Recursion.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 44,
@@ -613,7 +699,9 @@
     "slug": "combination-sum",
     "leetcodeUrl": "https://leetcode.com/problems/combination-sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/combination-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Combination Sum' (MEDIUM) under Recursion — Subsequences pattern."
+    "description": "Combination Sum (MEDIUM)\n\nTopic: Recursion • Pattern: Subsequences\n\nProblem Statement:\nImplement an optimal solution for \"Combination Sum\" using the Subsequences pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Recursion.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 45,
@@ -627,7 +715,9 @@
     "slug": "combination-sum-ii",
     "leetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/combination-sum-ii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Combination Sum II' (MEDIUM) under Recursion — Subsequences pattern."
+    "description": "Combination Sum II (MEDIUM)\n\nTopic: Recursion • Pattern: Subsequences\n\nProblem Statement:\nImplement an optimal solution for \"Combination Sum II\" using the Subsequences pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Recursion.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 46,
@@ -641,7 +731,9 @@
     "slug": "palindrome-partitioning",
     "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/",
     "tufUrl": "https://takeuforward.org/practice/dsa/palindrome-partitioning?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Palindrome Partitioning' (MEDIUM) under Backtracking — Backtracking pattern."
+    "description": "Palindrome Partitioning (MEDIUM)\n\nTopic: Backtracking • Pattern: Backtracking\n\nProblem Statement:\nImplement an optimal solution for \"Palindrome Partitioning\" using the Backtracking pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Backtracking.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 47,
@@ -655,7 +747,9 @@
     "slug": "n-queens",
     "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
     "tufUrl": "https://takeuforward.org/practice/dsa/n-queens?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'N-Queens' (HARD) under Backtracking — Backtracking pattern."
+    "description": "N-Queens (HARD)\n\nTopic: Backtracking • Pattern: Backtracking\n\nProblem Statement:\nImplement an optimal solution for \"N-Queens\" using the Backtracking pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Backtracking.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 48,
@@ -669,7 +763,9 @@
     "slug": "sudoku-solver",
     "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
     "tufUrl": "https://takeuforward.org/practice/dsa/sudoku-solver?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Sudoku Solver' (HARD) under Backtracking — Grid Backtracking pattern."
+    "description": "Sudoku Solver (HARD)\n\nTopic: Backtracking • Pattern: Grid Backtracking\n\nProblem Statement:\nImplement an optimal solution for \"Sudoku Solver\" using the Grid Backtracking pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Backtracking.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 49,
@@ -683,7 +779,9 @@
     "slug": "rat-in-a-maze",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Rat%20in%20a%20Maze",
     "tufUrl": "https://takeuforward.org/practice/dsa/rat-in-a-maze?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Rat in a Maze' (MEDIUM) under Backtracking — Grid Backtracking pattern."
+    "description": "Rat in a Maze (MEDIUM)\n\nTopic: Backtracking • Pattern: Grid Backtracking\n\nProblem Statement:\nImplement an optimal solution for \"Rat in a Maze\" using the Grid Backtracking pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Backtracking.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 50,
@@ -697,7 +795,9 @@
     "slug": "reverse-linked-list",
     "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
     "tufUrl": "https://takeuforward.org/practice/dsa/reverse-linked-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Reverse Linked List' (EASY) under Linked Lists — Pointer Reversal pattern."
+    "description": "Reverse Linked List (EASY)\n\nTopic: Linked Lists • Pattern: Pointer Reversal\n\nProblem Statement:\nImplement an optimal solution for \"Reverse Linked List\" using the Pointer Reversal pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 51,
@@ -711,7 +811,9 @@
     "slug": "middle-of-the-linked-list",
     "leetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/",
     "tufUrl": "https://takeuforward.org/practice/dsa/middle-of-the-linked-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Middle of the Linked List' (EASY) under Linked Lists — Fast & Slow Pointers pattern."
+    "description": "Middle of the Linked List (EASY)\n\nTopic: Linked Lists • Pattern: Fast & Slow Pointers\n\nProblem Statement:\nImplement an optimal solution for \"Middle of the Linked List\" using the Fast & Slow Pointers pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 52,
@@ -725,7 +827,9 @@
     "slug": "merge-two-sorted-lists",
     "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
     "tufUrl": "https://takeuforward.org/practice/dsa/merge-two-sorted-lists?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Merge Two Sorted Lists' (EASY) under Linked Lists — Two Pointers pattern."
+    "description": "Merge Two Sorted Lists (EASY)\n\nTopic: Linked Lists • Pattern: Two Pointers\n\nProblem Statement:\nImplement an optimal solution for \"Merge Two Sorted Lists\" using the Two Pointers pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 53,
@@ -739,7 +843,9 @@
     "slug": "linked-list-cycle",
     "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
     "tufUrl": "https://takeuforward.org/practice/dsa/linked-list-cycle?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Linked List Cycle' (EASY) under Linked Lists — Fast & Slow Pointers pattern."
+    "description": "Linked List Cycle (EASY)\n\nTopic: Linked Lists • Pattern: Fast & Slow Pointers\n\nProblem Statement:\nImplement an optimal solution for \"Linked List Cycle\" using the Fast & Slow Pointers pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 54,
@@ -753,7 +859,9 @@
     "slug": "linked-list-cycle-ii",
     "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle-ii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/linked-list-cycle-ii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Linked List Cycle II' (MEDIUM) under Linked Lists — Fast & Slow Pointers pattern."
+    "description": "Linked List Cycle II (MEDIUM)\n\nTopic: Linked Lists • Pattern: Fast & Slow Pointers\n\nProblem Statement:\nImplement an optimal solution for \"Linked List Cycle II\" using the Fast & Slow Pointers pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 55,
@@ -767,7 +875,9 @@
     "slug": "palindrome-linked-list",
     "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
     "tufUrl": "https://takeuforward.org/practice/dsa/palindrome-linked-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Palindrome Linked List' (EASY) under Linked Lists — Fast & Slow Pointers pattern."
+    "description": "Palindrome Linked List (EASY)\n\nTopic: Linked Lists • Pattern: Fast & Slow Pointers\n\nProblem Statement:\nImplement an optimal solution for \"Palindrome Linked List\" using the Fast & Slow Pointers pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 56,
@@ -781,7 +891,9 @@
     "slug": "odd-even-linked-list",
     "leetcodeUrl": "https://leetcode.com/problems/odd-even-linked-list/",
     "tufUrl": "https://takeuforward.org/practice/dsa/odd-even-linked-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Odd Even Linked List' (MEDIUM) under Linked Lists — Pointer Manipulation pattern."
+    "description": "Odd Even Linked List (MEDIUM)\n\nTopic: Linked Lists • Pattern: Pointer Manipulation\n\nProblem Statement:\nImplement an optimal solution for \"Odd Even Linked List\" using the Pointer Manipulation pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 57,
@@ -795,7 +907,9 @@
     "slug": "remove-nth-node-from-end-of-list",
     "leetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
     "tufUrl": "https://takeuforward.org/practice/dsa/remove-nth-node-from-end-of-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Remove Nth Node From End of List' (MEDIUM) under Linked Lists — Two Pointers pattern."
+    "description": "Remove Nth Node From End of List (MEDIUM)\n\nTopic: Linked Lists • Pattern: Two Pointers\n\nProblem Statement:\nImplement an optimal solution for \"Remove Nth Node From End of List\" using the Two Pointers pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 58,
@@ -809,7 +923,9 @@
     "slug": "delete-the-middle-node-of-a-linked-list",
     "leetcodeUrl": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
     "tufUrl": "https://takeuforward.org/practice/dsa/delete-the-middle-node-of-a-linked-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Delete the Middle Node of a Linked List' (MEDIUM) under Linked Lists — Fast & Slow Pointers pattern."
+    "description": "Delete the Middle Node of a Linked List (MEDIUM)\n\nTopic: Linked Lists • Pattern: Fast & Slow Pointers\n\nProblem Statement:\nImplement an optimal solution for \"Delete the Middle Node of a Linked List\" using the Fast & Slow Pointers pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 59,
@@ -823,7 +939,9 @@
     "slug": "sort-list",
     "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
     "tufUrl": "https://takeuforward.org/practice/dsa/sort-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Sort List' (MEDIUM) under Linked Lists — Merge Sort on LL pattern."
+    "description": "Sort List (MEDIUM)\n\nTopic: Linked Lists • Pattern: Merge Sort on LL\n\nProblem Statement:\nImplement an optimal solution for \"Sort List\" using the Merge Sort on LL pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 60,
@@ -837,7 +955,9 @@
     "slug": "intersection-of-two-linked-lists",
     "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
     "tufUrl": "https://takeuforward.org/practice/dsa/intersection-of-two-linked-lists?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Intersection of Two Linked Lists' (EASY) under Linked Lists — Two Pointers pattern."
+    "description": "Intersection of Two Linked Lists (EASY)\n\nTopic: Linked Lists • Pattern: Two Pointers\n\nProblem Statement:\nImplement an optimal solution for \"Intersection of Two Linked Lists\" using the Two Pointers pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 61,
@@ -851,7 +971,9 @@
     "slug": "add-two-numbers",
     "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers/",
     "tufUrl": "https://takeuforward.org/practice/dsa/add-two-numbers?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Add Two Numbers' (MEDIUM) under Linked Lists — Carry Simulation pattern."
+    "description": "Add Two Numbers (MEDIUM)\n\nTopic: Linked Lists • Pattern: Carry Simulation\n\nProblem Statement:\nImplement an optimal solution for \"Add Two Numbers\" using the Carry Simulation pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 62,
@@ -865,7 +987,9 @@
     "slug": "reverse-nodes-in-k-group",
     "leetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
     "tufUrl": "https://takeuforward.org/practice/dsa/reverse-nodes-in-k-group?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Reverse Nodes in k-Group' (HARD) under Linked Lists — Group Reversal pattern."
+    "description": "Reverse Nodes in k-Group (HARD)\n\nTopic: Linked Lists • Pattern: Group Reversal\n\nProblem Statement:\nImplement an optimal solution for \"Reverse Nodes in k-Group\" using the Group Reversal pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 63,
@@ -879,7 +1003,9 @@
     "slug": "rotate-list",
     "leetcodeUrl": "https://leetcode.com/problems/rotate-list/",
     "tufUrl": "https://takeuforward.org/practice/dsa/rotate-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Rotate List' (MEDIUM) under Linked Lists — Circular List pattern."
+    "description": "Rotate List (MEDIUM)\n\nTopic: Linked Lists • Pattern: Circular List\n\nProblem Statement:\nImplement an optimal solution for \"Rotate List\" using the Circular List pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 64,
@@ -893,7 +1019,9 @@
     "slug": "flattening-a-linked-list",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Flattening%20a%20Linked%20List",
     "tufUrl": "https://takeuforward.org/practice/dsa/flattening-a-linked-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Flattening a Linked List' (MEDIUM) under Linked Lists — Merge Pattern pattern."
+    "description": "Flattening a Linked List (MEDIUM)\n\nTopic: Linked Lists • Pattern: Merge Pattern\n\nProblem Statement:\nImplement an optimal solution for \"Flattening a Linked List\" using the Merge Pattern pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 65,
@@ -907,7 +1035,9 @@
     "slug": "copy-list-with-random-pointer",
     "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
     "tufUrl": "https://takeuforward.org/practice/dsa/copy-list-with-random-pointer?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Copy List with Random Pointer' (MEDIUM) under Linked Lists — Interleaving / Hashing pattern."
+    "description": "Copy List with Random Pointer (MEDIUM)\n\nTopic: Linked Lists • Pattern: Interleaving / Hashing\n\nProblem Statement:\nImplement an optimal solution for \"Copy List with Random Pointer\" using the Interleaving / Hashing pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Linked Lists.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 66,
@@ -921,7 +1051,9 @@
     "slug": "implement-stack-using-queues",
     "leetcodeUrl": "https://leetcode.com/problems/implement-stack-using-queues/",
     "tufUrl": "https://takeuforward.org/practice/dsa/implement-stack-using-queues?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Implement Stack using Queues' (EASY) under Stacks and Queues — Implementation pattern."
+    "description": "Implement Stack using Queues (EASY)\n\nTopic: Stacks and Queues • Pattern: Implementation\n\nProblem Statement:\nImplement an optimal solution for \"Implement Stack using Queues\" using the Implementation pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 67,
@@ -935,7 +1067,9 @@
     "slug": "implement-queue-using-stacks",
     "leetcodeUrl": "https://leetcode.com/problems/implement-queue-using-stacks/",
     "tufUrl": "https://takeuforward.org/practice/dsa/implement-queue-using-stacks?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Implement Queue using Stacks' (EASY) under Stacks and Queues — Implementation pattern."
+    "description": "Implement Queue using Stacks (EASY)\n\nTopic: Stacks and Queues • Pattern: Implementation\n\nProblem Statement:\nImplement an optimal solution for \"Implement Queue using Stacks\" using the Implementation pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 68,
@@ -949,7 +1083,9 @@
     "slug": "valid-parentheses",
     "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
     "tufUrl": "https://takeuforward.org/practice/dsa/valid-parentheses?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Valid Parentheses' (EASY) under Stacks and Queues — Stack Matching pattern."
+    "description": "Given a string s containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid.\n\nExample 1:\nInput: s = \"()[]{}\"\nOutput: true\n\nExample 2:\nInput: s = \"(]\"\nOutput: false",
+    "sampleInput": "()[]{}",
+    "sampleOutput": "true"
   },
   {
     "questionNumber": 69,
@@ -963,7 +1099,9 @@
     "slug": "min-stack",
     "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
     "tufUrl": "https://takeuforward.org/practice/dsa/min-stack?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Min Stack' (MEDIUM) under Stacks and Queues — Design pattern."
+    "description": "Min Stack (MEDIUM)\n\nTopic: Stacks and Queues • Pattern: Design\n\nProblem Statement:\nImplement an optimal solution for \"Min Stack\" using the Design pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 70,
@@ -977,7 +1115,9 @@
     "slug": "next-greater-element-i",
     "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
     "tufUrl": "https://takeuforward.org/practice/dsa/next-greater-element-i?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Next Greater Element I' (EASY) under Stacks and Queues — Monotonic Stack pattern."
+    "description": "Next Greater Element I (EASY)\n\nTopic: Stacks and Queues • Pattern: Monotonic Stack\n\nProblem Statement:\nImplement an optimal solution for \"Next Greater Element I\" using the Monotonic Stack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 71,
@@ -991,7 +1131,9 @@
     "slug": "next-greater-element-ii",
     "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/next-greater-element-ii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Next Greater Element II' (MEDIUM) under Stacks and Queues — Monotonic Stack pattern."
+    "description": "Next Greater Element II (MEDIUM)\n\nTopic: Stacks and Queues • Pattern: Monotonic Stack\n\nProblem Statement:\nImplement an optimal solution for \"Next Greater Element II\" using the Monotonic Stack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 72,
@@ -1005,7 +1147,9 @@
     "slug": "next-smaller-element",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Next%20Smaller%20Element",
     "tufUrl": "https://takeuforward.org/practice/dsa/next-smaller-element?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Next Smaller Element' (MEDIUM) under Stacks and Queues — Monotonic Stack pattern."
+    "description": "Next Smaller Element (MEDIUM)\n\nTopic: Stacks and Queues • Pattern: Monotonic Stack\n\nProblem Statement:\nImplement an optimal solution for \"Next Smaller Element\" using the Monotonic Stack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 73,
@@ -1019,7 +1163,9 @@
     "slug": "asteroid-collision",
     "leetcodeUrl": "https://leetcode.com/problems/asteroid-collision/",
     "tufUrl": "https://takeuforward.org/practice/dsa/asteroid-collision?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Asteroid Collision' (MEDIUM) under Stacks and Queues — Monotonic Stack pattern."
+    "description": "Asteroid Collision (MEDIUM)\n\nTopic: Stacks and Queues • Pattern: Monotonic Stack\n\nProblem Statement:\nImplement an optimal solution for \"Asteroid Collision\" using the Monotonic Stack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 74,
@@ -1033,7 +1179,9 @@
     "slug": "sum-of-subarray-minimums",
     "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-minimums/",
     "tufUrl": "https://takeuforward.org/practice/dsa/sum-of-subarray-minimums?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Sum of Subarray Minimums' (MEDIUM) under Stacks and Queues — Monotonic Stack pattern."
+    "description": "Sum of Subarray Minimums (MEDIUM)\n\nTopic: Stacks and Queues • Pattern: Monotonic Stack\n\nProblem Statement:\nImplement an optimal solution for \"Sum of Subarray Minimums\" using the Monotonic Stack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 75,
@@ -1047,7 +1195,9 @@
     "slug": "largest-rectangle-in-histogram",
     "leetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
     "tufUrl": "https://takeuforward.org/practice/dsa/largest-rectangle-in-histogram?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Largest Rectangle in Histogram' (HARD) under Stacks and Queues — Monotonic Stack pattern."
+    "description": "Largest Rectangle in Histogram (HARD)\n\nTopic: Stacks and Queues • Pattern: Monotonic Stack\n\nProblem Statement:\nImplement an optimal solution for \"Largest Rectangle in Histogram\" using the Monotonic Stack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 76,
@@ -1061,7 +1211,9 @@
     "slug": "sliding-window-maximum",
     "leetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/sliding-window-maximum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Sliding Window Maximum' (HARD) under Stacks and Queues — Monotonic Deque pattern."
+    "description": "Sliding Window Maximum (HARD)\n\nTopic: Stacks and Queues • Pattern: Monotonic Deque\n\nProblem Statement:\nImplement an optimal solution for \"Sliding Window Maximum\" using the Monotonic Deque pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 77,
@@ -1075,7 +1227,9 @@
     "slug": "online-stock-span",
     "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
     "tufUrl": "https://takeuforward.org/practice/dsa/online-stock-span?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Online Stock Span' (MEDIUM) under Stacks and Queues — Monotonic Stack pattern."
+    "description": "Online Stock Span (MEDIUM)\n\nTopic: Stacks and Queues • Pattern: Monotonic Stack\n\nProblem Statement:\nImplement an optimal solution for \"Online Stock Span\" using the Monotonic Stack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 78,
@@ -1089,7 +1243,9 @@
     "slug": "lru-cache",
     "leetcodeUrl": "https://leetcode.com/problems/lru-cache/",
     "tufUrl": "https://takeuforward.org/practice/dsa/lru-cache?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'LRU Cache' (MEDIUM) under Stacks and Queues — Design / DLL + Map pattern."
+    "description": "LRU Cache (MEDIUM)\n\nTopic: Stacks and Queues • Pattern: Design / DLL + Map\n\nProblem Statement:\nImplement an optimal solution for \"LRU Cache\" using the Design / DLL + Map pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 79,
@@ -1103,7 +1259,9 @@
     "slug": "lfu-cache",
     "leetcodeUrl": "https://leetcode.com/problems/lfu-cache/",
     "tufUrl": "https://takeuforward.org/practice/dsa/lfu-cache?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'LFU Cache' (HARD) under Stacks and Queues — Design / DLL + Map pattern."
+    "description": "LFU Cache (HARD)\n\nTopic: Stacks and Queues • Pattern: Design / DLL + Map\n\nProblem Statement:\nImplement an optimal solution for \"LFU Cache\" using the Design / DLL + Map pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Stacks and Queues.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 80,
@@ -1117,7 +1275,9 @@
     "slug": "assign-cookies",
     "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
     "tufUrl": "https://takeuforward.org/practice/dsa/assign-cookies?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Assign Cookies' (EASY) under Greedy — Greedy pattern."
+    "description": "Assign Cookies (EASY)\n\nTopic: Greedy • Pattern: Greedy\n\nProblem Statement:\nImplement an optimal solution for \"Assign Cookies\" using the Greedy pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Greedy.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 81,
@@ -1131,7 +1291,9 @@
     "slug": "fractional-knapsack",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Fractional%20Knapsack",
     "tufUrl": "https://takeuforward.org/practice/dsa/fractional-knapsack?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Fractional Knapsack' (MEDIUM) under Greedy — Greedy pattern."
+    "description": "Fractional Knapsack (MEDIUM)\n\nTopic: Greedy • Pattern: Greedy\n\nProblem Statement:\nImplement an optimal solution for \"Fractional Knapsack\" using the Greedy pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Greedy.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 82,
@@ -1145,7 +1307,9 @@
     "slug": "minimum-number-of-coins",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Number%20of%20Coins",
     "tufUrl": "https://takeuforward.org/practice/dsa/minimum-number-of-coins?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Minimum Number of Coins' (EASY) under Greedy — Greedy pattern."
+    "description": "Minimum Number of Coins (EASY)\n\nTopic: Greedy • Pattern: Greedy\n\nProblem Statement:\nImplement an optimal solution for \"Minimum Number of Coins\" using the Greedy pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Greedy.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 83,
@@ -1159,7 +1323,9 @@
     "slug": "n-meetings-in-one-room",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=N%20Meetings%20in%20One%20Room",
     "tufUrl": "https://takeuforward.org/practice/dsa/n-meetings-in-one-room?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'N Meetings in One Room' (MEDIUM) under Greedy — Interval Scheduling pattern."
+    "description": "N Meetings in One Room (MEDIUM)\n\nTopic: Greedy • Pattern: Interval Scheduling\n\nProblem Statement:\nImplement an optimal solution for \"N Meetings in One Room\" using the Interval Scheduling pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Greedy.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 84,
@@ -1173,7 +1339,9 @@
     "slug": "minimum-number-of-platforms-required",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Number%20of%20Platforms%20Required",
     "tufUrl": "https://takeuforward.org/practice/dsa/minimum-number-of-platforms-required?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Minimum Number of Platforms Required' (MEDIUM) under Greedy — Interval Scheduling pattern."
+    "description": "Minimum Number of Platforms Required (MEDIUM)\n\nTopic: Greedy • Pattern: Interval Scheduling\n\nProblem Statement:\nImplement an optimal solution for \"Minimum Number of Platforms Required\" using the Interval Scheduling pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Greedy.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 85,
@@ -1187,7 +1355,9 @@
     "slug": "job-sequencing-problem",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Job%20Sequencing%20Problem",
     "tufUrl": "https://takeuforward.org/practice/dsa/job-sequencing-problem?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Job Sequencing Problem' (MEDIUM) under Greedy — Greedy pattern."
+    "description": "Job Sequencing Problem (MEDIUM)\n\nTopic: Greedy • Pattern: Greedy\n\nProblem Statement:\nImplement an optimal solution for \"Job Sequencing Problem\" using the Greedy pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Greedy.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 86,
@@ -1201,7 +1371,9 @@
     "slug": "jump-game",
     "leetcodeUrl": "https://leetcode.com/problems/jump-game/",
     "tufUrl": "https://takeuforward.org/practice/dsa/jump-game?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Jump Game' (MEDIUM) under Greedy — Greedy pattern."
+    "description": "Jump Game (MEDIUM)\n\nTopic: Greedy • Pattern: Greedy\n\nProblem Statement:\nImplement an optimal solution for \"Jump Game\" using the Greedy pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Greedy.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 87,
@@ -1215,7 +1387,9 @@
     "slug": "candy",
     "leetcodeUrl": "https://leetcode.com/problems/candy/",
     "tufUrl": "https://takeuforward.org/practice/dsa/candy?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Candy' (HARD) under Greedy — Two Pass Greedy pattern."
+    "description": "Candy (HARD)\n\nTopic: Greedy • Pattern: Two Pass Greedy\n\nProblem Statement:\nImplement an optimal solution for \"Candy\" using the Two Pass Greedy pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Greedy.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 88,
@@ -1229,7 +1403,9 @@
     "slug": "kth-largest-element-in-an-array",
     "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
     "tufUrl": "https://takeuforward.org/practice/dsa/kth-largest-element-in-an-array?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Kth Largest Element in an Array' (MEDIUM) under Heaps — Top K Pattern pattern."
+    "description": "Kth Largest Element in an Array (MEDIUM)\n\nTopic: Heaps • Pattern: Top K Pattern\n\nProblem Statement:\nImplement an optimal solution for \"Kth Largest Element in an Array\" using the Top K Pattern pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Heaps.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 89,
@@ -1243,7 +1419,9 @@
     "slug": "merge-k-sorted-lists",
     "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
     "tufUrl": "https://takeuforward.org/practice/dsa/merge-k-sorted-lists?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Merge k Sorted Lists' (HARD) under Heaps — K-Way Merge pattern."
+    "description": "Merge k Sorted Lists (HARD)\n\nTopic: Heaps • Pattern: K-Way Merge\n\nProblem Statement:\nImplement an optimal solution for \"Merge k Sorted Lists\" using the K-Way Merge pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Heaps.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 90,
@@ -1257,7 +1435,9 @@
     "slug": "task-scheduler",
     "leetcodeUrl": "https://leetcode.com/problems/task-scheduler/",
     "tufUrl": "https://takeuforward.org/practice/dsa/task-scheduler?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Task Scheduler' (MEDIUM) under Heaps — Greedy + Heap pattern."
+    "description": "Task Scheduler (MEDIUM)\n\nTopic: Heaps • Pattern: Greedy + Heap\n\nProblem Statement:\nImplement an optimal solution for \"Task Scheduler\" using the Greedy + Heap pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Heaps.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 91,
@@ -1271,7 +1451,9 @@
     "slug": "top-k-frequent-elements",
     "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
     "tufUrl": "https://takeuforward.org/practice/dsa/top-k-frequent-elements?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Top K Frequent Elements' (MEDIUM) under Heaps — Top K Pattern pattern."
+    "description": "Top K Frequent Elements (MEDIUM)\n\nTopic: Heaps • Pattern: Top K Pattern\n\nProblem Statement:\nImplement an optimal solution for \"Top K Frequent Elements\" using the Top K Pattern pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Heaps.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 92,
@@ -1285,7 +1467,9 @@
     "slug": "find-median-from-data-stream",
     "leetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/",
     "tufUrl": "https://takeuforward.org/practice/dsa/find-median-from-data-stream?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Find Median from Data Stream' (HARD) under Heaps — Two Heaps pattern."
+    "description": "Find Median from Data Stream (HARD)\n\nTopic: Heaps • Pattern: Two Heaps\n\nProblem Statement:\nImplement an optimal solution for \"Find Median from Data Stream\" using the Two Heaps pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Heaps.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 93,
@@ -1299,7 +1483,9 @@
     "slug": "binary-tree-level-order-traversal",
     "leetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
     "tufUrl": "https://takeuforward.org/practice/dsa/binary-tree-level-order-traversal?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Binary Tree Level Order Traversal' (MEDIUM) under Trees — BFS pattern."
+    "description": "Binary Tree Level Order Traversal (MEDIUM)\n\nTopic: Trees • Pattern: BFS\n\nProblem Statement:\nImplement an optimal solution for \"Binary Tree Level Order Traversal\" using the BFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 94,
@@ -1313,7 +1499,9 @@
     "slug": "binary-tree-zigzag-level-order-traversal",
     "leetcodeUrl": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
     "tufUrl": "https://takeuforward.org/practice/dsa/binary-tree-zigzag-level-order-traversal?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Binary Tree Zigzag Level Order Traversal' (MEDIUM) under Trees — BFS pattern."
+    "description": "Binary Tree Zigzag Level Order Traversal (MEDIUM)\n\nTopic: Trees • Pattern: BFS\n\nProblem Statement:\nImplement an optimal solution for \"Binary Tree Zigzag Level Order Traversal\" using the BFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 95,
@@ -1327,7 +1515,9 @@
     "slug": "boundary-traversal-of-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Boundary%20Traversal%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/practice/dsa/boundary-traversal-of-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Boundary Traversal of Binary Tree' (MEDIUM) under Trees — Tree Traversal pattern."
+    "description": "Boundary Traversal of Binary Tree (MEDIUM)\n\nTopic: Trees • Pattern: Tree Traversal\n\nProblem Statement:\nImplement an optimal solution for \"Boundary Traversal of Binary Tree\" using the Tree Traversal pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 96,
@@ -1341,7 +1531,9 @@
     "slug": "vertical-order-traversal-of-a-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/vertical-order-traversal-of-a-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Vertical Order Traversal of a Binary Tree' (HARD) under Trees — BFS + Coordinates pattern."
+    "description": "Vertical Order Traversal of a Binary Tree (HARD)\n\nTopic: Trees • Pattern: BFS + Coordinates\n\nProblem Statement:\nImplement an optimal solution for \"Vertical Order Traversal of a Binary Tree\" using the BFS + Coordinates pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 97,
@@ -1355,7 +1547,9 @@
     "slug": "top-view-of-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Top%20View%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/practice/dsa/top-view-of-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Top View of Binary Tree' (MEDIUM) under Trees — BFS + Coordinates pattern."
+    "description": "Top View of Binary Tree (MEDIUM)\n\nTopic: Trees • Pattern: BFS + Coordinates\n\nProblem Statement:\nImplement an optimal solution for \"Top View of Binary Tree\" using the BFS + Coordinates pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 98,
@@ -1369,7 +1563,9 @@
     "slug": "bottom-view-of-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Bottom%20View%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/practice/dsa/bottom-view-of-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Bottom View of Binary Tree' (MEDIUM) under Trees — BFS + Coordinates pattern."
+    "description": "Bottom View of Binary Tree (MEDIUM)\n\nTopic: Trees • Pattern: BFS + Coordinates\n\nProblem Statement:\nImplement an optimal solution for \"Bottom View of Binary Tree\" using the BFS + Coordinates pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 99,
@@ -1383,7 +1579,9 @@
     "slug": "maximum-depth-of-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/maximum-depth-of-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Maximum Depth of Binary Tree' (EASY) under Trees — DFS pattern."
+    "description": "Maximum Depth of Binary Tree (EASY)\n\nTopic: Trees • Pattern: DFS\n\nProblem Statement:\nImplement an optimal solution for \"Maximum Depth of Binary Tree\" using the DFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 100,
@@ -1397,7 +1595,9 @@
     "slug": "balanced-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/balanced-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Balanced Binary Tree' (EASY) under Trees — DFS pattern."
+    "description": "Balanced Binary Tree (EASY)\n\nTopic: Trees • Pattern: DFS\n\nProblem Statement:\nImplement an optimal solution for \"Balanced Binary Tree\" using the DFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 101,
@@ -1411,7 +1611,9 @@
     "slug": "diameter-of-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/diameter-of-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Diameter of Binary Tree' (EASY) under Trees — DFS pattern."
+    "description": "Diameter of Binary Tree (EASY)\n\nTopic: Trees • Pattern: DFS\n\nProblem Statement:\nImplement an optimal solution for \"Diameter of Binary Tree\" using the DFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 102,
@@ -1425,7 +1627,9 @@
     "slug": "binary-tree-maximum-path-sum",
     "leetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/binary-tree-maximum-path-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Binary Tree Maximum Path Sum' (HARD) under Trees — DFS pattern."
+    "description": "Binary Tree Maximum Path Sum (HARD)\n\nTopic: Trees • Pattern: DFS\n\nProblem Statement:\nImplement an optimal solution for \"Binary Tree Maximum Path Sum\" using the DFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 103,
@@ -1439,7 +1643,9 @@
     "slug": "lowest-common-ancestor-of-a-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/lowest-common-ancestor-of-a-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Lowest Common Ancestor of a Binary Tree' (MEDIUM) under Trees — LCA pattern."
+    "description": "Lowest Common Ancestor of a Binary Tree (MEDIUM)\n\nTopic: Trees • Pattern: LCA\n\nProblem Statement:\nImplement an optimal solution for \"Lowest Common Ancestor of a Binary Tree\" using the LCA pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 104,
@@ -1453,7 +1659,9 @@
     "slug": "all-nodes-distance-k-in-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/all-nodes-distance-k-in-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'All Nodes Distance K in Binary Tree' (MEDIUM) under Trees — Graph Conversion + BFS pattern."
+    "description": "All Nodes Distance K in Binary Tree (MEDIUM)\n\nTopic: Trees • Pattern: Graph Conversion + BFS\n\nProblem Statement:\nImplement an optimal solution for \"All Nodes Distance K in Binary Tree\" using the Graph Conversion + BFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 105,
@@ -1467,7 +1675,9 @@
     "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
     "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
     "tufUrl": "https://takeuforward.org/practice/dsa/construct-binary-tree-from-preorder-and-inorder-traversal?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Construct Binary Tree from Preorder and Inorder Traversal' (MEDIUM) under Trees — Tree Construction pattern."
+    "description": "Construct Binary Tree from Preorder and Inorder Traversal (MEDIUM)\n\nTopic: Trees • Pattern: Tree Construction\n\nProblem Statement:\nImplement an optimal solution for \"Construct Binary Tree from Preorder and Inorder Traversal\" using the Tree Construction pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 106,
@@ -1481,7 +1691,9 @@
     "slug": "serialize-and-deserialize-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/serialize-and-deserialize-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Serialize and Deserialize Binary Tree' (HARD) under Trees — Serialization pattern."
+    "description": "Serialize and Deserialize Binary Tree (HARD)\n\nTopic: Trees • Pattern: Serialization\n\nProblem Statement:\nImplement an optimal solution for \"Serialize and Deserialize Binary Tree\" using the Serialization pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 107,
@@ -1495,7 +1707,9 @@
     "slug": "flatten-binary-tree-to-linked-list",
     "leetcodeUrl": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
     "tufUrl": "https://takeuforward.org/practice/dsa/flatten-binary-tree-to-linked-list?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Flatten Binary Tree to Linked List' (MEDIUM) under Trees — Morris Traversal pattern."
+    "description": "Flatten Binary Tree to Linked List (MEDIUM)\n\nTopic: Trees • Pattern: Morris Traversal\n\nProblem Statement:\nImplement an optimal solution for \"Flatten Binary Tree to Linked List\" using the Morris Traversal pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 108,
@@ -1509,7 +1723,9 @@
     "slug": "search-in-a-binary-search-tree",
     "leetcodeUrl": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/search-in-a-binary-search-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Search in a Binary Search Tree' (EASY) under Binary Search Trees — BST Basics pattern."
+    "description": "Search in a Binary Search Tree (EASY)\n\nTopic: Binary Search Trees • Pattern: BST Basics\n\nProblem Statement:\nImplement an optimal solution for \"Search in a Binary Search Tree\" using the BST Basics pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 109,
@@ -1523,7 +1739,9 @@
     "slug": "insert-into-a-binary-search-tree",
     "leetcodeUrl": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/insert-into-a-binary-search-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Insert into a Binary Search Tree' (MEDIUM) under Binary Search Trees — BST Modification pattern."
+    "description": "Insert into a Binary Search Tree (MEDIUM)\n\nTopic: Binary Search Trees • Pattern: BST Modification\n\nProblem Statement:\nImplement an optimal solution for \"Insert into a Binary Search Tree\" using the BST Modification pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 110,
@@ -1537,7 +1755,9 @@
     "slug": "delete-node-in-a-bst",
     "leetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-bst/",
     "tufUrl": "https://takeuforward.org/practice/dsa/delete-node-in-a-bst?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Delete Node in a BST' (MEDIUM) under Binary Search Trees — BST Modification pattern."
+    "description": "Delete Node in a BST (MEDIUM)\n\nTopic: Binary Search Trees • Pattern: BST Modification\n\nProblem Statement:\nImplement an optimal solution for \"Delete Node in a BST\" using the BST Modification pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 111,
@@ -1551,7 +1771,9 @@
     "slug": "kth-smallest-element-in-a-bst",
     "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
     "tufUrl": "https://takeuforward.org/practice/dsa/kth-smallest-element-in-a-bst?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Kth Smallest Element in a BST' (MEDIUM) under Binary Search Trees — Inorder Property pattern."
+    "description": "Kth Smallest Element in a BST (MEDIUM)\n\nTopic: Binary Search Trees • Pattern: Inorder Property\n\nProblem Statement:\nImplement an optimal solution for \"Kth Smallest Element in a BST\" using the Inorder Property pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 112,
@@ -1565,7 +1787,9 @@
     "slug": "validate-binary-search-tree",
     "leetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/validate-binary-search-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Validate Binary Search Tree' (MEDIUM) under Binary Search Trees — Range Validation pattern."
+    "description": "Validate Binary Search Tree (MEDIUM)\n\nTopic: Binary Search Trees • Pattern: Range Validation\n\nProblem Statement:\nImplement an optimal solution for \"Validate Binary Search Tree\" using the Range Validation pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 113,
@@ -1579,7 +1803,9 @@
     "slug": "lowest-common-ancestor-of-a-binary-search-tree",
     "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/lowest-common-ancestor-of-a-binary-search-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Lowest Common Ancestor of a Binary Search Tree' (MEDIUM) under Binary Search Trees — LCA pattern."
+    "description": "Lowest Common Ancestor of a Binary Search Tree (MEDIUM)\n\nTopic: Binary Search Trees • Pattern: LCA\n\nProblem Statement:\nImplement an optimal solution for \"Lowest Common Ancestor of a Binary Search Tree\" using the LCA pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 114,
@@ -1593,7 +1819,9 @@
     "slug": "construct-binary-search-tree-from-preorder-traversal",
     "leetcodeUrl": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
     "tufUrl": "https://takeuforward.org/practice/dsa/construct-binary-search-tree-from-preorder-traversal?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Construct Binary Search Tree from Preorder Traversal' (MEDIUM) under Binary Search Trees — BST Construction pattern."
+    "description": "Construct Binary Search Tree from Preorder Traversal (MEDIUM)\n\nTopic: Binary Search Trees • Pattern: BST Construction\n\nProblem Statement:\nImplement an optimal solution for \"Construct Binary Search Tree from Preorder Traversal\" using the BST Construction pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 115,
@@ -1607,7 +1835,9 @@
     "slug": "binary-search-tree-iterator",
     "leetcodeUrl": "https://leetcode.com/problems/binary-search-tree-iterator/",
     "tufUrl": "https://takeuforward.org/practice/dsa/binary-search-tree-iterator?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Binary Search Tree Iterator' (MEDIUM) under Binary Search Trees — Iterator pattern."
+    "description": "Binary Search Tree Iterator (MEDIUM)\n\nTopic: Binary Search Trees • Pattern: Iterator\n\nProblem Statement:\nImplement an optimal solution for \"Binary Search Tree Iterator\" using the Iterator pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 116,
@@ -1621,7 +1851,9 @@
     "slug": "two-sum-iv-input-is-a-bst",
     "leetcodeUrl": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
     "tufUrl": "https://takeuforward.org/practice/dsa/two-sum-iv-input-is-a-bst?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Two Sum IV - Input is a BST' (EASY) under Binary Search Trees — Two Pointers pattern."
+    "description": "Two Sum IV - Input is a BST (EASY)\n\nTopic: Binary Search Trees • Pattern: Two Pointers\n\nProblem Statement:\nImplement an optimal solution for \"Two Sum IV - Input is a BST\" using the Two Pointers pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 117,
@@ -1635,7 +1867,9 @@
     "slug": "largest-bst-in-binary-tree",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Largest%20BST%20in%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/practice/dsa/largest-bst-in-binary-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Largest BST in Binary Tree' (HARD) under Binary Search Trees — Postorder Info pattern."
+    "description": "Largest BST in Binary Tree (HARD)\n\nTopic: Binary Search Trees • Pattern: Postorder Info\n\nProblem Statement:\nImplement an optimal solution for \"Largest BST in Binary Tree\" using the Postorder Info pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Binary Search Trees.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 118,
@@ -1649,7 +1883,9 @@
     "slug": "bfs-of-graph",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=BFS%20of%20Graph",
     "tufUrl": "https://takeuforward.org/practice/dsa/bfs-of-graph?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'BFS of Graph' (EASY) under Graphs — Graph Traversal pattern."
+    "description": "BFS of Graph (EASY)\n\nTopic: Graphs • Pattern: Graph Traversal\n\nProblem Statement:\nImplement an optimal solution for \"BFS of Graph\" using the Graph Traversal pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 119,
@@ -1663,7 +1899,9 @@
     "slug": "dfs-of-graph",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=DFS%20of%20Graph",
     "tufUrl": "https://takeuforward.org/practice/dsa/dfs-of-graph?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'DFS of Graph' (EASY) under Graphs — Graph Traversal pattern."
+    "description": "DFS of Graph (EASY)\n\nTopic: Graphs • Pattern: Graph Traversal\n\nProblem Statement:\nImplement an optimal solution for \"DFS of Graph\" using the Graph Traversal pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 120,
@@ -1677,7 +1915,9 @@
     "slug": "number-of-provinces",
     "leetcodeUrl": "https://leetcode.com/problems/number-of-provinces/",
     "tufUrl": "https://takeuforward.org/practice/dsa/number-of-provinces?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Number of Provinces' (MEDIUM) under Graphs — Connected Components pattern."
+    "description": "Number of Provinces (MEDIUM)\n\nTopic: Graphs • Pattern: Connected Components\n\nProblem Statement:\nImplement an optimal solution for \"Number of Provinces\" using the Connected Components pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 121,
@@ -1691,7 +1931,9 @@
     "slug": "number-of-islands",
     "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/",
     "tufUrl": "https://takeuforward.org/practice/dsa/number-of-islands?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Number of Islands' (MEDIUM) under Graphs — Grid DFS pattern."
+    "description": "Number of Islands (MEDIUM)\n\nTopic: Graphs • Pattern: Grid DFS\n\nProblem Statement:\nImplement an optimal solution for \"Number of Islands\" using the Grid DFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 122,
@@ -1705,7 +1947,9 @@
     "slug": "rotting-oranges",
     "leetcodeUrl": "https://leetcode.com/problems/rotting-oranges/",
     "tufUrl": "https://takeuforward.org/practice/dsa/rotting-oranges?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Rotting Oranges' (MEDIUM) under Graphs — Multi-source BFS pattern."
+    "description": "Rotting Oranges (MEDIUM)\n\nTopic: Graphs • Pattern: Multi-source BFS\n\nProblem Statement:\nImplement an optimal solution for \"Rotting Oranges\" using the Multi-source BFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 123,
@@ -1719,7 +1963,9 @@
     "slug": "flood-fill",
     "leetcodeUrl": "https://leetcode.com/problems/flood-fill/",
     "tufUrl": "https://takeuforward.org/practice/dsa/flood-fill?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Flood Fill' (EASY) under Graphs — Grid BFS/DFS pattern."
+    "description": "Flood Fill (EASY)\n\nTopic: Graphs • Pattern: Grid BFS/DFS\n\nProblem Statement:\nImplement an optimal solution for \"Flood Fill\" using the Grid BFS/DFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 124,
@@ -1733,7 +1979,9 @@
     "slug": "detect-cycle-in-undirected-graph",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Detect%20Cycle%20in%20Undirected%20Graph",
     "tufUrl": "https://takeuforward.org/practice/dsa/detect-cycle-in-undirected-graph?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Detect Cycle in Undirected Graph' (MEDIUM) under Graphs — Cycle Detection pattern."
+    "description": "Detect Cycle in Undirected Graph (MEDIUM)\n\nTopic: Graphs • Pattern: Cycle Detection\n\nProblem Statement:\nImplement an optimal solution for \"Detect Cycle in Undirected Graph\" using the Cycle Detection pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 125,
@@ -1747,7 +1995,9 @@
     "slug": "01-matrix",
     "leetcodeUrl": "https://leetcode.com/problems/01-matrix/",
     "tufUrl": "https://takeuforward.org/practice/dsa/01-matrix?source=strivers-180-master-dsa-patterns",
-    "description": "Solve '01 Matrix' (MEDIUM) under Graphs — Multi-source BFS pattern."
+    "description": "01 Matrix (MEDIUM)\n\nTopic: Graphs • Pattern: Multi-source BFS\n\nProblem Statement:\nImplement an optimal solution for \"01 Matrix\" using the Multi-source BFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 126,
@@ -1761,7 +2011,9 @@
     "slug": "surrounded-regions",
     "leetcodeUrl": "https://leetcode.com/problems/surrounded-regions/",
     "tufUrl": "https://takeuforward.org/practice/dsa/surrounded-regions?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Surrounded Regions' (MEDIUM) under Graphs — Boundary DFS pattern."
+    "description": "Surrounded Regions (MEDIUM)\n\nTopic: Graphs • Pattern: Boundary DFS\n\nProblem Statement:\nImplement an optimal solution for \"Surrounded Regions\" using the Boundary DFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 127,
@@ -1775,7 +2027,9 @@
     "slug": "number-of-enclaves",
     "leetcodeUrl": "https://leetcode.com/problems/number-of-enclaves/",
     "tufUrl": "https://takeuforward.org/practice/dsa/number-of-enclaves?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Number of Enclaves' (MEDIUM) under Graphs — Boundary DFS pattern."
+    "description": "Number of Enclaves (MEDIUM)\n\nTopic: Graphs • Pattern: Boundary DFS\n\nProblem Statement:\nImplement an optimal solution for \"Number of Enclaves\" using the Boundary DFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 128,
@@ -1789,7 +2043,9 @@
     "slug": "word-ladder",
     "leetcodeUrl": "https://leetcode.com/problems/word-ladder/",
     "tufUrl": "https://takeuforward.org/practice/dsa/word-ladder?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Word Ladder' (HARD) under Graphs — Shortest Path BFS pattern."
+    "description": "Word Ladder (HARD)\n\nTopic: Graphs • Pattern: Shortest Path BFS\n\nProblem Statement:\nImplement an optimal solution for \"Word Ladder\" using the Shortest Path BFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 129,
@@ -1803,7 +2059,9 @@
     "slug": "is-graph-bipartite",
     "leetcodeUrl": "https://leetcode.com/problems/is-graph-bipartite/",
     "tufUrl": "https://takeuforward.org/practice/dsa/is-graph-bipartite?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Is Graph Bipartite?' (MEDIUM) under Graphs — Bipartite Check pattern."
+    "description": "Is Graph Bipartite? (MEDIUM)\n\nTopic: Graphs • Pattern: Bipartite Check\n\nProblem Statement:\nImplement an optimal solution for \"Is Graph Bipartite?\" using the Bipartite Check pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 130,
@@ -1817,7 +2075,9 @@
     "slug": "detect-cycle-in-directed-graph",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Detect%20Cycle%20in%20Directed%20Graph",
     "tufUrl": "https://takeuforward.org/practice/dsa/detect-cycle-in-directed-graph?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Detect Cycle in Directed Graph' (MEDIUM) under Graphs — Cycle Detection pattern."
+    "description": "Detect Cycle in Directed Graph (MEDIUM)\n\nTopic: Graphs • Pattern: Cycle Detection\n\nProblem Statement:\nImplement an optimal solution for \"Detect Cycle in Directed Graph\" using the Cycle Detection pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 131,
@@ -1831,7 +2091,9 @@
     "slug": "topological-sort",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Topological%20Sort",
     "tufUrl": "https://takeuforward.org/practice/dsa/topological-sort?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Topological Sort' (MEDIUM) under Graphs — Topological Sort pattern."
+    "description": "Topological Sort (MEDIUM)\n\nTopic: Graphs • Pattern: Topological Sort\n\nProblem Statement:\nImplement an optimal solution for \"Topological Sort\" using the Topological Sort pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 132,
@@ -1845,7 +2107,9 @@
     "slug": "course-schedule",
     "leetcodeUrl": "https://leetcode.com/problems/course-schedule/",
     "tufUrl": "https://takeuforward.org/practice/dsa/course-schedule?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Course Schedule' (MEDIUM) under Graphs — Kahn's Algorithm pattern."
+    "description": "Course Schedule (MEDIUM)\n\nTopic: Graphs • Pattern: Kahn's Algorithm\n\nProblem Statement:\nImplement an optimal solution for \"Course Schedule\" using the Kahn's Algorithm pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 133,
@@ -1859,7 +2123,9 @@
     "slug": "course-schedule-ii",
     "leetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/course-schedule-ii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Course Schedule II' (MEDIUM) under Graphs — Kahn's Algorithm pattern."
+    "description": "Course Schedule II (MEDIUM)\n\nTopic: Graphs • Pattern: Kahn's Algorithm\n\nProblem Statement:\nImplement an optimal solution for \"Course Schedule II\" using the Kahn's Algorithm pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 134,
@@ -1873,7 +2139,9 @@
     "slug": "find-eventual-safe-states",
     "leetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/",
     "tufUrl": "https://takeuforward.org/practice/dsa/find-eventual-safe-states?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Find Eventual Safe States' (MEDIUM) under Graphs — Topological Sort pattern."
+    "description": "Find Eventual Safe States (MEDIUM)\n\nTopic: Graphs • Pattern: Topological Sort\n\nProblem Statement:\nImplement an optimal solution for \"Find Eventual Safe States\" using the Topological Sort pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 135,
@@ -1887,7 +2155,9 @@
     "slug": "alien-dictionary",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Alien%20Dictionary",
     "tufUrl": "https://takeuforward.org/practice/dsa/alien-dictionary?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Alien Dictionary' (HARD) under Graphs — Topological Sort pattern."
+    "description": "Alien Dictionary (HARD)\n\nTopic: Graphs • Pattern: Topological Sort\n\nProblem Statement:\nImplement an optimal solution for \"Alien Dictionary\" using the Topological Sort pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 136,
@@ -1901,7 +2171,9 @@
     "slug": "dijkstra-s-algorithm",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Dijkstra's%20Algorithm",
     "tufUrl": "https://takeuforward.org/practice/dsa/dijkstra-s-algorithm?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Dijkstra's Algorithm' (MEDIUM) under Graphs — Dijkstra pattern."
+    "description": "Dijkstra's Algorithm (MEDIUM)\n\nTopic: Graphs • Pattern: Dijkstra\n\nProblem Statement:\nImplement an optimal solution for \"Dijkstra's Algorithm\" using the Dijkstra pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 137,
@@ -1915,7 +2187,9 @@
     "slug": "shortest-path-in-binary-matrix",
     "leetcodeUrl": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
     "tufUrl": "https://takeuforward.org/practice/dsa/shortest-path-in-binary-matrix?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Shortest Path in Binary Matrix' (MEDIUM) under Graphs — Grid BFS pattern."
+    "description": "Shortest Path in Binary Matrix (MEDIUM)\n\nTopic: Graphs • Pattern: Grid BFS\n\nProblem Statement:\nImplement an optimal solution for \"Shortest Path in Binary Matrix\" using the Grid BFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 138,
@@ -1929,7 +2203,9 @@
     "slug": "path-with-minimum-effort",
     "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
     "tufUrl": "https://takeuforward.org/practice/dsa/path-with-minimum-effort?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Path With Minimum Effort' (MEDIUM) under Graphs — Dijkstra pattern."
+    "description": "Path With Minimum Effort (MEDIUM)\n\nTopic: Graphs • Pattern: Dijkstra\n\nProblem Statement:\nImplement an optimal solution for \"Path With Minimum Effort\" using the Dijkstra pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 139,
@@ -1943,7 +2219,9 @@
     "slug": "cheapest-flights-within-k-stops",
     "leetcodeUrl": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
     "tufUrl": "https://takeuforward.org/practice/dsa/cheapest-flights-within-k-stops?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Cheapest Flights Within K Stops' (MEDIUM) under Graphs — Modified BFS pattern."
+    "description": "Cheapest Flights Within K Stops (MEDIUM)\n\nTopic: Graphs • Pattern: Modified BFS\n\nProblem Statement:\nImplement an optimal solution for \"Cheapest Flights Within K Stops\" using the Modified BFS pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 140,
@@ -1957,7 +2235,9 @@
     "slug": "network-delay-time",
     "leetcodeUrl": "https://leetcode.com/problems/network-delay-time/",
     "tufUrl": "https://takeuforward.org/practice/dsa/network-delay-time?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Network Delay Time' (MEDIUM) under Graphs — Dijkstra pattern."
+    "description": "Network Delay Time (MEDIUM)\n\nTopic: Graphs • Pattern: Dijkstra\n\nProblem Statement:\nImplement an optimal solution for \"Network Delay Time\" using the Dijkstra pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 141,
@@ -1971,7 +2251,9 @@
     "slug": "bellman-ford-algorithm",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Bellman-Ford%20Algorithm",
     "tufUrl": "https://takeuforward.org/practice/dsa/bellman-ford-algorithm?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Bellman-Ford Algorithm' (MEDIUM) under Graphs — Bellman-Ford pattern."
+    "description": "Bellman-Ford Algorithm (MEDIUM)\n\nTopic: Graphs • Pattern: Bellman-Ford\n\nProblem Statement:\nImplement an optimal solution for \"Bellman-Ford Algorithm\" using the Bellman-Ford pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 142,
@@ -1985,7 +2267,9 @@
     "slug": "floyd-warshall-algorithm",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Floyd%20Warshall%20Algorithm",
     "tufUrl": "https://takeuforward.org/practice/dsa/floyd-warshall-algorithm?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Floyd Warshall Algorithm' (MEDIUM) under Graphs — Floyd-Warshall pattern."
+    "description": "Floyd Warshall Algorithm (MEDIUM)\n\nTopic: Graphs • Pattern: Floyd-Warshall\n\nProblem Statement:\nImplement an optimal solution for \"Floyd Warshall Algorithm\" using the Floyd-Warshall pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 143,
@@ -1999,7 +2283,9 @@
     "slug": "prim-s-algorithm-mst",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Prim's%20Algorithm%20(MST)",
     "tufUrl": "https://takeuforward.org/practice/dsa/prim-s-algorithm-mst?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Prim's Algorithm (MST)' (MEDIUM) under Graphs — MST pattern."
+    "description": "Prim's Algorithm (MST) (MEDIUM)\n\nTopic: Graphs • Pattern: MST\n\nProblem Statement:\nImplement an optimal solution for \"Prim's Algorithm (MST)\" using the MST pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 144,
@@ -2013,7 +2299,9 @@
     "slug": "kruskal-s-algorithm-mst",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Kruskal's%20Algorithm%20(MST)",
     "tufUrl": "https://takeuforward.org/practice/dsa/kruskal-s-algorithm-mst?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Kruskal's Algorithm (MST)' (MEDIUM) under Graphs — MST pattern."
+    "description": "Kruskal's Algorithm (MST) (MEDIUM)\n\nTopic: Graphs • Pattern: MST\n\nProblem Statement:\nImplement an optimal solution for \"Kruskal's Algorithm (MST)\" using the MST pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 145,
@@ -2027,7 +2315,9 @@
     "slug": "accounts-merge",
     "leetcodeUrl": "https://leetcode.com/problems/accounts-merge/",
     "tufUrl": "https://takeuforward.org/practice/dsa/accounts-merge?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Accounts Merge' (MEDIUM) under Graphs — Disjoint Set pattern."
+    "description": "Accounts Merge (MEDIUM)\n\nTopic: Graphs • Pattern: Disjoint Set\n\nProblem Statement:\nImplement an optimal solution for \"Accounts Merge\" using the Disjoint Set pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 146,
@@ -2041,7 +2331,9 @@
     "slug": "critical-connections-in-a-network",
     "leetcodeUrl": "https://leetcode.com/problems/critical-connections-in-a-network/",
     "tufUrl": "https://takeuforward.org/practice/dsa/critical-connections-in-a-network?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Critical Connections in a Network' (HARD) under Graphs — Tarjan's Algorithm pattern."
+    "description": "Critical Connections in a Network (HARD)\n\nTopic: Graphs • Pattern: Tarjan's Algorithm\n\nProblem Statement:\nImplement an optimal solution for \"Critical Connections in a Network\" using the Tarjan's Algorithm pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Graphs.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 147,
@@ -2055,7 +2347,9 @@
     "slug": "climbing-stairs",
     "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
     "tufUrl": "https://takeuforward.org/practice/dsa/climbing-stairs?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Climbing Stairs' (EASY) under Dynamic Programming — 1D DP pattern."
+    "description": "You are climbing a staircase. It takes n steps to reach the top. Each time you can either climb 1 or 2 steps. In how many distinct ways can you climb to the top?\n\nExample 1:\nInput: n = 3\nOutput: 3\nExplanation: 1+1+1, 1+2, 2+1.",
+    "sampleInput": "3",
+    "sampleOutput": "3"
   },
   {
     "questionNumber": 148,
@@ -2069,7 +2363,9 @@
     "slug": "house-robber",
     "leetcodeUrl": "https://leetcode.com/problems/house-robber/",
     "tufUrl": "https://takeuforward.org/practice/dsa/house-robber?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'House Robber' (MEDIUM) under Dynamic Programming — 1D DP pattern."
+    "description": "House Robber (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: 1D DP\n\nProblem Statement:\nImplement an optimal solution for \"House Robber\" using the 1D DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 149,
@@ -2083,7 +2379,9 @@
     "slug": "house-robber-ii",
     "leetcodeUrl": "https://leetcode.com/problems/house-robber-ii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/house-robber-ii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'House Robber II' (MEDIUM) under Dynamic Programming — 1D DP pattern."
+    "description": "House Robber II (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: 1D DP\n\nProblem Statement:\nImplement an optimal solution for \"House Robber II\" using the 1D DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 150,
@@ -2097,7 +2395,9 @@
     "slug": "unique-paths",
     "leetcodeUrl": "https://leetcode.com/problems/unique-paths/",
     "tufUrl": "https://takeuforward.org/practice/dsa/unique-paths?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Unique Paths' (MEDIUM) under Dynamic Programming — Grid DP pattern."
+    "description": "Unique Paths (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: Grid DP\n\nProblem Statement:\nImplement an optimal solution for \"Unique Paths\" using the Grid DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 151,
@@ -2111,7 +2411,9 @@
     "slug": "minimum-path-sum",
     "leetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/minimum-path-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Minimum Path Sum' (MEDIUM) under Dynamic Programming — Grid DP pattern."
+    "description": "Minimum Path Sum (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: Grid DP\n\nProblem Statement:\nImplement an optimal solution for \"Minimum Path Sum\" using the Grid DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 152,
@@ -2125,7 +2427,9 @@
     "slug": "triangle",
     "leetcodeUrl": "https://leetcode.com/problems/triangle/",
     "tufUrl": "https://takeuforward.org/practice/dsa/triangle?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Triangle' (MEDIUM) under Dynamic Programming — Grid DP pattern."
+    "description": "Triangle (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: Grid DP\n\nProblem Statement:\nImplement an optimal solution for \"Triangle\" using the Grid DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 153,
@@ -2139,7 +2443,9 @@
     "slug": "partition-equal-subset-sum",
     "leetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/partition-equal-subset-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Partition Equal Subset Sum' (MEDIUM) under Dynamic Programming — 0/1 Knapsack pattern."
+    "description": "Partition Equal Subset Sum (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: 0/1 Knapsack\n\nProblem Statement:\nImplement an optimal solution for \"Partition Equal Subset Sum\" using the 0/1 Knapsack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 154,
@@ -2153,7 +2459,9 @@
     "slug": "0-1-knapsack",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=0%2F1%20Knapsack",
     "tufUrl": "https://takeuforward.org/practice/dsa/0-1-knapsack?source=strivers-180-master-dsa-patterns",
-    "description": "Solve '0/1 Knapsack' (MEDIUM) under Dynamic Programming — 0/1 Knapsack pattern."
+    "description": "0/1 Knapsack (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: 0/1 Knapsack\n\nProblem Statement:\nImplement an optimal solution for \"0/1 Knapsack\" using the 0/1 Knapsack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 155,
@@ -2167,7 +2475,9 @@
     "slug": "coin-change",
     "leetcodeUrl": "https://leetcode.com/problems/coin-change/",
     "tufUrl": "https://takeuforward.org/practice/dsa/coin-change?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Coin Change' (MEDIUM) under Dynamic Programming — Unbounded Knapsack pattern."
+    "description": "You are given an integer array coins representing coins of different denominations and an integer amount. Return the fewest number of coins needed to make up that amount, or -1 if impossible.\n\nExample 1:\nInput: coins = [1, 2, 5], amount = 11\nOutput: 3 (5 + 5 + 1)",
+    "sampleInput": "3 11\n1 2 5",
+    "sampleOutput": "3"
   },
   {
     "questionNumber": 156,
@@ -2181,7 +2491,9 @@
     "slug": "target-sum",
     "leetcodeUrl": "https://leetcode.com/problems/target-sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/target-sum?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Target Sum' (MEDIUM) under Dynamic Programming — 0/1 Knapsack pattern."
+    "description": "Target Sum (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: 0/1 Knapsack\n\nProblem Statement:\nImplement an optimal solution for \"Target Sum\" using the 0/1 Knapsack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 157,
@@ -2195,7 +2507,9 @@
     "slug": "rod-cutting-problem",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Rod%20Cutting%20Problem",
     "tufUrl": "https://takeuforward.org/practice/dsa/rod-cutting-problem?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Rod Cutting Problem' (MEDIUM) under Dynamic Programming — Unbounded Knapsack pattern."
+    "description": "Rod Cutting Problem (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: Unbounded Knapsack\n\nProblem Statement:\nImplement an optimal solution for \"Rod Cutting Problem\" using the Unbounded Knapsack pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 158,
@@ -2209,7 +2523,9 @@
     "slug": "longest-common-subsequence",
     "leetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/",
     "tufUrl": "https://takeuforward.org/practice/dsa/longest-common-subsequence?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Longest Common Subsequence' (MEDIUM) under Dynamic Programming — LCS Pattern pattern."
+    "description": "Longest Common Subsequence (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: LCS Pattern\n\nProblem Statement:\nImplement an optimal solution for \"Longest Common Subsequence\" using the LCS Pattern pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 159,
@@ -2223,7 +2539,9 @@
     "slug": "edit-distance",
     "leetcodeUrl": "https://leetcode.com/problems/edit-distance/",
     "tufUrl": "https://takeuforward.org/practice/dsa/edit-distance?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Edit Distance' (MEDIUM) under Dynamic Programming — String DP pattern."
+    "description": "Edit Distance (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: String DP\n\nProblem Statement:\nImplement an optimal solution for \"Edit Distance\" using the String DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 160,
@@ -2237,7 +2555,9 @@
     "slug": "distinct-subsequences",
     "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences/",
     "tufUrl": "https://takeuforward.org/practice/dsa/distinct-subsequences?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Distinct Subsequences' (HARD) under Dynamic Programming — String DP pattern."
+    "description": "Distinct Subsequences (HARD)\n\nTopic: Dynamic Programming • Pattern: String DP\n\nProblem Statement:\nImplement an optimal solution for \"Distinct Subsequences\" using the String DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 161,
@@ -2251,7 +2571,9 @@
     "slug": "best-time-to-buy-and-sell-stock-iii",
     "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/best-time-to-buy-and-sell-stock-iii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Best Time to Buy and Sell Stock III' (HARD) under Dynamic Programming — State Machine DP pattern."
+    "description": "Best Time to Buy and Sell Stock III (HARD)\n\nTopic: Dynamic Programming • Pattern: State Machine DP\n\nProblem Statement:\nImplement an optimal solution for \"Best Time to Buy and Sell Stock III\" using the State Machine DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 162,
@@ -2265,7 +2587,9 @@
     "slug": "longest-increasing-subsequence",
     "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/",
     "tufUrl": "https://takeuforward.org/practice/dsa/longest-increasing-subsequence?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Longest Increasing Subsequence' (MEDIUM) under Dynamic Programming — LIS Pattern pattern."
+    "description": "Longest Increasing Subsequence (MEDIUM)\n\nTopic: Dynamic Programming • Pattern: LIS Pattern\n\nProblem Statement:\nImplement an optimal solution for \"Longest Increasing Subsequence\" using the LIS Pattern pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 163,
@@ -2279,7 +2603,9 @@
     "slug": "matrix-chain-multiplication",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Matrix%20Chain%20Multiplication",
     "tufUrl": "https://takeuforward.org/practice/dsa/matrix-chain-multiplication?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Matrix Chain Multiplication' (HARD) under Dynamic Programming — Partition DP pattern."
+    "description": "Matrix Chain Multiplication (HARD)\n\nTopic: Dynamic Programming • Pattern: Partition DP\n\nProblem Statement:\nImplement an optimal solution for \"Matrix Chain Multiplication\" using the Partition DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 164,
@@ -2293,7 +2619,9 @@
     "slug": "burst-balloons",
     "leetcodeUrl": "https://leetcode.com/problems/burst-balloons/",
     "tufUrl": "https://takeuforward.org/practice/dsa/burst-balloons?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Burst Balloons' (HARD) under Dynamic Programming — Partition DP pattern."
+    "description": "Burst Balloons (HARD)\n\nTopic: Dynamic Programming • Pattern: Partition DP\n\nProblem Statement:\nImplement an optimal solution for \"Burst Balloons\" using the Partition DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 165,
@@ -2307,7 +2635,9 @@
     "slug": "palindrome-partitioning-ii",
     "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning-ii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/palindrome-partitioning-ii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Palindrome Partitioning II' (HARD) under Dynamic Programming — Partition DP pattern."
+    "description": "Palindrome Partitioning II (HARD)\n\nTopic: Dynamic Programming • Pattern: Partition DP\n\nProblem Statement:\nImplement an optimal solution for \"Palindrome Partitioning II\" using the Partition DP pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Dynamic Programming.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 166,
@@ -2321,7 +2651,9 @@
     "slug": "implement-trie-prefix-tree",
     "leetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/",
     "tufUrl": "https://takeuforward.org/practice/dsa/implement-trie-prefix-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Implement Trie (Prefix Tree)' (MEDIUM) under Tries — Trie Basics pattern."
+    "description": "Implement Trie (Prefix Tree) (MEDIUM)\n\nTopic: Tries • Pattern: Trie Basics\n\nProblem Statement:\nImplement an optimal solution for \"Implement Trie (Prefix Tree)\" using the Trie Basics pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Tries.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 167,
@@ -2335,7 +2667,9 @@
     "slug": "implement-trie-ii-prefix-tree",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Implement%20Trie%20II%20(Prefix%20Tree)",
     "tufUrl": "https://takeuforward.org/practice/dsa/implement-trie-ii-prefix-tree?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Implement Trie II (Prefix Tree)' (MEDIUM) under Tries — Trie Basics pattern."
+    "description": "Implement Trie II (Prefix Tree) (MEDIUM)\n\nTopic: Tries • Pattern: Trie Basics\n\nProblem Statement:\nImplement an optimal solution for \"Implement Trie II (Prefix Tree)\" using the Trie Basics pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Tries.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 168,
@@ -2349,7 +2683,9 @@
     "slug": "longest-word-with-all-prefixes",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Word%20With%20All%20Prefixes",
     "tufUrl": "https://takeuforward.org/practice/dsa/longest-word-with-all-prefixes?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Longest Word With All Prefixes' (MEDIUM) under Tries — Trie + Strings pattern."
+    "description": "Longest Word With All Prefixes (MEDIUM)\n\nTopic: Tries • Pattern: Trie + Strings\n\nProblem Statement:\nImplement an optimal solution for \"Longest Word With All Prefixes\" using the Trie + Strings pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Tries.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 169,
@@ -2363,7 +2699,9 @@
     "slug": "maximum-xor-of-two-numbers-in-an-array",
     "leetcodeUrl": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
     "tufUrl": "https://takeuforward.org/practice/dsa/maximum-xor-of-two-numbers-in-an-array?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Maximum XOR of Two Numbers in an Array' (MEDIUM) under Tries — Bitwise Trie pattern."
+    "description": "Maximum XOR of Two Numbers in an Array (MEDIUM)\n\nTopic: Tries • Pattern: Bitwise Trie\n\nProblem Statement:\nImplement an optimal solution for \"Maximum XOR of Two Numbers in an Array\" using the Bitwise Trie pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Tries.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 170,
@@ -2377,7 +2715,9 @@
     "slug": "maximum-xor-with-an-element-from-array",
     "leetcodeUrl": "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/",
     "tufUrl": "https://takeuforward.org/practice/dsa/maximum-xor-with-an-element-from-array?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Maximum XOR With an Element From Array' (HARD) under Tries — Bitwise Trie pattern."
+    "description": "Maximum XOR With an Element From Array (HARD)\n\nTopic: Tries • Pattern: Bitwise Trie\n\nProblem Statement:\nImplement an optimal solution for \"Maximum XOR With an Element From Array\" using the Bitwise Trie pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Tries.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 171,
@@ -2391,7 +2731,9 @@
     "slug": "longest-palindromic-substring",
     "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
     "tufUrl": "https://takeuforward.org/practice/dsa/longest-palindromic-substring?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Longest Palindromic Substring' (MEDIUM) under Strings — Expand Around Center pattern."
+    "description": "Longest Palindromic Substring (MEDIUM)\n\nTopic: Strings • Pattern: Expand Around Center\n\nProblem Statement:\nImplement an optimal solution for \"Longest Palindromic Substring\" using the Expand Around Center pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Strings.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 172,
@@ -2405,7 +2747,9 @@
     "slug": "string-to-integer-atoi",
     "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
     "tufUrl": "https://takeuforward.org/practice/dsa/string-to-integer-atoi?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'String to Integer (atoi)' (MEDIUM) under Strings — String Parsing pattern."
+    "description": "String to Integer (atoi) (MEDIUM)\n\nTopic: Strings • Pattern: String Parsing\n\nProblem Statement:\nImplement an optimal solution for \"String to Integer (atoi)\" using the String Parsing pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Strings.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 173,
@@ -2419,7 +2763,9 @@
     "slug": "rabin-karp-algorithm",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Rabin-Karp%20Algorithm",
     "tufUrl": "https://takeuforward.org/practice/dsa/rabin-karp-algorithm?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Rabin-Karp Algorithm' (MEDIUM) under Strings — String Matching pattern."
+    "description": "Rabin-Karp Algorithm (MEDIUM)\n\nTopic: Strings • Pattern: String Matching\n\nProblem Statement:\nImplement an optimal solution for \"Rabin-Karp Algorithm\" using the String Matching pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Strings.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 174,
@@ -2433,7 +2779,9 @@
     "slug": "find-the-index-of-the-first-occurrence-in-a-string-kmp",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String%20(KMP)",
     "tufUrl": "https://takeuforward.org/practice/dsa/find-the-index-of-the-first-occurrence-in-a-string-kmp?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Find the Index of the First Occurrence in a String (KMP)' (HARD) under Strings — KMP Algorithm pattern."
+    "description": "Find the Index of the First Occurrence in a String (KMP) (HARD)\n\nTopic: Strings • Pattern: KMP Algorithm\n\nProblem Statement:\nImplement an optimal solution for \"Find the Index of the First Occurrence in a String (KMP)\" using the KMP Algorithm pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Strings.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 175,
@@ -2447,7 +2795,9 @@
     "slug": "power-of-two",
     "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
     "tufUrl": "https://takeuforward.org/practice/dsa/power-of-two?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Power of Two' (EASY) under Bit Manipulation — Bitwise Basics pattern."
+    "description": "Power of Two (EASY)\n\nTopic: Bit Manipulation • Pattern: Bitwise Basics\n\nProblem Statement:\nImplement an optimal solution for \"Power of Two\" using the Bitwise Basics pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Bit Manipulation.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 176,
@@ -2461,7 +2811,9 @@
     "slug": "count-total-set-bits",
     "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Total%20Set%20Bits",
     "tufUrl": "https://takeuforward.org/practice/dsa/count-total-set-bits?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Count Total Set Bits' (EASY) under Bit Manipulation — Bitwise Basics pattern."
+    "description": "Count Total Set Bits (EASY)\n\nTopic: Bit Manipulation • Pattern: Bitwise Basics\n\nProblem Statement:\nImplement an optimal solution for \"Count Total Set Bits\" using the Bitwise Basics pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Bit Manipulation.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 177,
@@ -2475,7 +2827,9 @@
     "slug": "single-number-iii",
     "leetcodeUrl": "https://leetcode.com/problems/single-number-iii/",
     "tufUrl": "https://takeuforward.org/practice/dsa/single-number-iii?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Single Number III' (MEDIUM) under Bit Manipulation — XOR pattern."
+    "description": "Single Number III (MEDIUM)\n\nTopic: Bit Manipulation • Pattern: XOR\n\nProblem Statement:\nImplement an optimal solution for \"Single Number III\" using the XOR pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Bit Manipulation.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 178,
@@ -2489,7 +2843,9 @@
     "slug": "divide-two-integers",
     "leetcodeUrl": "https://leetcode.com/problems/divide-two-integers/",
     "tufUrl": "https://takeuforward.org/practice/dsa/divide-two-integers?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Divide Two Integers' (MEDIUM) under Bit Manipulation — Bitwise Basics pattern."
+    "description": "Divide Two Integers (MEDIUM)\n\nTopic: Bit Manipulation • Pattern: Bitwise Basics\n\nProblem Statement:\nImplement an optimal solution for \"Divide Two Integers\" using the Bitwise Basics pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Bit Manipulation.",
+    "sampleInput": "",
+    "sampleOutput": ""
   },
   {
     "questionNumber": 179,
@@ -2503,6 +2859,8 @@
     "slug": "count-primes-sieve-of-eratosthenes",
     "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
     "tufUrl": "https://takeuforward.org/practice/dsa/count-primes-sieve-of-eratosthenes?source=strivers-180-master-dsa-patterns",
-    "description": "Solve 'Count Primes (Sieve of Eratosthenes)' (MEDIUM) under Maths — Number Theory pattern."
+    "description": "Count Primes (Sieve of Eratosthenes) (MEDIUM)\n\nTopic: Maths • Pattern: Number Theory\n\nProblem Statement:\nImplement an optimal solution for \"Count Primes (Sieve of Eratosthenes)\" using the Number Theory pattern.\n\nExample:\nInput: Read test input from standard input (stdin).\nOutput: Print the expected result to standard output (stdout).\n\nConstraints:\n• Aim for optimal time and space complexity for Maths.",
+    "sampleInput": "",
+    "sampleOutput": ""
   }
 ]

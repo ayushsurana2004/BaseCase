@@ -31,6 +31,12 @@ public class Question {
     @Column(name = "tuf_url", length = 500)
     private String tufUrl;
 
+    @Column(name = "sample_input", columnDefinition = "TEXT")
+    private String sampleInput;
+
+    @Column(name = "sample_output", columnDefinition = "TEXT")
+    private String sampleOutput;
+
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
     public String getTitle() { return title; }
@@ -47,4 +53,8 @@ public class Question {
     public void setGfgUrl(String gfgUrl) { this.gfgUrl = gfgUrl; }
     public String getTufUrl() { return tufUrl; }
     public void setTufUrl(String tufUrl) { this.tufUrl = tufUrl; }
+    public String getSampleInput() { return sampleInput; }
+    public void setSampleInput(String sampleInput) { this.sampleInput = sampleInput; }
+    public String getSampleOutput() { return sampleOutput; }
+    public void setSampleOutput(String sampleOutput) { this.sampleOutput = sampleOutput; }
 }

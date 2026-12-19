@@ -128,6 +128,12 @@ public class DataSeeder implements CommandLineRunner {
         if (!toUpdate.isEmpty()) {
             questionRepository.saveAll(toUpdate);
         }
+        sheetRepository.findBySlug("striver-a2z").ifPresent(s -> {
+            if (!"A to Z".equals(s.getName())) { s.setName("A to Z"); sheetRepository.save(s); }
+        });
+        sheetRepository.findBySlug("striver-180").ifPresent(s -> {
+            if (!"Master Plan".equals(s.getName())) { s.setName("Master Plan"); sheetRepository.save(s); }
+        });
     }
 
     private void seedSheetsAndQuestions() throws Exception {
@@ -145,17 +151,17 @@ public class DataSeeder implements CommandLineRunner {
         List<SeedQuestionItem> bankItems = loadJson("data/leetcode_bank.json");
 
         Sheet a2zSheet = new Sheet();
-        a2zSheet.setName("A2Z Practice Plan");
+        a2zSheet.setName("A to Z");
         a2zSheet.setSlug("striver-a2z");
-        a2zSheet.setDescription("Complete step-by-step A2Z DSA curriculum from basics to advanced algorithms.");
+        a2zSheet.setDescription("Complete step-by-step A to Z DSA curriculum from basics to advanced algorithms.");
         a2zSheet.setSourceUrl("https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/");
         a2zSheet.setTotalQuestions(a2zItems.size());
         a2zSheet = sheetRepository.save(a2zSheet);
 
         Sheet s180Sheet = new Sheet();
-        s180Sheet.setName("180 Patterns Practice Plan");
+        s180Sheet.setName("Master Plan");
         s180Sheet.setSlug("striver-180");
-        s180Sheet.setDescription("High-yield interview patterns and curated 180 DSA pattern problems.");
+        s180Sheet.setDescription("High-yield interview patterns and curated Master Plan DSA problems.");
         s180Sheet.setSourceUrl("https://takeuforward.org/prep-hub/strivers-180-master-dsa-patterns?open=2217%2C2218");
         s180Sheet.setTotalQuestions(s180Items.size());
         s180Sheet = sheetRepository.save(s180Sheet);

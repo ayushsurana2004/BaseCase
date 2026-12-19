@@ -159,7 +159,7 @@ export default function DashboardPage() {
               DSA Mastery &amp; Pattern Telemetry
             </h1>
             <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5 leading-relaxed">
-              Independent tracking across Striver&apos;s A2Z &amp; 180 sheets with live submission history.
+              Independent tracking across KODEX A to Z &amp; Master Plan with live submission history.
               {range !== 'all' && (
                 <span className="ml-1.5 text-emerald-600 dark:text-amber-400 font-mono font-semibold">
                   [{range === '7d' ? '7D_FILTER' : '30D_FILTER'}]
@@ -182,7 +182,7 @@ export default function DashboardPage() {
                   {nextRecommended.title}
                 </h2>
                 <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-zinc-400">
-                  <span>{nextRecommended.sheetSlug === 'striver-a2z' ? 'A2Z' : '180'}</span>
+                  <span>{nextRecommended.sheetSlug === 'striver-a2z' ? 'A to Z' : nextRecommended.sheetSlug === 'striver-180' ? 'Master Plan' : 'Problem Bank'}</span>
                   <span>/</span>
                   <span>{nextRecommended.topicName}</span>
                   <span>/</span>
@@ -333,8 +333,8 @@ export default function DashboardPage() {
             <div className="inline-flex bg-zinc-100 dark:bg-zinc-900 p-0.5 rounded-lg border border-zinc-200 dark:border-zinc-800 text-[11px] font-mono font-semibold">
               {[
                 { key: 'combined', label: 'ALL' },
-                { key: 'a2z', label: 'A2Z' },
-                { key: '180', label: '180' },
+                { key: 'a2z', label: 'A to Z' },
+                { key: '180', label: 'MASTER' },
               ].map((t) => (
                 <button
                   key={t.key}

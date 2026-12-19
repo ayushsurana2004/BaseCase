@@ -41,7 +41,7 @@ export default function AnalyticsPage() {
               <div className="space-y-2.5 text-sm">
                 {Object.entries(attemptStats?.bySheet || {}).map(([slug, m]) => (
                   <div key={slug} className="flex items-center justify-between">
-                    <span className="text-slate-600 dark:text-slate-400">{slug === 'striver-a2z' ? "Striver's A2Z" : "Striver's 180"}</span>
+                    <span className="text-slate-600 dark:text-slate-400">{slug === 'striver-a2z' ? 'A to Z' : slug === 'striver-180' ? 'Master Plan' : 'Problem Bank'}</span>
                     <span className="font-bold text-slate-900 dark:text-white">
                       {formatAccuracy(m.accuracyPercent)} <span className="text-xs font-normal text-slate-400">({m.accepted}/{m.total})</span>
                     </span>

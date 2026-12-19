@@ -35,7 +35,7 @@ class DsaTrackerIntegrationTest {
         long uniqueCount = sheetQuestionRepository.countDistinctQuestions();
         int totalEntries = sheets.stream().mapToInt(s -> s.totalQuestions()).sum();
         assertTrue(uniqueCount < totalEntries, "Unique questions must be less than total sheet entries due to overlap");
-        assertEquals(357L, uniqueCount);
+        assertEquals(365L, uniqueCount);
     }
 
     @Test

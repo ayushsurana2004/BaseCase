@@ -426,16 +426,6 @@ export default function QuestionDetailPage() {
             <div className="space-y-4">
               <ProblemDescription description={detail.description} expandedDefault={true} />
               <div className="pt-4 border-t border-slate-100 flex flex-wrap gap-2.5">
-                {detail.leetcodeUrl && (
-                  <a
-                    href={detail.leetcodeUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 bg-indigo-50 px-3 py-1.5 rounded-xl hover:bg-indigo-100"
-                  >
-                    LeetCode <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                )}
                 {detail.tufUrl && (
                   <a
                     href={detail.tufUrl}

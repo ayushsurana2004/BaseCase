@@ -73,9 +73,38 @@ public class DataSeeder implements CommandLineRunner {
     public void run(String... args) throws Exception {
         if (sheetRepository.count() == 0) {
             seedSheetsAndQuestions();
+        } else {
+            syncQuestionMetadata();
         }
         if (userRepository.count() == 0) {
             seedDemoUserAndSampleActivity();
+        }
+    }
+
+    private void syncQuestionMetadata() throws Exception {
+        Map<String, Question> questionCache = new HashMap<>();
+        for (Question q : questionRepository.findAll()) {
+            questionCache.put(q.getSlug(), q);
+        }
+        List<SeedQuestionItem> allItems = new ArrayList<>();
+        allItems.addAll(loadJson("data/a2z_questions.json"));
+        allItems.addAll(loadJson("data/striver_180_questions.json"));
+
+        List<Question> toUpdate = new ArrayList<>();
+        for (SeedQuestionItem item : allItems) {
+            Question q = questionCache.get(item.slug());
+            if (q != null && (!Objects.equals(q.getDescription(), item.description())
+                || !Objects.equals(q.getStarterCode(), item.starterCode()))) {
+                q.setDescription(item.description());
+                q.setSampleInput(item.sampleInput());
+                q.setSampleOutput(item.sampleOutput());
+                q.setFunctionMeta(item.functionMeta());
+                q.setStarterCode(item.starterCode());
+                toUpdate.add(q);
+            }
+        }
+        if (!toUpdate.isEmpty()) {
+            questionRepository.saveAll(toUpdate);
         }
     }
 

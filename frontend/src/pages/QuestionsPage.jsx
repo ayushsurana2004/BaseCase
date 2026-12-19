@@ -512,7 +512,6 @@ export default function QuestionsPage() {
                                     <th className="py-2.5 px-3">Topic / Problem</th>
                                     <th className="py-2.5 px-2 text-center">Difficulty</th>
                                     <th className="py-2.5 px-2 text-center">Solve</th>
-                                    <th className="py-2.5 px-2 text-center">LC</th>
                                     <th className="py-2.5 px-2 text-center">Editorial</th>
                                     <th className="py-2.5 px-2 text-center">Attempts</th>
                                     <th className="py-2.5 px-2 text-center">Notes</th>
@@ -562,19 +561,6 @@ export default function QuestionsPage() {
                                         >
                                           <Terminal className="w-3 h-3" /> Code
                                         </Link>
-                                      </td>
-                                      <td className="py-3 px-2 text-center">
-                                        {q.leetcodeUrl ? (
-                                          <a
-                                            href={q.leetcodeUrl}
-                                            target="_blank"
-                                            rel="noreferrer"
-                                            className="inline-flex p-1.5 rounded-lg text-amber-600 hover:bg-amber-50"
-                                            title="Open on LeetCode"
-                                          >
-                                            <ExternalLink className="w-4 h-4" />
-                                          </a>
-                                        ) : '—'}
                                       </td>
                                       <td className="py-3 px-2 text-center">
                                         {q.tufUrl ? (
@@ -702,18 +688,6 @@ export default function QuestionsPage() {
                 <button onClick={() => toggleRev(q)} title="Toggle Needs Revision" className="p-1.5 rounded-lg hover:bg-slate-100">
                   <Bookmark className={`w-4 h-4 ${q.needsRevision ? 'fill-amber-500 text-amber-500' : 'text-slate-300'}`} />
                 </button>
-
-                {q.leetcodeUrl && (
-                  <a
-                    href={q.leetcodeUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    title="Open on LeetCode"
-                    className="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-slate-100"
-                  >
-                    <ExternalLink className="w-4 h-4" />
-                  </a>
-                )}
               </div>
             </div>
           ))}

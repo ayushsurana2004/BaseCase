@@ -1,8 +1,20 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Heart, Bookmark, ExternalLink, RotateCcw } from 'lucide-react';
+import {
+  Heart,
+  Bookmark,
+  ExternalLink,
+  RotateCcw,
+  ChevronDown,
+  ChevronRight,
+  Check,
+  FileText,
+  Layers,
+  List,
+  BookOpen,
+} from 'lucide-react';
 import Layout from '../components/Layout';
-import { DifficultyBadge, SheetBadge, StatusBadge } from '../components/Badges';
+import { DifficultyBadge, SheetBadge } from '../components/Badges';
 import { api } from '../api/client';
 
 const DIFF_WEIGHT = { EASY: 1, MEDIUM: 2, HARD: 3 };
@@ -13,6 +25,7 @@ export default function QuestionsPage() {
   const [sheets, setSheets] = useState([]);
   const [loading, setLoading] = useState(true);
 
+  const [viewMode, setViewMode] = useState('accordion'); // 'accordion' | 'list'
   const [sheetFilter, setSheetFilter] = useState(searchParams.get('sheet') || 'all');
   const [topicFilter, setTopicFilter] = useState(searchParams.get('topic') || 'all');
   const [patternFilter, setPatternFilter] = useState('all');
@@ -23,17 +36,27 @@ export default function QuestionsPage() {
   const [search, setSearch] = useState(searchParams.get('q') || '');
   const [sortBy, setSortBy] = useState('number-asc');
 
+  // Accordion open state: keys like "ch:<chapterKey>" and "sec:<chapterKey>::<sectionKey>"
+  const [openChapters, setOpenChapters] = useState({});
+  const [openSections, setOpenSections] = useState({});
+
   useEffect(() => {
     setLoading(true);
     Promise.all([api.getSheets(), api.getQuestions()])
       .then(([sh, qs]) => {
         setSheets(sh);
         setQuestions(qs);
+        // Auto-open the first chapter and its first section like the reference UI
+        if (qs.length > 0) {
+          const firstCh = `${qs[0].sheetSlug}::${qs[0].chapter || qs[0].topicName}`;
+          const firstSec = `${firstCh}::${qs[0].section || qs[0].pattern || 'General'}`;
+          setOpenChapters({ [firstCh]: true });
+          setOpenSections({ [firstSec]: true });
+        }
       })
       .finally(() => setLoading(false));
   }, []);
 
-  // Sync URL params when navigated from dashboard
   useEffect(() => {
     const s = searchParams.get('sheet');
     const t = searchParams.get('topic');
@@ -100,6 +123,50 @@ export default function QuestionsPage() {
     });
   }, [questions, sheetFilter, topicFilter, patternFilter, diffFilter, statusFilter, favOnly, revOnly, search, sortBy]);
 
+  // Group into Chapter -> Section/Pattern for accordion view
+  const groupedChapters = useMemo(() => {
+    const chMap = new Map();
+    for (const q of filtered) {
+      const chTitle = q.chapter || q.topicName;
+      const chKey = `${q.sheetSlug}::${chTitle}`;
+      if (!chMap.has(chKey)) {
+        chMap.set(chKey, {
+          key: chKey,
+          title: chTitle,
+          sheetSlug: q.sheetSlug,
+          sheetName: q.sheetName,
+          sections: new Map(),
+          total: 0,
+          solved: 0,
+        });
+      }
+      const ch = chMap.get(chKey);
+      ch.total++;
+      if (q.status === 'SOLVED') ch.solved++;
+
+      const secTitle = q.section || q.pattern || 'General';
+      const secKey = `${chKey}::${secTitle}`;
+      if (!ch.sections.has(secKey)) {
+        ch.sections.set(secKey, {
+          key: secKey,
+          title: secTitle,
+          items: [],
+          total: 0,
+          solved: 0,
+        });
+      }
+      const sec = ch.sections.get(secKey);
+      sec.items.push(q);
+      sec.total++;
+      if (q.status === 'SOLVED') sec.solved++;
+    }
+
+    return [...chMap.values()].map((ch) => ({
+      ...ch,
+      sections: [...ch.sections.values()],
+    }));
+  }, [filtered]);
+
   const summary = useMemo(() => {
     const total = filtered.length;
     const solved = filtered.filter((q) => q.status === 'SOLVED').length;
@@ -121,11 +188,45 @@ export default function QuestionsPage() {
     await api.updateProgress(item.id, { needsRevision: next });
   };
 
+  const toggleSolvedCheckbox = async (item) => {
+    const nextStatus = item.status === 'SOLVED' ? 'NOT_STARTED' : 'SOLVED';
+    const res = await api.updateProgress(item.id, { status: nextStatus });
+    setQuestions((prev) =>
+      prev.map((q) => (q.id === item.id ? { ...q, status: res.status, solvedAt: res.solvedAt } : q))
+    );
+  };
+
   const changeStatus = async (item, status) => {
     const res = await api.updateProgress(item.id, { status });
     setQuestions((prev) =>
       prev.map((q) => (q.id === item.id ? { ...q, status: res.status, solvedAt: res.solvedAt } : q))
     );
+  };
+
+  const toggleChapter = (key) => {
+    setOpenChapters((prev) => ({ ...prev, [key]: !prev[key] }));
+  };
+
+  const toggleSection = (key) => {
+    setOpenSections((prev) => ({ ...prev, [key]: !prev[key] }));
+  };
+
+  const expandAll = () => {
+    const chObj = {};
+    const secObj = {};
+    groupedChapters.forEach((ch) => {
+      chObj[ch.key] = true;
+      ch.sections.forEach((s) => {
+        secObj[s.key] = true;
+      });
+    });
+    setOpenChapters(chObj);
+    setOpenSections(secObj);
+  };
+
+  const collapseAll = () => {
+    setOpenChapters({});
+    setOpenSections({});
   };
 
   const resetFilters = () => {
@@ -151,12 +252,48 @@ export default function QuestionsPage() {
           <h1 className="text-2xl font-bold text-slate-900">Questions</h1>
           <p className="text-sm text-slate-500">Independent tracking for Striver&apos;s A2Z & Striver&apos;s 180</p>
         </div>
-        <button
-          onClick={resetFilters}
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900 bg-white border border-slate-200 px-3 py-2 rounded-xl self-start"
-        >
-          <RotateCcw className="w-3.5 h-3.5" /> Reset Filters
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex bg-white border border-slate-200 p-0.5 rounded-xl text-xs font-semibold">
+            <button
+              onClick={() => setViewMode('accordion')}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition ${
+                viewMode === 'accordion' ? 'bg-indigo-600 text-white' : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <Layers className="w-3.5 h-3.5" /> Pattern View
+            </button>
+            <button
+              onClick={() => setViewMode('list')}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition ${
+                viewMode === 'list' ? 'bg-indigo-600 text-white' : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <List className="w-3.5 h-3.5" /> List View
+            </button>
+          </div>
+          {viewMode === 'accordion' && (
+            <>
+              <button
+                onClick={expandAll}
+                className="text-xs font-semibold text-slate-600 hover:text-slate-900 bg-white border border-slate-200 px-3 py-2 rounded-xl"
+              >
+                Expand All
+              </button>
+              <button
+                onClick={collapseAll}
+                className="text-xs font-semibold text-slate-600 hover:text-slate-900 bg-white border border-slate-200 px-3 py-2 rounded-xl"
+              >
+                Collapse All
+              </button>
+            </>
+          )}
+          <button
+            onClick={resetFilters}
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900 bg-white border border-slate-200 px-3 py-2 rounded-xl"
+          >
+            <RotateCcw className="w-3.5 h-3.5" /> Reset
+          </button>
+        </div>
       </div>
 
       {/* Compact Progress Summary */}
@@ -267,10 +404,13 @@ export default function QuestionsPage() {
 
           <select
             value={sortBy}
-            onChange={(e) => setSortBy(e.target.value)}
+            onChange={(e) => {
+              setSortBy(e.target.value);
+              if (e.target.value !== 'number-asc') setViewMode('list');
+            }}
             className="text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl px-3 py-2"
           >
-            <option value="number-asc">Sort: Question Number</option>
+            <option value="number-asc">Sort: Sheet Order</option>
             <option value="diff-asc">Sort: Easy to Hard</option>
             <option value="diff-desc">Sort: Hard to Easy</option>
             <option value="recent-attempt">Sort: Most Recently Attempted</option>
@@ -282,94 +422,286 @@ export default function QuestionsPage() {
         </div>
       </div>
 
-      {/* Questions List */}
-      <div className="bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden">
-        {loading ? (
-          <div className="p-8 text-center text-sm text-slate-500">Loading questions...</div>
-        ) : filtered.length === 0 ? (
-          <div className="p-10 text-center text-sm text-slate-500">No questions match your current filters.</div>
-        ) : (
-          <div className="divide-y divide-slate-100">
-            {filtered.map((q) => (
+      {loading ? (
+        <div className="bg-white rounded-2xl p-8 text-center text-sm text-slate-500 border border-slate-200/70">
+          Loading questions...
+        </div>
+      ) : filtered.length === 0 ? (
+        <div className="bg-white rounded-2xl p-10 text-center text-sm text-slate-500 border border-slate-200/70">
+          No questions match your current filters.
+        </div>
+      ) : viewMode === 'accordion' ? (
+        /* Nested Chapter -> Section/Pattern Accordion View (TakeUForward style) */
+        <div className="space-y-3">
+          {groupedChapters.map((ch) => {
+            const isChOpen = !!openChapters[ch.key];
+            const chPct = ch.total === 0 ? 0 : Math.round((ch.solved * 100) / ch.total);
+            return (
               <div
-                key={q.id}
-                className="flex flex-col md:flex-row md:items-center justify-between gap-3 px-5 py-3.5 hover:bg-slate-50/70 transition"
+                key={ch.key}
+                className="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden"
               >
-                <div className="flex items-start gap-3 min-w-0 flex-1">
-                  <span className="text-xs font-bold text-slate-400 w-8 pt-0.5 shrink-0">#{q.questionNumber}</span>
-                  <div className="min-w-0">
-                    <Link
-                      to={`/questions/${q.id}`}
-                      className="font-semibold text-sm text-slate-900 hover:text-indigo-600 transition block truncate"
-                    >
-                      {q.title}
-                    </Link>
-                    <div className="flex flex-wrap items-center gap-2 mt-1 text-xs text-slate-500">
-                      <span>{q.topicName}</span>
-                      {q.pattern && (
-                        <>
-                          <span className="text-slate-300">•</span>
-                          <span className="text-slate-400">{q.pattern}</span>
-                        </>
-                      )}
-                    </div>
+                {/* Chapter Header */}
+                <button
+                  onClick={() => toggleChapter(ch.key)}
+                  className="w-full px-5 py-4 flex items-center justify-between gap-4 hover:bg-slate-50/80 transition text-left"
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <SheetBadge sheetSlug={ch.sheetSlug} sheetName={ch.sheetName} />
+                    <span className="font-bold text-slate-900 text-sm sm:text-base truncate">{ch.title}</span>
                   </div>
-                </div>
+                  <div className="flex items-center gap-4 shrink-0">
+                    <div className="hidden sm:block w-36 h-2 bg-slate-100 rounded-full overflow-hidden">
+                      <div
+                        className="h-full bg-indigo-600 rounded-full transition-all"
+                        style={{ width: `${chPct}%` }}
+                      />
+                    </div>
+                    <span className="text-xs font-bold text-slate-600 tabular-nums">
+                      {ch.solved} / {ch.total}
+                    </span>
+                    {isChOpen ? (
+                      <ChevronDown className="w-4 h-4 text-slate-400" />
+                    ) : (
+                      <ChevronRight className="w-4 h-4 text-slate-400" />
+                    )}
+                  </div>
+                </button>
 
-                <div className="flex flex-wrap items-center gap-3 shrink-0">
-                  <DifficultyBadge difficulty={q.difficulty} />
-                  <SheetBadge sheetSlug={q.sheetSlug} sheetName={q.sheetName} />
+                {/* Nested Sections / Patterns */}
+                {isChOpen && (
+                  <div className="px-4 pb-4 space-y-2.5 border-t border-slate-100 pt-3 bg-slate-50/40">
+                    {ch.sections.map((sec) => {
+                      const isSecOpen = !!openSections[sec.key];
+                      const secPct = sec.total === 0 ? 0 : Math.round((sec.solved * 100) / sec.total);
+                      return (
+                        <div
+                          key={sec.key}
+                          className="bg-white rounded-xl border border-slate-200/80 overflow-hidden"
+                        >
+                          <button
+                            onClick={() => toggleSection(sec.key)}
+                            className="w-full px-4 py-3 flex items-center justify-between gap-4 hover:bg-slate-50 transition text-left"
+                          >
+                            <span className="font-semibold text-sm text-slate-800">{sec.title}</span>
+                            <div className="flex items-center gap-3 shrink-0">
+                              <div className="hidden sm:block w-28 h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                                <div
+                                  className="h-full bg-emerald-500 rounded-full transition-all"
+                                  style={{ width: `${secPct}%` }}
+                                />
+                              </div>
+                              <span className="text-xs font-semibold text-slate-500 tabular-nums">
+                                {sec.solved} / {sec.total}
+                              </span>
+                              {isSecOpen ? (
+                                <ChevronDown className="w-4 h-4 text-slate-400" />
+                              ) : (
+                                <ChevronRight className="w-4 h-4 text-slate-400" />
+                              )}
+                            </div>
+                          </button>
 
-                  <select
-                    value={q.status}
-                    onChange={(e) => changeStatus(q, e.target.value)}
-                    className="text-xs font-semibold rounded-lg border border-slate-200 bg-white px-2 py-1 text-slate-700"
-                  >
-                    <option value="NOT_STARTED">Not Started</option>
-                    <option value="ATTEMPTED">Attempted</option>
-                    <option value="SOLVED">Solved</option>
-                  </select>
-
+                          {isSecOpen && (
+                            <div className="overflow-x-auto border-t border-slate-100">
+                              <table className="w-full text-left text-sm">
+                                <thead>
+                                  <tr className="bg-slate-50/70 text-[11px] text-slate-400 font-semibold border-b border-slate-100">
+                                    <th className="py-2.5 pl-4 pr-2 w-10">Done</th>
+                                    <th className="py-2.5 px-3">Topic / Problem</th>
+                                    <th className="py-2.5 px-2 text-center">Difficulty</th>
+                                    <th className="py-2.5 px-2 text-center">LC</th>
+                                    <th className="py-2.5 px-2 text-center">Editorial</th>
+                                    <th className="py-2.5 px-2 text-center">Attempts</th>
+                                    <th className="py-2.5 px-2 text-center">Notes</th>
+                                    <th className="py-2.5 px-2 text-center">Fav</th>
+                                    <th className="py-2.5 pl-2 pr-4 text-center">Rev</th>
+                                  </tr>
+                                </thead>
+                                <tbody className="divide-y divide-slate-100">
+                                  {sec.items.map((q) => (
+                                    <tr key={q.id} className="hover:bg-slate-50/70 transition">
+                                      <td className="py-3 pl-4 pr-2">
+                                        <button
+                                          onClick={() => toggleSolvedCheckbox(q)}
+                                          title={q.status === 'SOLVED' ? 'Mark Not Started' : 'Mark Solved'}
+                                          className={`w-5 h-5 rounded-md border flex items-center justify-center transition ${
+                                            q.status === 'SOLVED'
+                                              ? 'bg-emerald-500 border-emerald-500 text-white'
+                                              : q.status === 'ATTEMPTED'
+                                              ? 'bg-amber-50 border-amber-400 text-amber-600'
+                                              : 'border-slate-300 hover:border-indigo-500'
+                                          }`}
+                                        >
+                                          {q.status === 'SOLVED' && <Check className="w-3.5 h-3.5" />}
+                                        </button>
+                                      </td>
+                                      <td className="py-3 px-3">
+                                        <Link
+                                          to={`/questions/${q.id}`}
+                                          className="font-semibold text-slate-900 hover:text-indigo-600 transition"
+                                        >
+                                          {q.title}
+                                        </Link>
+                                        {q.pattern && (
+                                          <span className="ml-2 text-[10px] font-semibold bg-amber-50 text-amber-700 border border-amber-200/80 px-1.5 py-0.5 rounded">
+                                            {q.pattern}
+                                          </span>
+                                        )}
+                                      </td>
+                                      <td className="py-3 px-2 text-center">
+                                        <DifficultyBadge difficulty={q.difficulty} />
+                                      </td>
+                                      <td className="py-3 px-2 text-center">
+                                        {q.leetcodeUrl ? (
+                                          <a
+                                            href={q.leetcodeUrl}
+                                            target="_blank"
+                                            rel="noreferrer"
+                                            className="inline-flex p-1.5 rounded-lg text-amber-600 hover:bg-amber-50"
+                                            title="Open on LeetCode"
+                                          >
+                                            <ExternalLink className="w-4 h-4" />
+                                          </a>
+                                        ) : '—'}
+                                      </td>
+                                      <td className="py-3 px-2 text-center">
+                                        {q.tufUrl ? (
+                                          <a
+                                            href={q.tufUrl}
+                                            target="_blank"
+                                            rel="noreferrer"
+                                            className="inline-flex p-1.5 rounded-lg text-indigo-600 hover:bg-indigo-50"
+                                            title="TakeUForward Editorial"
+                                          >
+                                            <BookOpen className="w-4 h-4" />
+                                          </a>
+                                        ) : '—'}
+                                      </td>
+                                      <td className="py-3 px-2 text-center">
+                                        <Link
+                                          to={`/questions/${q.id}`}
+                                          className="text-xs font-semibold text-slate-600 hover:text-indigo-600"
+                                        >
+                                          {q.attemptCount > 0 ? q.attemptCount : '—'}
+                                        </Link>
+                                      </td>
+                                      <td className="py-3 px-2 text-center">
+                                        <Link
+                                          to={`/questions/${q.id}`}
+                                          className="inline-flex p-1.5 rounded-lg text-slate-500 hover:text-indigo-600 hover:bg-slate-100"
+                                          title="Notes & Attempts"
+                                        >
+                                          <FileText className="w-4 h-4" />
+                                        </Link>
+                                      </td>
+                                      <td className="py-3 px-2 text-center">
+                                        <button
+                                          onClick={() => toggleFav(q)}
+                                          className="p-1.5 rounded-lg hover:bg-slate-100"
+                                          title="Favourite"
+                                        >
+                                          <Heart className={`w-4 h-4 ${q.isFavourite ? 'fill-rose-500 text-rose-500' : 'text-slate-300'}`} />
+                                        </button>
+                                      </td>
+                                      <td className="py-3 pl-2 pr-4 text-center">
+                                        <button
+                                          onClick={() => toggleRev(q)}
+                                          className="p-1.5 rounded-lg hover:bg-slate-100"
+                                          title="Bookmark for Revision"
+                                        >
+                                          <Bookmark className={`w-4 h-4 ${q.needsRevision ? 'fill-amber-500 text-amber-500' : 'text-slate-300'}`} />
+                                        </button>
+                                      </td>
+                                    </tr>
+                                  ))}
+                                </tbody>
+                              </table>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      ) : (
+        /* Flat List View */
+        <div className="bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden divide-y divide-slate-100">
+          {filtered.map((q) => (
+            <div
+              key={q.id}
+              className="flex flex-col md:flex-row md:items-center justify-between gap-3 px-5 py-3.5 hover:bg-slate-50/70 transition"
+            >
+              <div className="flex items-start gap-3 min-w-0 flex-1">
+                <span className="text-xs font-bold text-slate-400 w-8 pt-0.5 shrink-0">#{q.questionNumber}</span>
+                <div className="min-w-0">
                   <Link
                     to={`/questions/${q.id}`}
-                    className="text-xs font-medium text-slate-500 hover:text-indigo-600 w-20 text-right"
+                    className="font-semibold text-sm text-slate-900 hover:text-indigo-600 transition block truncate"
                   >
-                    {q.attemptCount > 0 ? `${q.attemptCount} ${q.attemptCount === 1 ? 'attempt' : 'attempts'}` : '—'}
+                    {q.title}
                   </Link>
-
-                  <button
-                    onClick={() => toggleFav(q)}
-                    title="Toggle Favourite"
-                    className="p-1.5 rounded-lg hover:bg-slate-100"
-                  >
-                    <Heart className={`w-4 h-4 ${q.isFavourite ? 'fill-rose-500 text-rose-500' : 'text-slate-300'}`} />
-                  </button>
-
-                  <button
-                    onClick={() => toggleRev(q)}
-                    title="Toggle Needs Revision"
-                    className="p-1.5 rounded-lg hover:bg-slate-100"
-                  >
-                    <Bookmark className={`w-4 h-4 ${q.needsRevision ? 'fill-amber-500 text-amber-500' : 'text-slate-300'}`} />
-                  </button>
-
-                  {q.leetcodeUrl && (
-                    <a
-                      href={q.leetcodeUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      title="Open on LeetCode"
-                      className="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-slate-100"
-                    >
-                      <ExternalLink className="w-4 h-4" />
-                    </a>
-                  )}
+                  <div className="flex flex-wrap items-center gap-2 mt-1 text-xs text-slate-500">
+                    <span>{q.topicName}</span>
+                    {q.pattern && (
+                      <>
+                        <span className="text-slate-300">•</span>
+                        <span className="text-slate-400">{q.pattern}</span>
+                      </>
+                    )}
+                  </div>
                 </div>
               </div>
-            ))}
-          </div>
-        )}
-      </div>
+
+              <div className="flex flex-wrap items-center gap-3 shrink-0">
+                <DifficultyBadge difficulty={q.difficulty} />
+                <SheetBadge sheetSlug={q.sheetSlug} sheetName={q.sheetName} />
+
+                <select
+                  value={q.status}
+                  onChange={(e) => changeStatus(q, e.target.value)}
+                  className="text-xs font-semibold rounded-lg border border-slate-200 bg-white px-2 py-1 text-slate-700"
+                >
+                  <option value="NOT_STARTED">Not Started</option>
+                  <option value="ATTEMPTED">Attempted</option>
+                  <option value="SOLVED">Solved</option>
+                </select>
+
+                <Link
+                  to={`/questions/${q.id}`}
+                  className="text-xs font-medium text-slate-500 hover:text-indigo-600 w-20 text-right"
+                >
+                  {q.attemptCount > 0 ? `${q.attemptCount} ${q.attemptCount === 1 ? 'attempt' : 'attempts'}` : '—'}
+                </Link>
+
+                <button onClick={() => toggleFav(q)} title="Toggle Favourite" className="p-1.5 rounded-lg hover:bg-slate-100">
+                  <Heart className={`w-4 h-4 ${q.isFavourite ? 'fill-rose-500 text-rose-500' : 'text-slate-300'}`} />
+                </button>
+
+                <button onClick={() => toggleRev(q)} title="Toggle Needs Revision" className="p-1.5 rounded-lg hover:bg-slate-100">
+                  <Bookmark className={`w-4 h-4 ${q.needsRevision ? 'fill-amber-500 text-amber-500' : 'text-slate-300'}`} />
+                </button>
+
+                {q.leetcodeUrl && (
+                  <a
+                    href={q.leetcodeUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    title="Open on LeetCode"
+                    className="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-slate-100"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
     </Layout>
   );
 }

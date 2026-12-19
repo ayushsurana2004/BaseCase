@@ -260,94 +260,73 @@ export default function QuestionDetailPage() {
         <ArrowLeft className="w-3.5 h-3.5" /> Back to Questions
       </Link>
 
-      {/* Top Header + Compact Submission History Banner */}
-      <div className="bg-white dark:bg-[#121216] rounded-2xl p-5 border border-slate-200/70 dark:border-zinc-800 shadow-sm mb-4">
-        <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
-          <div>
-            <div className="flex flex-wrap items-center gap-2 mb-1.5">
-              <span className="text-xs font-bold text-slate-400">#{detail.questionNumber}</span>
-              <SheetBadge sheetSlug={detail.sheetSlug} sheetName={detail.sheetName} />
-              <span className="text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-2.5 py-0.5 rounded-full">
-                {detail.topicName}
-              </span>
-              {detail.pattern && (
-                <span className="text-xs font-medium bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 px-2.5 py-0.5 rounded-full">
-                  {detail.pattern}
-                </span>
-              )}
-              <DifficultyBadge difficulty={detail.difficulty} />
-              <StatusBadge status={detail.status} />
-            </div>
-            <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">{detail.title}</h1>
+      {/* Compact Single-Row Header */}
+      <div className="bg-white dark:bg-[#121216] rounded-xl px-4 py-2.5 border border-slate-200/70 dark:border-zinc-800 shadow-sm mb-3">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5">
+          <div className="flex flex-wrap items-center gap-2 min-w-0">
+            <span className="text-xs font-mono font-bold text-slate-400">#{detail.questionNumber}</span>
+            <h1 className="text-base sm:text-lg font-display font-bold text-slate-900 dark:text-white truncate">{detail.title}</h1>
+            <DifficultyBadge difficulty={detail.difficulty} />
+            <span className="text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 px-2 py-0.5 rounded">
+              {detail.topicName}
+            </span>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            {/* Compact Submission History Banner Pill */}
-            <div className="flex flex-wrap items-center gap-3 bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 rounded-xl px-3.5 py-1.5 text-xs">
+          <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+            <div className="flex items-center gap-2 bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 rounded-lg px-2.5 py-1 text-[11px] font-mono">
               <span className="text-slate-500 dark:text-slate-400">
-                Attempts: <strong className="text-slate-900 dark:text-white">{history?.totalAttempts ?? 0}</strong>
+                <strong className="text-slate-900 dark:text-white">{history?.totalAttempts ?? 0}</strong> tries
               </span>
-              <span className="text-slate-300 dark:text-slate-600">|</span>
+              <span className="text-slate-300 dark:text-slate-600">•</span>
               <span className="text-emerald-700 dark:text-emerald-400">
-                AC: <strong>{history?.acceptedAttempts ?? 0}</strong>
+                <strong>{history?.acceptedAttempts ?? 0}</strong> AC
               </span>
-              <span className="text-rose-700 dark:text-rose-400">
-                Fail: <strong>{history?.failedAttempts ?? 0}</strong>
-              </span>
-              {history?.attemptsBeforeFirstAcceptance != null && (
-                <>
-                  <span className="text-slate-300">|</span>
-                  <span className="text-indigo-700">
-                    Before 1st AC: <strong>{history.attemptsBeforeFirstAcceptance}</strong>
-                  </span>
-                </>
-              )}
               <button
                 onClick={() => setShowHistoryDrawer(!showHistoryDrawer)}
-                className="inline-flex items-center gap-1 font-semibold text-emerald-600 dark:text-amber-400 hover:underline ml-1"
+                className="inline-flex items-center gap-0.5 font-semibold text-emerald-600 dark:text-amber-400 hover:underline ml-0.5"
               >
-                <History className="w-3.5 h-3.5" />
-                History
+                <History className="w-3 h-3" />
                 {showHistoryDrawer ? <ChevronUp className="w-3 h-3" /> : <ChevronDown className="w-3 h-3" />}
               </button>
             </div>
 
             <button
               onClick={toggleFav}
-              className={`p-2 rounded-xl border transition ${
-                detail.isFavourite ? 'bg-rose-50 border-rose-200 text-rose-600' : 'bg-white border-slate-200 text-slate-400'
+              className={`p-1.5 rounded-lg border transition ${
+                detail.isFavourite ? 'bg-rose-50 border-rose-200 text-rose-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-400'
               }`}
               title="Toggle Favourite"
             >
-              <Heart className={`w-4 h-4 ${detail.isFavourite ? 'fill-rose-500' : ''}`} />
+              <Heart className={`w-3.5 h-3.5 ${detail.isFavourite ? 'fill-rose-500' : ''}`} />
             </button>
             <button
               onClick={toggleRev}
-              className={`p-2 rounded-xl border transition ${
-                detail.needsRevision ? 'bg-amber-50 border-amber-200 text-amber-600' : 'bg-white border-slate-200 text-slate-400'
+              className={`p-1.5 rounded-lg border transition ${
+                detail.needsRevision ? 'bg-amber-50 border-amber-200 text-amber-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-400'
               }`}
               title="Needs Revision"
             >
-              <Bookmark className={`w-4 h-4 ${detail.needsRevision ? 'fill-amber-500' : ''}`} />
+              <Bookmark className={`w-3.5 h-3.5 ${detail.needsRevision ? 'fill-amber-500' : ''}`} />
             </button>
             <button
               onClick={() => setShowModal(true)}
-              className="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-800 dark:text-slate-200 text-[11px] font-mono font-semibold transition"
+              title="Log Manual Attempt"
             >
-              <Plus className="w-3.5 h-3.5" /> Manual Log
+              <Plus className="w-3 h-3" /> Log
             </button>
             {detail.status !== 'SOLVED' ? (
               <button
                 onClick={() => updateStatus('SOLVED')}
-                className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white text-xs font-semibold shadow-sm hover:opacity-95 transition"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white text-[11px] font-mono font-semibold hover:opacity-95 transition"
               >
-                <Check className="w-3.5 h-3.5" /> Mark Solved
+                <Check className="w-3 h-3" /> Solve
               </button>
             ) : (
               <select
                 value={detail.status}
                 onChange={(e) => updateStatus(e.target.value)}
-                className="text-xs font-semibold rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-700 px-3 py-2"
+                className="text-[11px] font-mono font-semibold rounded-lg border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 px-2 py-1"
               >
                 <option value="SOLVED">Solved ✓</option>
                 <option value="ATTEMPTED">Attempted</option>

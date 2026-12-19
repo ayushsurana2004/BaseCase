@@ -66,6 +66,7 @@ export default function QuestionsPage() {
   const [search, setSearch] = useState(searchParams.get('q') || '');
   const [sortBy, setSortBy] = useState('number-asc');
   const [page, setPage] = useState(1);
+  const [showResetConfirm, setShowResetConfirm] = useState(false);
   const PAGE_SIZE = 60;
 
   // Accordion open state: keys like "ch:<chapterKey>" and "sec:<chapterKey>::<sectionKey>"
@@ -271,22 +272,27 @@ export default function QuestionsPage() {
     setOpenSections((prev) => ({ ...prev, [key]: !prev[key] }));
   };
 
-  const expandAll = () => {
-    const chObj = {};
-    const secObj = {};
-    groupedChapters.forEach((ch) => {
-      chObj[ch.key] = true;
-      ch.sections.forEach((s) => {
-        secObj[s.key] = true;
-      });
-    });
-    setOpenChapters(chObj);
-    setOpenSections(secObj);
-  };
+  const allExpanded = useMemo(() => {
+    if (groupedChapters.length === 0) return false;
+    return groupedChapters.every((ch) => openChapters[ch.key]);
+  }, [groupedChapters, openChapters]);
 
-  const collapseAll = () => {
-    setOpenChapters({});
-    setOpenSections({});
+  const toggleExpandCollapseAll = () => {
+    if (allExpanded) {
+      setOpenChapters({});
+      setOpenSections({});
+    } else {
+      const chObj = {};
+      const secObj = {};
+      groupedChapters.forEach((ch) => {
+        chObj[ch.key] = true;
+        ch.sections.forEach((s) => {
+          secObj[s.key] = true;
+        });
+      });
+      setOpenChapters(chObj);
+      setOpenSections(secObj);
+    }
   };
 
   const resetFilters = () => {
@@ -323,44 +329,46 @@ export default function QuestionsPage() {
           <h1 className="text-2xl font-bold text-slate-900 dark:text-white">Questions</h1>
           <p className="text-sm text-slate-500 dark:text-slate-400">Independent tracking for Striver&apos;s A2Z & Striver&apos;s 180</p>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <div className="inline-flex bg-white dark:bg-[#121216] border border-slate-200 dark:border-slate-700 p-0.5 rounded-xl text-xs font-semibold">
-            <button
-              onClick={() => setViewMode('accordion')}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition ${
-                viewMode === 'accordion' ? 'bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white' : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white'
-              }`}
-            >
-              <Layers className="w-3.5 h-3.5" /> Pattern View
-            </button>
-            <button
-              onClick={() => setViewMode('list')}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition ${
-                viewMode === 'list' ? 'bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white' : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white'
-              }`}
-            >
-              <List className="w-3.5 h-3.5" /> List View
-            </button>
-          </div>
-          {viewMode === 'accordion' && (
-            <>
-              <button
-                onClick={expandAll}
-                className="text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-[#121216] border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
-              >
-                Expand All
-              </button>
-              <button
-                onClick={collapseAll}
-                className="text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-[#121216] border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
-              >
-                Collapse All
-              </button>
-            </>
-          )}
+        <div className="flex flex-wrap items-center gap-3">
+          {/* Pattern / List View Toggle Switch */}
           <button
-            onClick={resetFilters}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-[#121216] border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
+            type="button"
+            onClick={() => setViewMode(viewMode === 'accordion' ? 'list' : 'accordion')}
+            className="inline-flex items-center gap-2.5 bg-white dark:bg-[#121216] border border-zinc-200 dark:border-zinc-800 px-3 py-1.5 rounded-xl text-xs font-mono font-semibold text-zinc-700 dark:text-zinc-200 hover:border-zinc-300 dark:hover:border-zinc-700 transition"
+          >
+            <span className={viewMode === 'accordion' ? 'text-emerald-600 dark:text-amber-400' : 'text-zinc-400'}>Pattern</span>
+            <span className={`relative inline-flex h-4 w-8 items-center rounded-full transition-colors ${
+              viewMode === 'list' ? 'bg-zinc-900 dark:bg-amber-500' : 'bg-emerald-500'
+            }`}>
+              <span className={`inline-block h-3 w-3 transform rounded-full bg-white dark:bg-zinc-950 transition-transform ${
+                viewMode === 'list' ? 'translate-x-4' : 'translate-x-1'
+              }`} />
+            </span>
+            <span className={viewMode === 'list' ? 'text-zinc-900 dark:text-amber-400' : 'text-zinc-400'}>List</span>
+          </button>
+
+          {/* Expand All / Collapse All Toggle Switch */}
+          {viewMode === 'accordion' && (
+            <button
+              type="button"
+              onClick={toggleExpandCollapseAll}
+              className="inline-flex items-center gap-2.5 bg-white dark:bg-[#121216] border border-zinc-200 dark:border-zinc-800 px-3 py-1.5 rounded-xl text-xs font-mono font-semibold text-zinc-700 dark:text-zinc-200 hover:border-zinc-300 dark:hover:border-zinc-700 transition"
+            >
+              <span>{allExpanded ? 'Collapse All' : 'Expand All'}</span>
+              <span className={`relative inline-flex h-4 w-8 items-center rounded-full transition-colors ${
+                allExpanded ? 'bg-emerald-500 dark:bg-amber-500' : 'bg-zinc-300 dark:bg-zinc-700'
+              }`}>
+                <span className={`inline-block h-3 w-3 transform rounded-full bg-white dark:bg-zinc-950 transition-transform ${
+                  allExpanded ? 'translate-x-4' : 'translate-x-1'
+                }`} />
+              </span>
+            </button>
+          )}
+
+          <button
+            type="button"
+            onClick={() => setShowResetConfirm(true)}
+            className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-zinc-600 dark:text-zinc-300 hover:text-rose-600 dark:hover:text-rose-400 bg-white dark:bg-[#121216] border border-zinc-200 dark:border-zinc-800 px-3 py-1.5 rounded-xl transition"
           >
             <RotateCcw className="w-3.5 h-3.5" /> Reset
           </button>
@@ -787,6 +795,39 @@ export default function QuestionsPage() {
               </div>
             </div>
           )}
+        </div>
+      )}
+
+      {/* Reset Confirmation Modal */}
+      {showResetConfirm && (
+        <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
+          <div className="bg-white dark:bg-[#121216] border border-zinc-200 dark:border-zinc-800 rounded-2xl w-full max-w-sm p-6 shadow-xl">
+            <h3 className="font-display font-bold text-base text-zinc-900 dark:text-white mb-2">
+              Do you really want to reset?
+            </h3>
+            <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed mb-5">
+              This will clear all active filters, search queries, and sorting back to default. Your solved progress and attempts will not be affected.
+            </p>
+            <div className="flex justify-end gap-2.5">
+              <button
+                type="button"
+                onClick={() => setShowResetConfirm(false)}
+                className="px-4 py-2 rounded-xl text-xs font-mono font-semibold text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  resetFilters();
+                  setShowResetConfirm(false);
+                }}
+                className="px-4 py-2 rounded-xl text-xs font-mono font-bold bg-rose-600 hover:bg-rose-500 text-white transition"
+              >
+                Yes, Reset
+              </button>
+            </div>
+          </div>
         </div>
       )}
     </Layout>

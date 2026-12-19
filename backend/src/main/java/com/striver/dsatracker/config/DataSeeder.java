@@ -117,12 +117,16 @@ public class DataSeeder implements CommandLineRunner {
         for (SeedQuestionItem item : allItems) {
             Question q = questionCache.get(item.slug());
             if (q != null && (!Objects.equals(q.getDescription(), item.description())
-                || !Objects.equals(q.getStarterCode(), item.starterCode()))) {
+                || !Objects.equals(q.getStarterCode(), item.starterCode())
+                || !Objects.equals(q.getLeetcodeUrl(), item.leetcodeUrl())
+                || !Objects.equals(q.getGfgUrl(), item.gfgUrl()))) {
                 q.setDescription(item.description());
                 q.setSampleInput(item.sampleInput());
                 q.setSampleOutput(item.sampleOutput());
                 q.setFunctionMeta(item.functionMeta());
                 q.setStarterCode(item.starterCode());
+                q.setLeetcodeUrl(item.leetcodeUrl());
+                q.setGfgUrl(item.gfgUrl());
                 toUpdate.add(q);
             }
         }

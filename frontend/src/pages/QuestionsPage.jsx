@@ -577,7 +577,7 @@ export default function QuestionsPage() {
                                     <th className="py-2.5 px-2 text-center">Editorial</th>
                                     <th className="py-2.5 px-2 text-center">Attempts</th>
                                     <th className="py-2.5 px-2 text-center">Notes</th>
-                                    <th className="py-2.5 px-2 text-center">Fav</th>
+                                    <th className="py-2.5 px-2 text-center">Practice</th>
                                     <th className="py-2.5 pl-2 pr-4 text-center">Rev</th>
                                   </tr>
                                 </thead>
@@ -655,13 +655,41 @@ export default function QuestionsPage() {
                                         </Link>
                                       </td>
                                       <td className="py-3 px-2 text-center">
-                                        <button
-                                          onClick={() => toggleFav(q)}
-                                          className="p-1.5 rounded-lg hover:bg-slate-100 dark:bg-slate-800"
-                                          title="Favourite"
-                                        >
-                                          <Heart className={`w-4 h-4 ${q.isFavourite ? 'fill-rose-500 text-rose-500' : 'text-slate-300'}`} />
-                                        </button>
+                                        <div className="inline-flex items-center justify-center gap-1">
+                                          {q.leetcodeUrl && (
+                                            <a
+                                              href={q.leetcodeUrl}
+                                              target="_blank"
+                                              rel="noreferrer"
+                                              title="Open on LeetCode"
+                                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60 text-[11px] font-mono font-semibold hover:opacity-85 transition"
+                                            >
+                                              LC <ExternalLink className="w-2.5 h-2.5" />
+                                            </a>
+                                          )}
+                                          {q.gfgUrl && (
+                                            <a
+                                              href={q.gfgUrl}
+                                              target="_blank"
+                                              rel="noreferrer"
+                                              title="Open on GeeksforGeeks"
+                                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60 text-[11px] font-mono font-semibold hover:opacity-85 transition"
+                                            >
+                                              GFG <ExternalLink className="w-2.5 h-2.5" />
+                                            </a>
+                                          )}
+                                          {!q.leetcodeUrl && !q.gfgUrl && (
+                                            <a
+                                              href={`https://leetcode.com/problemset/?search=${encodeURIComponent(q.title)}`}
+                                              target="_blank"
+                                              rel="noreferrer"
+                                              title="Search on LeetCode"
+                                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono font-semibold hover:opacity-85 transition"
+                                            >
+                                              LC <ExternalLink className="w-2.5 h-2.5" />
+                                            </a>
+                                          )}
+                                        </div>
                                       </td>
                                       <td className="py-3 pl-2 pr-4 text-center">
                                         <button
@@ -744,9 +772,39 @@ export default function QuestionsPage() {
                   {q.attemptCount > 0 ? `${q.attemptCount} ${q.attemptCount === 1 ? 'attempt' : 'attempts'}` : '—'}
                 </Link>
 
-                <button onClick={() => toggleFav(q)} title="Toggle Favourite" className="p-1.5 rounded-lg hover:bg-slate-100 dark:bg-slate-800">
-                  <Heart className={`w-4 h-4 ${q.isFavourite ? 'fill-rose-500 text-rose-500' : 'text-slate-300'}`} />
-                </button>
+                {q.leetcodeUrl && (
+                  <a
+                    href={q.leetcodeUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    title="Open on LeetCode"
+                    className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60 text-[11px] font-mono font-semibold hover:opacity-85 transition"
+                  >
+                    LC <ExternalLink className="w-3 h-3" />
+                  </a>
+                )}
+                {q.gfgUrl && (
+                  <a
+                    href={q.gfgUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    title="Open on GeeksforGeeks"
+                    className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60 text-[11px] font-mono font-semibold hover:opacity-85 transition"
+                  >
+                    GFG <ExternalLink className="w-3 h-3" />
+                  </a>
+                )}
+                {!q.leetcodeUrl && !q.gfgUrl && (
+                  <a
+                    href={`https://leetcode.com/problemset/?search=${encodeURIComponent(q.title)}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    title="Search on LeetCode"
+                    className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono font-semibold hover:opacity-85 transition"
+                  >
+                    LC <ExternalLink className="w-3 h-3" />
+                  </a>
+                )}
 
                 <button onClick={() => toggleRev(q)} title="Toggle Needs Revision" className="p-1.5 rounded-lg hover:bg-slate-100 dark:bg-slate-800">
                   <Bookmark className={`w-4 h-4 ${q.needsRevision ? 'fill-amber-500 text-amber-500' : 'text-slate-300'}`} />

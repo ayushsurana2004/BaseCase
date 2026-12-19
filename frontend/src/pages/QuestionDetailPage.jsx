@@ -375,15 +375,39 @@ export default function QuestionDetailPage() {
               </button>
             </div>
 
-            <button
-              onClick={toggleFav}
-              className={`p-1.5 rounded-lg border transition ${
-                detail.isFavourite ? 'bg-rose-50 border-rose-200 text-rose-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-400'
-              }`}
-              title="Toggle Favourite"
-            >
-              <Heart className={`w-3.5 h-3.5 ${detail.isFavourite ? 'fill-rose-500' : ''}`} />
-            </button>
+            {detail.leetcodeUrl && (
+              <a
+                href={detail.leetcodeUrl}
+                target="_blank"
+                rel="noreferrer"
+                title="Open on LeetCode to code & submit"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60 text-[11px] font-mono font-semibold hover:opacity-85 transition"
+              >
+                LeetCode <ExternalLink className="w-3 h-3" />
+              </a>
+            )}
+            {detail.gfgUrl && (
+              <a
+                href={detail.gfgUrl}
+                target="_blank"
+                rel="noreferrer"
+                title="Open on GeeksforGeeks to code & submit"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60 text-[11px] font-mono font-semibold hover:opacity-85 transition"
+              >
+                GFG <ExternalLink className="w-3 h-3" />
+              </a>
+            )}
+            {!detail.leetcodeUrl && !detail.gfgUrl && (
+              <a
+                href={`https://leetcode.com/problemset/?search=${encodeURIComponent(detail.title)}`}
+                target="_blank"
+                rel="noreferrer"
+                title="Search on LeetCode"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 text-[11px] font-mono font-semibold hover:opacity-85 transition"
+              >
+                LeetCode <ExternalLink className="w-3 h-3" />
+              </a>
+            )}
             <button
               onClick={toggleRev}
               className={`p-1.5 rounded-lg border transition ${

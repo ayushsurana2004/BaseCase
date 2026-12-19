@@ -21,42 +21,32 @@ import ProblemDescription from '../components/ProblemDescription';
 import { api } from '../api/client';
 
 const STARTER_CODE = {
-  'C++': `#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-    
-    // Write your solution here
-    
-    return 0;
-}
+  'C++': `class Solution {
+public:
+    // Edit only inside this function (main() calls Solution::solve() automatically)
+    void solve() {
+        
+    }
+};
 `,
-  Java: `import java.util.*;
-
-public class Main {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        // Write your solution here
+  Java: `class Solution {
+    // Edit only inside this method (Main.main() calls solve(sc) automatically)
+    public void solve(Scanner sc) {
         
     }
 }
 `,
-  Python: `import sys
-
-def solve():
-    # Write your solution here
-    pass
-
-if __name__ == "__main__":
-    solve()
+  Python: `class Solution:
+    # Edit only inside this method (driver calls Solution().solve() automatically)
+    def solve(self):
+        pass
 `,
-  JavaScript: `const fs = require('fs');
-const input = fs.readFileSync(0, 'utf8').trim();
-
-// Write your solution here
-console.log(input);
+  JavaScript: `class Solution {
+    // Edit only inside this method (driver calls solve(input) automatically)
+    solve(input) {
+        
+    }
+}
 `,
 };
 

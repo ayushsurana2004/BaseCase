@@ -46,10 +46,11 @@ public class CodeExecutionService {
             .orElseThrow(() -> new ResourceNotFoundException("Sheet question not found: " + sheetQuestionId));
 
         LangSpec spec = mapLanguage(req.language());
+        String wrappedCode = wrapWithDriverIfNeeded(req.language(), req.code());
         Map<String, Object> payload = Map.of(
             "language", spec.pistonLang(),
             "version", spec.version(),
-            "files", List.of(Map.of("name", spec.fileName(), "content", req.code())),
+            "files", List.of(Map.of("name", spec.fileName(), "content", wrappedCode)),
             "stdin", req.stdin() != null ? req.stdin() : "",
             "run_timeout", 5000,
             "compile_timeout", 10000
@@ -117,6 +118,77 @@ public class CodeExecutionService {
 
     private String normalize(String s) {
         return s.replace("\r\n", "\n").trim();
+    }
+
+    /**
+     * Wraps user-written Solution class/method with a standard main() driver
+     * when the user only edits inside the predefined Solution function.
+     */
+    String wrapWithDriverIfNeeded(String language, String userCode) {
+        String lang = language.trim().toLowerCase();
+        return switch (lang) {
+            case "c++", "cpp" -> {
+                if (userCode.contains("int main(") || userCode.contains("int main (")) {
+                    yield userCode;
+                }
+                yield """
+                    #include <bits/stdc++.h>
+                    using namespace std;
+
+                    """ + userCode + """
+
+                    int main() {
+                        ios::sync_with_stdio(false);
+                        cin.tie(nullptr);
+                        Solution sol;
+                        sol.solve();
+                        return 0;
+                    }
+                    """;
+            }
+            case "java" -> {
+                if (userCode.contains("class Main")) {
+                    yield userCode;
+                }
+                yield """
+                    import java.util.*;
+
+                    """ + userCode + """
+
+                    public class Main {
+                        public static void main(String[] args) {
+                            Scanner sc = new Scanner(System.in);
+                            new Solution().solve(sc);
+                        }
+                    }
+                    """;
+            }
+            case "python", "python3" -> {
+                if (userCode.contains("__main__")) {
+                    yield userCode;
+                }
+                yield """
+                    import sys
+
+                    """ + userCode + """
+
+                    if __name__ == "__main__":
+                        Solution().solve()
+                    """;
+            }
+            case "javascript", "js", "node" -> {
+                if (userCode.contains("readFileSync")) {
+                    yield userCode;
+                }
+                yield userCode + """
+
+                    const fs = require('fs');
+                    const input = fs.readFileSync(0, 'utf8').trim();
+                    new Solution().solve(input);
+                    """;
+            }
+            default -> userCode;
+        };
     }
 
     private record LangSpec(String pistonLang, String version, String fileName) {}

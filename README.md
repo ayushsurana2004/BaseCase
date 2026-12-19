@@ -2,6 +2,11 @@
 
 A unified full-stack DSA practice platform combining **A to Z** (356 problems), **Master Plan** (179 pattern-based problems), and the **LeetCode Problem Bank** (3,348 unlocked problems) inside one workspace—with independent sheet progress, an in-app multi-language compiler, smart error hints, direct LeetCode/GFG practice links, submission attempt history, and pattern/accuracy analytics.
 
+## Live Links
+- **Frontend (Vercel)**: https://basecase-frontend-two.vercel.app
+- **Backend API (Render)**: https://basecase-w2iy.onrender.com
+- **Health Check**: https://basecase-w2iy.onrender.com/api/health
+
 ## Features
 - **Three Curated Tracks**:
   - **A to Z** (`striver-a2z`, 356 problems) — step-by-step DSA curriculum.

@@ -86,15 +86,23 @@ export default function QuestionDetailPage() {
   const [expandedCodeId, setExpandedCodeId] = useState(null);
 
   const getStarterForLang = (d, lang) => {
-    const saved = localStorage.getItem(`dsa_code_${id}_${lang}`);
-    if (saved !== null) return saved;
+    let realStarter = null;
     if (d?.starterCode) {
       try {
         const parsed = JSON.parse(d.starterCode);
-        if (parsed[lang]) return parsed[lang];
+        if (parsed[lang]) realStarter = parsed[lang];
       } catch {}
     }
-    return STARTER_CODE[lang] || '';
+    const saved = localStorage.getItem(`dsa_code_${id}_${lang}`);
+    if (saved !== null) {
+      // Ignore stale generic solve() draft if a real parameterized signature is now available
+      const isStaleGeneric = saved.includes('void solve()') || saved.includes('void solve(Scanner sc)') || saved.includes('def solve(self):');
+      if (!isStaleGeneric || !realStarter) {
+        return saved;
+      }
+      localStorage.removeItem(`dsa_code_${id}_${lang}`);
+    }
+    return realStarter || STARTER_CODE[lang] || '';
   };
 
   const resetStarterCode = () => {

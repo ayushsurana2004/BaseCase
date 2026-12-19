@@ -23,27 +23,27 @@ import { api } from '../api/client';
 const STARTER_CODE = {
   'C++': `class Solution {
 public:
-    // Edit only inside this function (main() calls Solution::solve() automatically)
     void solve() {
+        // Write your solution here
         
     }
 };
 `,
   Java: `class Solution {
-    // Edit only inside this method (Main.main() calls solve(sc) automatically)
     public void solve(Scanner sc) {
+        // Write your solution here
         
     }
 }
 `,
   Python: `class Solution:
-    # Edit only inside this method (driver calls Solution().solve() automatically)
     def solve(self):
+        # Write your solution here
         pass
 `,
   JavaScript: `class Solution {
-    // Edit only inside this method (driver calls solve(input) automatically)
     solve(input) {
+        // Write your solution here
         
     }
 }

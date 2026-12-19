@@ -87,10 +87,30 @@ export default function QuestionsPage() {
     return [...set].sort();
   }, [questions, topicFilter]);
 
+  const baseQuestions = useMemo(() => {
+    if (sheetFilter !== 'all') {
+      return questions.filter((item) => item.sheetSlug === sheetFilter);
+    }
+    // Deduplicate by questionId for the unified "All" view (prefer leetcode-bank entry)
+    const byQId = new Map();
+    for (const q of questions) {
+      const existing = byQId.get(q.questionId);
+      if (!existing || q.sheetSlug === 'leetcode-bank') {
+        byQId.set(q.questionId, q);
+      }
+    }
+    return [...byQId.values()];
+  }, [questions, sheetFilter]);
+
+  const uniqueTotalCount = useMemo(() => {
+    const ids = new Set();
+    questions.forEach((q) => ids.add(q.questionId));
+    return ids.size;
+  }, [questions]);
+
   const filtered = useMemo(() => {
     const qLower = search.trim().toLowerCase();
-    const list = questions.filter((item) => {
-      if (sheetFilter !== 'all' && item.sheetSlug !== sheetFilter) return false;
+    const list = baseQuestions.filter((item) => {
       if (topicFilter !== 'all' && item.topicSlug !== topicFilter) return false;
       if (patternFilter !== 'all' && item.pattern !== patternFilter) return false;
       if (diffFilter !== 'all' && item.difficulty !== diffFilter) return false;
@@ -121,17 +141,22 @@ export default function QuestionsPage() {
           return (new Date(b.solvedAt || 0).getTime()) - (new Date(a.solvedAt || 0).getTime());
         case 'number-asc':
         default:
+          if (sheetFilter === 'all') {
+            return a.topicName.localeCompare(b.topicName) ||
+              DIFF_WEIGHT[a.difficulty] - DIFF_WEIGHT[b.difficulty] ||
+              a.questionNumber - b.questionNumber;
+          }
           return a.sheetId - b.sheetId || a.displayOrder - b.displayOrder;
       }
     });
-  }, [questions, sheetFilter, topicFilter, patternFilter, diffFilter, statusFilter, favOnly, revOnly, search, sortBy]);
+  }, [baseQuestions, sheetFilter, topicFilter, patternFilter, diffFilter, statusFilter, favOnly, revOnly, search, sortBy]);
 
   // Group into Chapter -> Section/Pattern for accordion view
   const groupedChapters = useMemo(() => {
     const chMap = new Map();
     for (const q of filtered) {
-      const chTitle = q.chapter || q.topicName;
-      const chKey = `${q.sheetSlug}::${chTitle}`;
+      const chTitle = sheetFilter === 'all' ? q.topicName : (q.chapter || q.topicName);
+      const chKey = sheetFilter === 'all' ? `all::${chTitle}` : `${q.sheetSlug}::${chTitle}`;
       if (!chMap.has(chKey)) {
         chMap.set(chKey, {
           key: chKey,
@@ -147,7 +172,9 @@ export default function QuestionsPage() {
       ch.total++;
       if (q.status === 'SOLVED') ch.solved++;
 
-      const secTitle = q.section || q.pattern || 'General';
+      const secTitle = sheetFilter === 'all'
+        ? (q.difficulty.charAt(0) + q.difficulty.slice(1).toLowerCase())
+        : (q.section || q.pattern || 'General');
       const secKey = `${chKey}::${secTitle}`;
       if (!ch.sections.has(secKey)) {
         ch.sections.set(secKey, {
@@ -331,17 +358,13 @@ export default function QuestionsPage() {
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-zinc-800 pb-3">
           <div className="flex flex-wrap gap-2">
             {[
-              { key: 'all', label: `All (${a2zCount + s180Count + bankCount})` },
+              { key: 'all', label: `All (${uniqueTotalCount})` },
               { key: 'striver-a2z', label: `Plan: A2Z (${a2zCount})` },
               { key: 'striver-180', label: `Plan: 180 (${s180Count})` },
-              { key: 'leetcode-bank', label: `Problem Bank (${bankCount})` },
             ].map((tab) => (
               <button
                 key={tab.key}
-                onClick={() => {
-                  setSheetFilter(tab.key);
-                  if (tab.key === 'leetcode-bank') setViewMode('accordion');
-                }}
+                onClick={() => setSheetFilter(tab.key)}
                 className={`px-3.5 py-1.5 rounded-xl text-xs font-mono font-semibold transition ${
                   sheetFilter === tab.key
                     ? 'bg-zinc-900 dark:bg-amber-500 text-white dark:text-zinc-950 shadow-sm'
@@ -465,7 +488,7 @@ export default function QuestionsPage() {
                   className="w-full px-5 py-4 flex items-center justify-between gap-4 hover:bg-slate-50/80 transition text-left"
                 >
                   <div className="flex items-center gap-3 min-w-0">
-                    <SheetBadge sheetSlug={ch.sheetSlug} sheetName={ch.sheetName} />
+                    {sheetFilter !== 'all' && <SheetBadge sheetSlug={ch.sheetSlug} sheetName={ch.sheetName} />}
                     <span className="font-bold text-slate-900 dark:text-white text-sm sm:text-base truncate">{ch.title}</span>
                   </div>
                   <div className="flex items-center gap-4 shrink-0">
@@ -674,7 +697,7 @@ export default function QuestionsPage() {
 
               <div className="flex flex-wrap items-center gap-3 shrink-0">
                 <DifficultyBadge difficulty={q.difficulty} />
-                <SheetBadge sheetSlug={q.sheetSlug} sheetName={q.sheetName} />
+                {sheetFilter !== 'all' && <SheetBadge sheetSlug={q.sheetSlug} sheetName={q.sheetName} />}
                 <Link
                   to={`/questions/${q.id}`}
                   className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-indigo-700 hover:text-white text-xs font-semibold transition"

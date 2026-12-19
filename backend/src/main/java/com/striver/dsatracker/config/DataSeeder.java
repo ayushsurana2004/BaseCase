@@ -111,6 +111,7 @@ public class DataSeeder implements CommandLineRunner {
         List<SeedQuestionItem> allItems = new ArrayList<>();
         allItems.addAll(loadJson("data/a2z_questions.json"));
         allItems.addAll(loadJson("data/striver_180_questions.json"));
+        allItems.addAll(loadJson("data/leetcode_bank.json"));
 
         List<Question> toUpdate = new ArrayList<>();
         for (SeedQuestionItem item : allItems) {

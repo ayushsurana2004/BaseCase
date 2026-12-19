@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import Layout from '../components/Layout';
 import { DifficultyBadge, SheetBadge, StatusBadge, ResultBadge } from '../components/Badges';
+import ProblemDescription from '../components/ProblemDescription';
 import { api } from '../api/client';
 
 const STARTER_CODE = {
@@ -359,9 +360,7 @@ export default function QuestionDetailPage() {
                     </button>
                   )}
                 </div>
-                <pre className="whitespace-pre-wrap font-sans text-xs sm:text-sm text-slate-700 leading-relaxed max-h-56 overflow-y-auto">
-                  {detail.description}
-                </pre>
+                <ProblemDescription description={detail.description} />
               </div>
 
               <textarea
@@ -480,7 +479,7 @@ export default function QuestionDetailPage() {
             </div>
           ) : tab === 'description' ? (
             <div className="space-y-4 text-sm text-slate-600 leading-relaxed flex-1">
-              <p>{detail.description}</p>
+              <ProblemDescription description={detail.description} expandedDefault={true} />
               <div className="pt-4 border-t border-slate-100 flex flex-wrap gap-3">
                 {detail.leetcodeUrl && (
                   <a

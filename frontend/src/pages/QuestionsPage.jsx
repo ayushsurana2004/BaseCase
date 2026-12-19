@@ -12,6 +12,7 @@ import {
   Layers,
   List,
   BookOpen,
+  Terminal,
 } from 'lucide-react';
 import Layout from '../components/Layout';
 import { DifficultyBadge, SheetBadge } from '../components/Badges';
@@ -510,6 +511,7 @@ export default function QuestionsPage() {
                                     <th className="py-2.5 pl-4 pr-2 w-10">Done</th>
                                     <th className="py-2.5 px-3">Topic / Problem</th>
                                     <th className="py-2.5 px-2 text-center">Difficulty</th>
+                                    <th className="py-2.5 px-2 text-center">Solve</th>
                                     <th className="py-2.5 px-2 text-center">LC</th>
                                     <th className="py-2.5 px-2 text-center">Editorial</th>
                                     <th className="py-2.5 px-2 text-center">Attempts</th>
@@ -551,6 +553,15 @@ export default function QuestionsPage() {
                                       </td>
                                       <td className="py-3 px-2 text-center">
                                         <DifficultyBadge difficulty={q.difficulty} />
+                                      </td>
+                                      <td className="py-3 px-2 text-center">
+                                        <Link
+                                          to={`/questions/${q.id}`}
+                                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-600 text-indigo-700 hover:text-white text-xs font-semibold transition"
+                                          title="Open Built-in Code Editor"
+                                        >
+                                          <Terminal className="w-3 h-3" /> Code
+                                        </Link>
                                       </td>
                                       <td className="py-3 px-2 text-center">
                                         {q.leetcodeUrl ? (
@@ -660,6 +671,12 @@ export default function QuestionsPage() {
               <div className="flex flex-wrap items-center gap-3 shrink-0">
                 <DifficultyBadge difficulty={q.difficulty} />
                 <SheetBadge sheetSlug={q.sheetSlug} sheetName={q.sheetName} />
+                <Link
+                  to={`/questions/${q.id}`}
+                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-600 text-indigo-700 hover:text-white text-xs font-semibold transition"
+                >
+                  <Terminal className="w-3 h-3" /> Code
+                </Link>
 
                 <select
                   value={q.status}

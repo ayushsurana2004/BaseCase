@@ -9,7 +9,7 @@
     "difficulty": "EASY",
     "title": "Majority Element-I",
     "slug": "majority-element-i",
-    "leetcodeUrl": "https://leetcode.com/problems/majority-element-i/",
+    "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
     "tufUrl": "https://takeuforward.org/practice/dsa/majority-element-i?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Majority Element-I' (EASY) under Arrays — Linear Scan pattern."
   },
@@ -23,7 +23,7 @@
     "difficulty": "MEDIUM",
     "title": "Kadane's Algorithm",
     "slug": "kadane-s-algorithm",
-    "leetcodeUrl": "https://leetcode.com/problems/kadane-s-algorithm/",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
     "tufUrl": "https://takeuforward.org/practice/dsa/kadane-s-algorithm?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Kadane's Algorithm' (MEDIUM) under Arrays — Linear Scan pattern."
   },
@@ -51,7 +51,7 @@
     "difficulty": "MEDIUM",
     "title": "Maximum Product Subarray in an Array",
     "slug": "maximum-product-subarray-in-an-array",
-    "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray-in-an-array/",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
     "tufUrl": "https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Maximum Product Subarray in an Array' (MEDIUM) under Arrays — Linear Scan pattern."
   },
@@ -65,7 +65,7 @@
     "difficulty": "MEDIUM",
     "title": "Sort an array of 0's 1's and 2's",
     "slug": "sort-an-array-of-0-s-1-s-and-2-s",
-    "leetcodeUrl": "https://leetcode.com/problems/sort-an-array-of-0-s-1-s-and-2-s/",
+    "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
     "tufUrl": "https://takeuforward.org/practice/dsa/sort-an-array-of-0-s-1-s-and-2-s?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Sort an array of 0's 1's and 2's' (MEDIUM) under Arrays — Two Pointers pattern."
   },
@@ -79,7 +79,7 @@
     "difficulty": "MEDIUM",
     "title": "3 Sum",
     "slug": "3-sum",
-    "leetcodeUrl": "https://leetcode.com/problems/3-sum/",
+    "leetcodeUrl": "https://leetcode.com/problems/3sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/3-sum?source=strivers-180-master-dsa-patterns",
     "description": "Solve '3 Sum' (MEDIUM) under Arrays — Two Pointers pattern."
   },
@@ -107,7 +107,7 @@
     "difficulty": "MEDIUM",
     "title": "4 Sum",
     "slug": "4-sum",
-    "leetcodeUrl": "https://leetcode.com/problems/4-sum/",
+    "leetcodeUrl": "https://leetcode.com/problems/4sum/",
     "tufUrl": "https://takeuforward.org/practice/dsa/4-sum?source=strivers-180-master-dsa-patterns",
     "description": "Solve '4 Sum' (MEDIUM) under Arrays — Two Pointers pattern."
   },
@@ -121,7 +121,7 @@
     "difficulty": "EASY",
     "title": "Merge two sorted arrays without extra space",
     "slug": "merge-two-sorted-arrays-without-extra-space",
-    "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-arrays-without-extra-space/",
+    "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
     "tufUrl": "https://takeuforward.org/practice/dsa/merge-two-sorted-arrays-without-extra-space?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Merge two sorted arrays without extra space' (EASY) under Arrays — Two Pointers pattern."
   },
@@ -135,7 +135,7 @@
     "difficulty": "HARD",
     "title": "Trapping Rainwater",
     "slug": "trapping-rainwater",
-    "leetcodeUrl": "https://leetcode.com/problems/trapping-rainwater/",
+    "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
     "tufUrl": "https://takeuforward.org/practice/dsa/trapping-rainwater?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Trapping Rainwater' (HARD) under Arrays — Two Pointers pattern."
   },
@@ -149,7 +149,7 @@
     "difficulty": "HARD",
     "title": "Count Inversions",
     "slug": "count-inversions",
-    "leetcodeUrl": "https://leetcode.com/problems/count-inversions/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Inversions",
     "tufUrl": "https://takeuforward.org/practice/dsa/count-inversions?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Count Inversions' (HARD) under Arrays — Divide and Conquer pattern."
   },
@@ -219,7 +219,7 @@
     "difficulty": "MEDIUM",
     "title": "Largest Subarray with 0 Sum",
     "slug": "largest-subarray-with-0-sum",
-    "leetcodeUrl": "https://leetcode.com/problems/largest-subarray-with-0-sum/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Largest%20Subarray%20with%200%20Sum",
     "tufUrl": "https://takeuforward.org/practice/dsa/largest-subarray-with-0-sum?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Largest Subarray with 0 Sum' (MEDIUM) under Hashing — Prefix Sum + Hashing pattern."
   },
@@ -233,7 +233,7 @@
     "difficulty": "MEDIUM",
     "title": "Count Subarrays with Given XOR K",
     "slug": "count-subarrays-with-given-xor-k",
-    "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-given-xor-k/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Subarrays%20with%20Given%20XOR%20K",
     "tufUrl": "https://takeuforward.org/practice/dsa/count-subarrays-with-given-xor-k?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Count Subarrays with Given XOR K' (MEDIUM) under Hashing — Prefix XOR + Hashing pattern."
   },
@@ -317,7 +317,7 @@
     "difficulty": "EASY",
     "title": "Find Nth Root of M",
     "slug": "find-nth-root-of-m",
-    "leetcodeUrl": "https://leetcode.com/problems/find-nth-root-of-m/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20Nth%20Root%20of%20M",
     "tufUrl": "https://takeuforward.org/practice/dsa/find-nth-root-of-m?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Find Nth Root of M' (EASY) under Binary Search — BS on Answer pattern."
   },
@@ -359,7 +359,7 @@
     "difficulty": "HARD",
     "title": "Aggressive Cows",
     "slug": "aggressive-cows",
-    "leetcodeUrl": "https://leetcode.com/problems/aggressive-cows/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Aggressive%20Cows",
     "tufUrl": "https://takeuforward.org/practice/dsa/aggressive-cows?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Aggressive Cows' (HARD) under Binary Search — BS on Answer pattern."
   },
@@ -373,7 +373,7 @@
     "difficulty": "HARD",
     "title": "Allocate Minimum Number of Pages",
     "slug": "allocate-minimum-number-of-pages",
-    "leetcodeUrl": "https://leetcode.com/problems/allocate-minimum-number-of-pages/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Allocate%20Minimum%20Number%20of%20Pages",
     "tufUrl": "https://takeuforward.org/practice/dsa/allocate-minimum-number-of-pages?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Allocate Minimum Number of Pages' (HARD) under Binary Search — BS on Answer pattern."
   },
@@ -415,7 +415,7 @@
     "difficulty": "HARD",
     "title": "Matrix Median",
     "slug": "matrix-median",
-    "leetcodeUrl": "https://leetcode.com/problems/matrix-median/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Matrix%20Median",
     "tufUrl": "https://takeuforward.org/practice/dsa/matrix-median?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Matrix Median' (HARD) under Binary Search — 2D Binary Search pattern."
   },
@@ -555,7 +555,7 @@
     "difficulty": "MEDIUM",
     "title": "Pow(x, n)",
     "slug": "pow-x-n",
-    "leetcodeUrl": "https://leetcode.com/problems/pow-x-n/",
+    "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
     "tufUrl": "https://takeuforward.org/practice/dsa/pow-x-n?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Pow(x, n)' (MEDIUM) under Recursion — Recursion pattern."
   },
@@ -583,7 +583,7 @@
     "difficulty": "MEDIUM",
     "title": "Subset Sums",
     "slug": "subset-sums",
-    "leetcodeUrl": "https://leetcode.com/problems/subset-sums/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Subset%20Sums",
     "tufUrl": "https://takeuforward.org/practice/dsa/subset-sums?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Subset Sums' (MEDIUM) under Recursion — Subsequences pattern."
   },
@@ -681,7 +681,7 @@
     "difficulty": "MEDIUM",
     "title": "Rat in a Maze",
     "slug": "rat-in-a-maze",
-    "leetcodeUrl": "https://leetcode.com/problems/rat-in-a-maze/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Rat%20in%20a%20Maze",
     "tufUrl": "https://takeuforward.org/practice/dsa/rat-in-a-maze?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Rat in a Maze' (MEDIUM) under Backtracking — Grid Backtracking pattern."
   },
@@ -891,7 +891,7 @@
     "difficulty": "MEDIUM",
     "title": "Flattening a Linked List",
     "slug": "flattening-a-linked-list",
-    "leetcodeUrl": "https://leetcode.com/problems/flattening-a-linked-list/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Flattening%20a%20Linked%20List",
     "tufUrl": "https://takeuforward.org/practice/dsa/flattening-a-linked-list?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Flattening a Linked List' (MEDIUM) under Linked Lists — Merge Pattern pattern."
   },
@@ -1003,7 +1003,7 @@
     "difficulty": "MEDIUM",
     "title": "Next Smaller Element",
     "slug": "next-smaller-element",
-    "leetcodeUrl": "https://leetcode.com/problems/next-smaller-element/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Next%20Smaller%20Element",
     "tufUrl": "https://takeuforward.org/practice/dsa/next-smaller-element?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Next Smaller Element' (MEDIUM) under Stacks and Queues — Monotonic Stack pattern."
   },
@@ -1129,7 +1129,7 @@
     "difficulty": "MEDIUM",
     "title": "Fractional Knapsack",
     "slug": "fractional-knapsack",
-    "leetcodeUrl": "https://leetcode.com/problems/fractional-knapsack/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Fractional%20Knapsack",
     "tufUrl": "https://takeuforward.org/practice/dsa/fractional-knapsack?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Fractional Knapsack' (MEDIUM) under Greedy — Greedy pattern."
   },
@@ -1143,7 +1143,7 @@
     "difficulty": "EASY",
     "title": "Minimum Number of Coins",
     "slug": "minimum-number-of-coins",
-    "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-coins/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Number%20of%20Coins",
     "tufUrl": "https://takeuforward.org/practice/dsa/minimum-number-of-coins?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Minimum Number of Coins' (EASY) under Greedy — Greedy pattern."
   },
@@ -1157,7 +1157,7 @@
     "difficulty": "MEDIUM",
     "title": "N Meetings in One Room",
     "slug": "n-meetings-in-one-room",
-    "leetcodeUrl": "https://leetcode.com/problems/n-meetings-in-one-room/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=N%20Meetings%20in%20One%20Room",
     "tufUrl": "https://takeuforward.org/practice/dsa/n-meetings-in-one-room?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'N Meetings in One Room' (MEDIUM) under Greedy — Interval Scheduling pattern."
   },
@@ -1171,7 +1171,7 @@
     "difficulty": "MEDIUM",
     "title": "Minimum Number of Platforms Required",
     "slug": "minimum-number-of-platforms-required",
-    "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-platforms-required/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Number%20of%20Platforms%20Required",
     "tufUrl": "https://takeuforward.org/practice/dsa/minimum-number-of-platforms-required?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Minimum Number of Platforms Required' (MEDIUM) under Greedy — Interval Scheduling pattern."
   },
@@ -1185,7 +1185,7 @@
     "difficulty": "MEDIUM",
     "title": "Job Sequencing Problem",
     "slug": "job-sequencing-problem",
-    "leetcodeUrl": "https://leetcode.com/problems/job-sequencing-problem/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Job%20Sequencing%20Problem",
     "tufUrl": "https://takeuforward.org/practice/dsa/job-sequencing-problem?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Job Sequencing Problem' (MEDIUM) under Greedy — Greedy pattern."
   },
@@ -1325,7 +1325,7 @@
     "difficulty": "MEDIUM",
     "title": "Boundary Traversal of Binary Tree",
     "slug": "boundary-traversal-of-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/boundary-traversal-of-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Boundary%20Traversal%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/practice/dsa/boundary-traversal-of-binary-tree?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Boundary Traversal of Binary Tree' (MEDIUM) under Trees — Tree Traversal pattern."
   },
@@ -1353,7 +1353,7 @@
     "difficulty": "MEDIUM",
     "title": "Top View of Binary Tree",
     "slug": "top-view-of-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/top-view-of-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Top%20View%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/practice/dsa/top-view-of-binary-tree?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Top View of Binary Tree' (MEDIUM) under Trees — BFS + Coordinates pattern."
   },
@@ -1367,7 +1367,7 @@
     "difficulty": "MEDIUM",
     "title": "Bottom View of Binary Tree",
     "slug": "bottom-view-of-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/bottom-view-of-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Bottom%20View%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/practice/dsa/bottom-view-of-binary-tree?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Bottom View of Binary Tree' (MEDIUM) under Trees — BFS + Coordinates pattern."
   },
@@ -1633,7 +1633,7 @@
     "difficulty": "HARD",
     "title": "Largest BST in Binary Tree",
     "slug": "largest-bst-in-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/largest-bst-in-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Largest%20BST%20in%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/practice/dsa/largest-bst-in-binary-tree?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Largest BST in Binary Tree' (HARD) under Binary Search Trees — Postorder Info pattern."
   },
@@ -1647,7 +1647,7 @@
     "difficulty": "EASY",
     "title": "BFS of Graph",
     "slug": "bfs-of-graph",
-    "leetcodeUrl": "https://leetcode.com/problems/bfs-of-graph/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=BFS%20of%20Graph",
     "tufUrl": "https://takeuforward.org/practice/dsa/bfs-of-graph?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'BFS of Graph' (EASY) under Graphs — Graph Traversal pattern."
   },
@@ -1661,7 +1661,7 @@
     "difficulty": "EASY",
     "title": "DFS of Graph",
     "slug": "dfs-of-graph",
-    "leetcodeUrl": "https://leetcode.com/problems/dfs-of-graph/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=DFS%20of%20Graph",
     "tufUrl": "https://takeuforward.org/practice/dsa/dfs-of-graph?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'DFS of Graph' (EASY) under Graphs — Graph Traversal pattern."
   },
@@ -1731,7 +1731,7 @@
     "difficulty": "MEDIUM",
     "title": "Detect Cycle in Undirected Graph",
     "slug": "detect-cycle-in-undirected-graph",
-    "leetcodeUrl": "https://leetcode.com/problems/detect-cycle-in-undirected-graph/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Detect%20Cycle%20in%20Undirected%20Graph",
     "tufUrl": "https://takeuforward.org/practice/dsa/detect-cycle-in-undirected-graph?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Detect Cycle in Undirected Graph' (MEDIUM) under Graphs — Cycle Detection pattern."
   },
@@ -1815,7 +1815,7 @@
     "difficulty": "MEDIUM",
     "title": "Detect Cycle in Directed Graph",
     "slug": "detect-cycle-in-directed-graph",
-    "leetcodeUrl": "https://leetcode.com/problems/detect-cycle-in-directed-graph/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Detect%20Cycle%20in%20Directed%20Graph",
     "tufUrl": "https://takeuforward.org/practice/dsa/detect-cycle-in-directed-graph?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Detect Cycle in Directed Graph' (MEDIUM) under Graphs — Cycle Detection pattern."
   },
@@ -1829,7 +1829,7 @@
     "difficulty": "MEDIUM",
     "title": "Topological Sort",
     "slug": "topological-sort",
-    "leetcodeUrl": "https://leetcode.com/problems/topological-sort/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Topological%20Sort",
     "tufUrl": "https://takeuforward.org/practice/dsa/topological-sort?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Topological Sort' (MEDIUM) under Graphs — Topological Sort pattern."
   },
@@ -1885,7 +1885,7 @@
     "difficulty": "HARD",
     "title": "Alien Dictionary",
     "slug": "alien-dictionary",
-    "leetcodeUrl": "https://leetcode.com/problems/alien-dictionary/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Alien%20Dictionary",
     "tufUrl": "https://takeuforward.org/practice/dsa/alien-dictionary?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Alien Dictionary' (HARD) under Graphs — Topological Sort pattern."
   },
@@ -1899,7 +1899,7 @@
     "difficulty": "MEDIUM",
     "title": "Dijkstra's Algorithm",
     "slug": "dijkstra-s-algorithm",
-    "leetcodeUrl": "https://leetcode.com/problems/dijkstra-s-algorithm/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Dijkstra's%20Algorithm",
     "tufUrl": "https://takeuforward.org/practice/dsa/dijkstra-s-algorithm?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Dijkstra's Algorithm' (MEDIUM) under Graphs — Dijkstra pattern."
   },
@@ -1969,7 +1969,7 @@
     "difficulty": "MEDIUM",
     "title": "Bellman-Ford Algorithm",
     "slug": "bellman-ford-algorithm",
-    "leetcodeUrl": "https://leetcode.com/problems/bellman-ford-algorithm/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Bellman-Ford%20Algorithm",
     "tufUrl": "https://takeuforward.org/practice/dsa/bellman-ford-algorithm?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Bellman-Ford Algorithm' (MEDIUM) under Graphs — Bellman-Ford pattern."
   },
@@ -1983,7 +1983,7 @@
     "difficulty": "MEDIUM",
     "title": "Floyd Warshall Algorithm",
     "slug": "floyd-warshall-algorithm",
-    "leetcodeUrl": "https://leetcode.com/problems/floyd-warshall-algorithm/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Floyd%20Warshall%20Algorithm",
     "tufUrl": "https://takeuforward.org/practice/dsa/floyd-warshall-algorithm?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Floyd Warshall Algorithm' (MEDIUM) under Graphs — Floyd-Warshall pattern."
   },
@@ -1997,7 +1997,7 @@
     "difficulty": "MEDIUM",
     "title": "Prim's Algorithm (MST)",
     "slug": "prim-s-algorithm-mst",
-    "leetcodeUrl": "https://leetcode.com/problems/prim-s-algorithm-mst/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Prim's%20Algorithm%20(MST)",
     "tufUrl": "https://takeuforward.org/practice/dsa/prim-s-algorithm-mst?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Prim's Algorithm (MST)' (MEDIUM) under Graphs — MST pattern."
   },
@@ -2011,7 +2011,7 @@
     "difficulty": "MEDIUM",
     "title": "Kruskal's Algorithm (MST)",
     "slug": "kruskal-s-algorithm-mst",
-    "leetcodeUrl": "https://leetcode.com/problems/kruskal-s-algorithm-mst/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Kruskal's%20Algorithm%20(MST)",
     "tufUrl": "https://takeuforward.org/practice/dsa/kruskal-s-algorithm-mst?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Kruskal's Algorithm (MST)' (MEDIUM) under Graphs — MST pattern."
   },
@@ -2151,7 +2151,7 @@
     "difficulty": "MEDIUM",
     "title": "0/1 Knapsack",
     "slug": "0-1-knapsack",
-    "leetcodeUrl": "https://leetcode.com/problems/0-1-knapsack/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=0%2F1%20Knapsack",
     "tufUrl": "https://takeuforward.org/practice/dsa/0-1-knapsack?source=strivers-180-master-dsa-patterns",
     "description": "Solve '0/1 Knapsack' (MEDIUM) under Dynamic Programming — 0/1 Knapsack pattern."
   },
@@ -2193,7 +2193,7 @@
     "difficulty": "MEDIUM",
     "title": "Rod Cutting Problem",
     "slug": "rod-cutting-problem",
-    "leetcodeUrl": "https://leetcode.com/problems/rod-cutting-problem/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Rod%20Cutting%20Problem",
     "tufUrl": "https://takeuforward.org/practice/dsa/rod-cutting-problem?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Rod Cutting Problem' (MEDIUM) under Dynamic Programming — Unbounded Knapsack pattern."
   },
@@ -2277,7 +2277,7 @@
     "difficulty": "HARD",
     "title": "Matrix Chain Multiplication",
     "slug": "matrix-chain-multiplication",
-    "leetcodeUrl": "https://leetcode.com/problems/matrix-chain-multiplication/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Matrix%20Chain%20Multiplication",
     "tufUrl": "https://takeuforward.org/practice/dsa/matrix-chain-multiplication?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Matrix Chain Multiplication' (HARD) under Dynamic Programming — Partition DP pattern."
   },
@@ -2333,7 +2333,7 @@
     "difficulty": "MEDIUM",
     "title": "Implement Trie II (Prefix Tree)",
     "slug": "implement-trie-ii-prefix-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/implement-trie-ii-prefix-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Implement%20Trie%20II%20(Prefix%20Tree)",
     "tufUrl": "https://takeuforward.org/practice/dsa/implement-trie-ii-prefix-tree?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Implement Trie II (Prefix Tree)' (MEDIUM) under Tries — Trie Basics pattern."
   },
@@ -2347,7 +2347,7 @@
     "difficulty": "MEDIUM",
     "title": "Longest Word With All Prefixes",
     "slug": "longest-word-with-all-prefixes",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-word-with-all-prefixes/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Word%20With%20All%20Prefixes",
     "tufUrl": "https://takeuforward.org/practice/dsa/longest-word-with-all-prefixes?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Longest Word With All Prefixes' (MEDIUM) under Tries — Trie + Strings pattern."
   },
@@ -2417,7 +2417,7 @@
     "difficulty": "MEDIUM",
     "title": "Rabin-Karp Algorithm",
     "slug": "rabin-karp-algorithm",
-    "leetcodeUrl": "https://leetcode.com/problems/rabin-karp-algorithm/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Rabin-Karp%20Algorithm",
     "tufUrl": "https://takeuforward.org/practice/dsa/rabin-karp-algorithm?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Rabin-Karp Algorithm' (MEDIUM) under Strings — String Matching pattern."
   },
@@ -2431,7 +2431,7 @@
     "difficulty": "HARD",
     "title": "Find the Index of the First Occurrence in a String (KMP)",
     "slug": "find-the-index-of-the-first-occurrence-in-a-string-kmp",
-    "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string-kmp/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String%20(KMP)",
     "tufUrl": "https://takeuforward.org/practice/dsa/find-the-index-of-the-first-occurrence-in-a-string-kmp?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Find the Index of the First Occurrence in a String (KMP)' (HARD) under Strings — KMP Algorithm pattern."
   },
@@ -2459,7 +2459,7 @@
     "difficulty": "EASY",
     "title": "Count Total Set Bits",
     "slug": "count-total-set-bits",
-    "leetcodeUrl": "https://leetcode.com/problems/count-total-set-bits/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Total%20Set%20Bits",
     "tufUrl": "https://takeuforward.org/practice/dsa/count-total-set-bits?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Count Total Set Bits' (EASY) under Bit Manipulation — Bitwise Basics pattern."
   },
@@ -2501,7 +2501,7 @@
     "difficulty": "MEDIUM",
     "title": "Count Primes (Sieve of Eratosthenes)",
     "slug": "count-primes-sieve-of-eratosthenes",
-    "leetcodeUrl": "https://leetcode.com/problems/count-primes-sieve-of-eratosthenes/",
+    "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
     "tufUrl": "https://takeuforward.org/practice/dsa/count-primes-sieve-of-eratosthenes?source=strivers-180-master-dsa-patterns",
     "description": "Solve 'Count Primes (Sieve of Eratosthenes)' (MEDIUM) under Maths — Number Theory pattern."
   }

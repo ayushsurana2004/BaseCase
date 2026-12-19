@@ -9,7 +9,7 @@
     "difficulty": "EASY",
     "title": "User Input / Output",
     "slug": "user-input-output",
-    "leetcodeUrl": "https://leetcode.com/problems/user-input-output/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=User%20Input%20%2F%20Output",
     "tufUrl": "https://takeuforward.org/data-structure/user-input-output/",
     "description": "Solve 'User Input / Output' (EASY) under Basics — Language Basics pattern."
   },
@@ -23,7 +23,7 @@
     "difficulty": "EASY",
     "title": "Data Types",
     "slug": "data-types",
-    "leetcodeUrl": "https://leetcode.com/problems/data-types/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Data%20Types",
     "tufUrl": "https://takeuforward.org/data-structure/data-types/",
     "description": "Solve 'Data Types' (EASY) under Basics — Language Basics pattern."
   },
@@ -37,7 +37,7 @@
     "difficulty": "EASY",
     "title": "If Else Statements",
     "slug": "if-else-statements",
-    "leetcodeUrl": "https://leetcode.com/problems/if-else-statements/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=If%20Else%20Statements",
     "tufUrl": "https://takeuforward.org/data-structure/if-else-statements/",
     "description": "Solve 'If Else Statements' (EASY) under Basics — Conditionals pattern."
   },
@@ -51,7 +51,7 @@
     "difficulty": "EASY",
     "title": "Switch Statement",
     "slug": "switch-statement",
-    "leetcodeUrl": "https://leetcode.com/problems/switch-statement/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Switch%20Statement",
     "tufUrl": "https://takeuforward.org/data-structure/switch-statement/",
     "description": "Solve 'Switch Statement' (EASY) under Basics — Conditionals pattern."
   },
@@ -65,7 +65,7 @@
     "difficulty": "EASY",
     "title": "For Loops",
     "slug": "for-loops",
-    "leetcodeUrl": "https://leetcode.com/problems/for-loops/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=For%20Loops",
     "tufUrl": "https://takeuforward.org/data-structure/for-loops/",
     "description": "Solve 'For Loops' (EASY) under Basics — Loops pattern."
   },
@@ -79,7 +79,7 @@
     "difficulty": "EASY",
     "title": "While Loops",
     "slug": "while-loops",
-    "leetcodeUrl": "https://leetcode.com/problems/while-loops/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=While%20Loops",
     "tufUrl": "https://takeuforward.org/data-structure/while-loops/",
     "description": "Solve 'While Loops' (EASY) under Basics — Loops pattern."
   },
@@ -93,7 +93,7 @@
     "difficulty": "EASY",
     "title": "Functions (Pass by Reference and Value)",
     "slug": "functions-pass-by-reference-and-value",
-    "leetcodeUrl": "https://leetcode.com/problems/functions-pass-by-reference-and-value/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Functions%20(Pass%20by%20Reference%20and%20Value)",
     "tufUrl": "https://takeuforward.org/data-structure/functions-pass-by-reference-and-value/",
     "description": "Solve 'Functions (Pass by Reference and Value)' (EASY) under Basics — Functions pattern."
   },
@@ -107,7 +107,7 @@
     "difficulty": "EASY",
     "title": "Count Digits",
     "slug": "count-digits",
-    "leetcodeUrl": "https://leetcode.com/problems/count-digits/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Digits",
     "tufUrl": "https://takeuforward.org/data-structure/count-digits/",
     "description": "Solve 'Count Digits' (EASY) under Maths — Basic Maths pattern."
   },
@@ -121,7 +121,7 @@
     "difficulty": "MEDIUM",
     "title": "Reverse Integer",
     "slug": "reverse-integer",
-    "leetcodeUrl": "https://leetcode.com/problems/reverse-integer/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Reverse%20Integer",
     "tufUrl": "https://takeuforward.org/data-structure/reverse-integer/",
     "description": "Solve 'Reverse Integer' (MEDIUM) under Maths — Basic Maths pattern."
   },
@@ -135,7 +135,7 @@
     "difficulty": "EASY",
     "title": "Palindrome Number",
     "slug": "palindrome-number",
-    "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Palindrome%20Number",
     "tufUrl": "https://takeuforward.org/data-structure/palindrome-number/",
     "description": "Solve 'Palindrome Number' (EASY) under Maths — Basic Maths pattern."
   },
@@ -149,7 +149,7 @@
     "difficulty": "EASY",
     "title": "GCD or HCF",
     "slug": "gcd-or-hcf",
-    "leetcodeUrl": "https://leetcode.com/problems/gcd-or-hcf/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=GCD%20or%20HCF",
     "tufUrl": "https://takeuforward.org/data-structure/gcd-or-hcf/",
     "description": "Solve 'GCD or HCF' (EASY) under Maths — Basic Maths pattern."
   },
@@ -163,7 +163,7 @@
     "difficulty": "EASY",
     "title": "Armstrong Numbers",
     "slug": "armstrong-numbers",
-    "leetcodeUrl": "https://leetcode.com/problems/armstrong-numbers/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Armstrong%20Numbers",
     "tufUrl": "https://takeuforward.org/data-structure/armstrong-numbers/",
     "description": "Solve 'Armstrong Numbers' (EASY) under Maths — Basic Maths pattern."
   },
@@ -177,7 +177,7 @@
     "difficulty": "EASY",
     "title": "Print all Divisors",
     "slug": "print-all-divisors",
-    "leetcodeUrl": "https://leetcode.com/problems/print-all-divisors/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Print%20all%20Divisors",
     "tufUrl": "https://takeuforward.org/data-structure/print-all-divisors/",
     "description": "Solve 'Print all Divisors' (EASY) under Maths — Basic Maths pattern."
   },
@@ -191,7 +191,7 @@
     "difficulty": "EASY",
     "title": "Check for Prime",
     "slug": "check-for-prime",
-    "leetcodeUrl": "https://leetcode.com/problems/check-for-prime/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Check%20for%20Prime",
     "tufUrl": "https://takeuforward.org/data-structure/check-for-prime/",
     "description": "Solve 'Check for Prime' (EASY) under Maths — Basic Maths pattern."
   },
@@ -205,7 +205,7 @@
     "difficulty": "EASY",
     "title": "Print 1 to N without Loop",
     "slug": "print-1-to-n-without-loop",
-    "leetcodeUrl": "https://leetcode.com/problems/print-1-to-n-without-loop/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Print%201%20to%20N%20without%20Loop",
     "tufUrl": "https://takeuforward.org/data-structure/print-1-to-n-without-loop/",
     "description": "Solve 'Print 1 to N without Loop' (EASY) under Recursion — Basic Recursion pattern."
   },
@@ -219,7 +219,7 @@
     "difficulty": "EASY",
     "title": "Print N to 1 without Loop",
     "slug": "print-n-to-1-without-loop",
-    "leetcodeUrl": "https://leetcode.com/problems/print-n-to-1-without-loop/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Print%20N%20to%201%20without%20Loop",
     "tufUrl": "https://takeuforward.org/data-structure/print-n-to-1-without-loop/",
     "description": "Solve 'Print N to 1 without Loop' (EASY) under Recursion — Basic Recursion pattern."
   },
@@ -233,7 +233,7 @@
     "difficulty": "EASY",
     "title": "Sum of First N Numbers",
     "slug": "sum-of-first-n-numbers",
-    "leetcodeUrl": "https://leetcode.com/problems/sum-of-first-n-numbers/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Sum%20of%20First%20N%20Numbers",
     "tufUrl": "https://takeuforward.org/data-structure/sum-of-first-n-numbers/",
     "description": "Solve 'Sum of First N Numbers' (EASY) under Recursion — Basic Recursion pattern."
   },
@@ -247,7 +247,7 @@
     "difficulty": "EASY",
     "title": "Factorial of N Numbers",
     "slug": "factorial-of-n-numbers",
-    "leetcodeUrl": "https://leetcode.com/problems/factorial-of-n-numbers/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Factorial%20of%20N%20Numbers",
     "tufUrl": "https://takeuforward.org/data-structure/factorial-of-n-numbers/",
     "description": "Solve 'Factorial of N Numbers' (EASY) under Recursion — Basic Recursion pattern."
   },
@@ -261,7 +261,7 @@
     "difficulty": "EASY",
     "title": "Reverse an Array",
     "slug": "reverse-an-array",
-    "leetcodeUrl": "https://leetcode.com/problems/reverse-an-array/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Reverse%20an%20Array",
     "tufUrl": "https://takeuforward.org/data-structure/reverse-an-array/",
     "description": "Solve 'Reverse an Array' (EASY) under Recursion — Basic Recursion pattern."
   },
@@ -275,7 +275,7 @@
     "difficulty": "EASY",
     "title": "Valid Palindrome",
     "slug": "valid-palindrome",
-    "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Valid%20Palindrome",
     "tufUrl": "https://takeuforward.org/data-structure/valid-palindrome/",
     "description": "Solve 'Valid Palindrome' (EASY) under Recursion — Basic Recursion pattern."
   },
@@ -289,7 +289,7 @@
     "difficulty": "EASY",
     "title": "Fibonacci Number",
     "slug": "fibonacci-number",
-    "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Fibonacci%20Number",
     "tufUrl": "https://takeuforward.org/data-structure/fibonacci-number/",
     "description": "Solve 'Fibonacci Number' (EASY) under Recursion — Basic Recursion pattern."
   },
@@ -303,7 +303,7 @@
     "difficulty": "EASY",
     "title": "Count Frequency of Each Element",
     "slug": "count-frequency-of-each-element",
-    "leetcodeUrl": "https://leetcode.com/problems/count-frequency-of-each-element/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Frequency%20of%20Each%20Element",
     "tufUrl": "https://takeuforward.org/data-structure/count-frequency-of-each-element/",
     "description": "Solve 'Count Frequency of Each Element' (EASY) under Hashing — Frequency Counting pattern."
   },
@@ -317,7 +317,7 @@
     "difficulty": "MEDIUM",
     "title": "Frequency of the Most Frequent Element",
     "slug": "frequency-of-the-most-frequent-element",
-    "leetcodeUrl": "https://leetcode.com/problems/frequency-of-the-most-frequent-element/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Frequency%20of%20the%20Most%20Frequent%20Element",
     "tufUrl": "https://takeuforward.org/data-structure/frequency-of-the-most-frequent-element/",
     "description": "Solve 'Frequency of the Most Frequent Element' (MEDIUM) under Hashing — Frequency Counting pattern."
   },
@@ -331,7 +331,7 @@
     "difficulty": "EASY",
     "title": "Selection Sort",
     "slug": "selection-sort",
-    "leetcodeUrl": "https://leetcode.com/problems/selection-sort/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Selection%20Sort",
     "tufUrl": "https://takeuforward.org/data-structure/selection-sort/",
     "description": "Solve 'Selection Sort' (EASY) under Sorting — Comparison Sort pattern."
   },
@@ -345,7 +345,7 @@
     "difficulty": "EASY",
     "title": "Bubble Sort",
     "slug": "bubble-sort",
-    "leetcodeUrl": "https://leetcode.com/problems/bubble-sort/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Bubble%20Sort",
     "tufUrl": "https://takeuforward.org/data-structure/bubble-sort/",
     "description": "Solve 'Bubble Sort' (EASY) under Sorting — Comparison Sort pattern."
   },
@@ -359,7 +359,7 @@
     "difficulty": "EASY",
     "title": "Insertion Sort",
     "slug": "insertion-sort",
-    "leetcodeUrl": "https://leetcode.com/problems/insertion-sort/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Insertion%20Sort",
     "tufUrl": "https://takeuforward.org/data-structure/insertion-sort/",
     "description": "Solve 'Insertion Sort' (EASY) under Sorting — Comparison Sort pattern."
   },
@@ -373,7 +373,7 @@
     "difficulty": "MEDIUM",
     "title": "Merge Sort",
     "slug": "merge-sort",
-    "leetcodeUrl": "https://leetcode.com/problems/merge-sort/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Merge%20Sort",
     "tufUrl": "https://takeuforward.org/data-structure/merge-sort/",
     "description": "Solve 'Merge Sort' (MEDIUM) under Sorting — Divide & Conquer pattern."
   },
@@ -387,7 +387,7 @@
     "difficulty": "MEDIUM",
     "title": "Quick Sort",
     "slug": "quick-sort",
-    "leetcodeUrl": "https://leetcode.com/problems/quick-sort/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Quick%20Sort",
     "tufUrl": "https://takeuforward.org/data-structure/quick-sort/",
     "description": "Solve 'Quick Sort' (MEDIUM) under Sorting — Divide & Conquer pattern."
   },
@@ -401,7 +401,7 @@
     "difficulty": "EASY",
     "title": "Largest Element in an Array",
     "slug": "largest-element-in-an-array",
-    "leetcodeUrl": "https://leetcode.com/problems/largest-element-in-an-array/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Largest%20Element%20in%20an%20Array",
     "tufUrl": "https://takeuforward.org/data-structure/largest-element-in-an-array/",
     "description": "Solve 'Largest Element in an Array' (EASY) under Arrays — Array Traversal pattern."
   },
@@ -415,7 +415,7 @@
     "difficulty": "EASY",
     "title": "Second Largest Element in an Array",
     "slug": "second-largest-element-in-an-array",
-    "leetcodeUrl": "https://leetcode.com/problems/second-largest-element-in-an-array/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Second%20Largest%20Element%20in%20an%20Array",
     "tufUrl": "https://takeuforward.org/data-structure/second-largest-element-in-an-array/",
     "description": "Solve 'Second Largest Element in an Array' (EASY) under Arrays — Array Traversal pattern."
   },
@@ -429,7 +429,7 @@
     "difficulty": "EASY",
     "title": "Check if Array Is Sorted and Rotated",
     "slug": "check-if-array-is-sorted-and-rotated",
-    "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Check%20if%20Array%20Is%20Sorted%20and%20Rotated",
     "tufUrl": "https://takeuforward.org/data-structure/check-if-array-is-sorted-and-rotated/",
     "description": "Solve 'Check if Array Is Sorted and Rotated' (EASY) under Arrays — Array Traversal pattern."
   },
@@ -457,7 +457,7 @@
     "difficulty": "EASY",
     "title": "Left Rotate an Array by One",
     "slug": "left-rotate-an-array-by-one",
-    "leetcodeUrl": "https://leetcode.com/problems/left-rotate-an-array-by-one/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Left%20Rotate%20an%20Array%20by%20One",
     "tufUrl": "https://takeuforward.org/data-structure/left-rotate-an-array-by-one/",
     "description": "Solve 'Left Rotate an Array by One' (EASY) under Arrays — Array Rotation pattern."
   },
@@ -499,7 +499,7 @@
     "difficulty": "EASY",
     "title": "Linear Search",
     "slug": "linear-search",
-    "leetcodeUrl": "https://leetcode.com/problems/linear-search/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Linear%20Search",
     "tufUrl": "https://takeuforward.org/data-structure/linear-search/",
     "description": "Solve 'Linear Search' (EASY) under Arrays — Linear Search pattern."
   },
@@ -513,7 +513,7 @@
     "difficulty": "EASY",
     "title": "Union of Two Sorted Arrays",
     "slug": "union-of-two-sorted-arrays",
-    "leetcodeUrl": "https://leetcode.com/problems/union-of-two-sorted-arrays/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Union%20of%20Two%20Sorted%20Arrays",
     "tufUrl": "https://takeuforward.org/data-structure/union-of-two-sorted-arrays/",
     "description": "Solve 'Union of Two Sorted Arrays' (EASY) under Arrays — Two Pointers pattern."
   },
@@ -569,7 +569,7 @@
     "difficulty": "MEDIUM",
     "title": "Longest Subarray with Given Sum K (Positives)",
     "slug": "longest-subarray-with-given-sum-k-positives",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-subarray-with-given-sum-k-positives/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Subarray%20with%20Given%20Sum%20K%20(Positives)",
     "tufUrl": "https://takeuforward.org/data-structure/longest-subarray-with-given-sum-k-positives/",
     "description": "Solve 'Longest Subarray with Given Sum K (Positives)' (MEDIUM) under Arrays — Prefix Sum / Sliding Window pattern."
   },
@@ -583,7 +583,7 @@
     "difficulty": "MEDIUM",
     "title": "Longest Subarray with Sum K (Positives + Negatives)",
     "slug": "longest-subarray-with-sum-k-positives-negatives",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-subarray-with-sum-k-positives-negatives/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Subarray%20with%20Sum%20K%20(Positives%20%2B%20Negatives)",
     "tufUrl": "https://takeuforward.org/data-structure/longest-subarray-with-sum-k-positives-negatives/",
     "description": "Solve 'Longest Subarray with Sum K (Positives + Negatives)' (MEDIUM) under Arrays — Prefix Sum + Hashing pattern."
   },
@@ -653,7 +653,7 @@
     "difficulty": "MEDIUM",
     "title": "Print Subarray with Maximum Subarray Sum",
     "slug": "print-subarray-with-maximum-subarray-sum",
-    "leetcodeUrl": "https://leetcode.com/problems/print-subarray-with-maximum-subarray-sum/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Print%20Subarray%20with%20Maximum%20Subarray%20Sum",
     "tufUrl": "https://takeuforward.org/data-structure/print-subarray-with-maximum-subarray-sum/",
     "description": "Solve 'Print Subarray with Maximum Subarray Sum' (MEDIUM) under Arrays — Kadane's Algorithm pattern."
   },
@@ -681,7 +681,7 @@
     "difficulty": "MEDIUM",
     "title": "Rearrange Array Elements by Sign",
     "slug": "rearrange-array-elements-by-sign",
-    "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Rearrange%20Array%20Elements%20by%20Sign",
     "tufUrl": "https://takeuforward.org/data-structure/rearrange-array-elements-by-sign/",
     "description": "Solve 'Rearrange Array Elements by Sign' (MEDIUM) under Arrays — Two Pointers pattern."
   },
@@ -709,7 +709,7 @@
     "difficulty": "EASY",
     "title": "Leaders in an Array",
     "slug": "leaders-in-an-array",
-    "leetcodeUrl": "https://leetcode.com/problems/leaders-in-an-array/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Leaders%20in%20an%20Array",
     "tufUrl": "https://takeuforward.org/data-structure/leaders-in-an-array/",
     "description": "Solve 'Leaders in an Array' (EASY) under Arrays — Suffix Max pattern."
   },
@@ -793,7 +793,7 @@
     "difficulty": "EASY",
     "title": "Pascal's Triangle",
     "slug": "pascal-s-triangle",
-    "leetcodeUrl": "https://leetcode.com/problems/pascal-s-triangle/",
+    "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle/",
     "tufUrl": "https://takeuforward.org/data-structure/pascal-s-triangle/",
     "description": "Solve 'Pascal's Triangle' (EASY) under Arrays — Combinatorics pattern."
   },
@@ -849,7 +849,7 @@
     "difficulty": "MEDIUM",
     "title": "Largest Subarray with 0 Sum",
     "slug": "largest-subarray-with-0-sum",
-    "leetcodeUrl": "https://leetcode.com/problems/largest-subarray-with-0-sum/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Largest%20Subarray%20with%200%20Sum",
     "tufUrl": "https://takeuforward.org/data-structure/largest-subarray-with-0-sum/",
     "description": "Solve 'Largest Subarray with 0 Sum' (MEDIUM) under Arrays — Prefix Sum + Hashing pattern."
   },
@@ -863,7 +863,7 @@
     "difficulty": "MEDIUM",
     "title": "Count Subarrays with Given XOR K",
     "slug": "count-subarrays-with-given-xor-k",
-    "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-given-xor-k/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Subarrays%20with%20Given%20XOR%20K",
     "tufUrl": "https://takeuforward.org/data-structure/count-subarrays-with-given-xor-k/",
     "description": "Solve 'Count Subarrays with Given XOR K' (MEDIUM) under Arrays — Prefix XOR + Hashing pattern."
   },
@@ -905,7 +905,7 @@
     "difficulty": "MEDIUM",
     "title": "Find Missing and Repeating Number",
     "slug": "find-missing-and-repeating-number",
-    "leetcodeUrl": "https://leetcode.com/problems/find-missing-and-repeating-number/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20Missing%20and%20Repeating%20Number",
     "tufUrl": "https://takeuforward.org/data-structure/find-missing-and-repeating-number/",
     "description": "Solve 'Find Missing and Repeating Number' (MEDIUM) under Arrays — Math / XOR pattern."
   },
@@ -919,7 +919,7 @@
     "difficulty": "HARD",
     "title": "Count Inversions",
     "slug": "count-inversions",
-    "leetcodeUrl": "https://leetcode.com/problems/count-inversions/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Inversions",
     "tufUrl": "https://takeuforward.org/data-structure/count-inversions/",
     "description": "Solve 'Count Inversions' (HARD) under Arrays — Merge Sort Pattern pattern."
   },
@@ -975,7 +975,7 @@
     "difficulty": "EASY",
     "title": "Implement Lower Bound",
     "slug": "implement-lower-bound",
-    "leetcodeUrl": "https://leetcode.com/problems/implement-lower-bound/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Implement%20Lower%20Bound",
     "tufUrl": "https://takeuforward.org/data-structure/implement-lower-bound/",
     "description": "Solve 'Implement Lower Bound' (EASY) under Binary Search — Bounds pattern."
   },
@@ -989,7 +989,7 @@
     "difficulty": "EASY",
     "title": "Implement Upper Bound",
     "slug": "implement-upper-bound",
-    "leetcodeUrl": "https://leetcode.com/problems/implement-upper-bound/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Implement%20Upper%20Bound",
     "tufUrl": "https://takeuforward.org/data-structure/implement-upper-bound/",
     "description": "Solve 'Implement Upper Bound' (EASY) under Binary Search — Bounds pattern."
   },
@@ -1017,7 +1017,7 @@
     "difficulty": "EASY",
     "title": "Floor and Ceil in Sorted Array",
     "slug": "floor-and-ceil-in-sorted-array",
-    "leetcodeUrl": "https://leetcode.com/problems/floor-and-ceil-in-sorted-array/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Floor%20and%20Ceil%20in%20Sorted%20Array",
     "tufUrl": "https://takeuforward.org/data-structure/floor-and-ceil-in-sorted-array/",
     "description": "Solve 'Floor and Ceil in Sorted Array' (EASY) under Binary Search — Bounds pattern."
   },
@@ -1045,7 +1045,7 @@
     "difficulty": "EASY",
     "title": "Count Occurrences in Sorted Array",
     "slug": "count-occurrences-in-sorted-array",
-    "leetcodeUrl": "https://leetcode.com/problems/count-occurrences-in-sorted-array/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Occurrences%20in%20Sorted%20Array",
     "tufUrl": "https://takeuforward.org/data-structure/count-occurrences-in-sorted-array/",
     "description": "Solve 'Count Occurrences in Sorted Array' (EASY) under Binary Search — Bounds pattern."
   },
@@ -1101,7 +1101,7 @@
     "difficulty": "EASY",
     "title": "Find Out How Many Times Array is Rotated",
     "slug": "find-out-how-many-times-array-is-rotated",
-    "leetcodeUrl": "https://leetcode.com/problems/find-out-how-many-times-array-is-rotated/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20Out%20How%20Many%20Times%20Array%20is%20Rotated",
     "tufUrl": "https://takeuforward.org/data-structure/find-out-how-many-times-array-is-rotated/",
     "description": "Solve 'Find Out How Many Times Array is Rotated' (EASY) under Binary Search — Rotated Array pattern."
   },
@@ -1143,7 +1143,7 @@
     "difficulty": "EASY",
     "title": "Sqrt(x)",
     "slug": "sqrt-x",
-    "leetcodeUrl": "https://leetcode.com/problems/sqrt-x/",
+    "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
     "tufUrl": "https://takeuforward.org/data-structure/sqrt-x/",
     "description": "Solve 'Sqrt(x)' (EASY) under Binary Search — BS on Answer pattern."
   },
@@ -1157,7 +1157,7 @@
     "difficulty": "EASY",
     "title": "Find Nth Root of M",
     "slug": "find-nth-root-of-m",
-    "leetcodeUrl": "https://leetcode.com/problems/find-nth-root-of-m/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20Nth%20Root%20of%20M",
     "tufUrl": "https://takeuforward.org/data-structure/find-nth-root-of-m/",
     "description": "Solve 'Find Nth Root of M' (EASY) under Binary Search — BS on Answer pattern."
   },
@@ -1241,7 +1241,7 @@
     "difficulty": "HARD",
     "title": "Aggressive Cows",
     "slug": "aggressive-cows",
-    "leetcodeUrl": "https://leetcode.com/problems/aggressive-cows/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Aggressive%20Cows",
     "tufUrl": "https://takeuforward.org/data-structure/aggressive-cows/",
     "description": "Solve 'Aggressive Cows' (HARD) under Binary Search — BS on Answer pattern."
   },
@@ -1255,7 +1255,7 @@
     "difficulty": "HARD",
     "title": "Allocate Minimum Number of Pages",
     "slug": "allocate-minimum-number-of-pages",
-    "leetcodeUrl": "https://leetcode.com/problems/allocate-minimum-number-of-pages/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Allocate%20Minimum%20Number%20of%20Pages",
     "tufUrl": "https://takeuforward.org/data-structure/allocate-minimum-number-of-pages/",
     "description": "Solve 'Allocate Minimum Number of Pages' (HARD) under Binary Search — BS on Answer pattern."
   },
@@ -1283,7 +1283,7 @@
     "difficulty": "HARD",
     "title": "Painter's Partition Problem",
     "slug": "painter-s-partition-problem",
-    "leetcodeUrl": "https://leetcode.com/problems/painter-s-partition-problem/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Painter's%20Partition%20Problem",
     "tufUrl": "https://takeuforward.org/data-structure/painter-s-partition-problem/",
     "description": "Solve 'Painter's Partition Problem' (HARD) under Binary Search — BS on Answer pattern."
   },
@@ -1297,7 +1297,7 @@
     "difficulty": "HARD",
     "title": "Minimize Max Distance to Gas Station",
     "slug": "minimize-max-distance-to-gas-station",
-    "leetcodeUrl": "https://leetcode.com/problems/minimize-max-distance-to-gas-station/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimize%20Max%20Distance%20to%20Gas%20Station",
     "tufUrl": "https://takeuforward.org/data-structure/minimize-max-distance-to-gas-station/",
     "description": "Solve 'Minimize Max Distance to Gas Station' (HARD) under Binary Search — BS on Answer pattern."
   },
@@ -1325,7 +1325,7 @@
     "difficulty": "MEDIUM",
     "title": "K-th Element of Two Sorted Arrays",
     "slug": "k-th-element-of-two-sorted-arrays",
-    "leetcodeUrl": "https://leetcode.com/problems/k-th-element-of-two-sorted-arrays/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=K-th%20Element%20of%20Two%20Sorted%20Arrays",
     "tufUrl": "https://takeuforward.org/data-structure/k-th-element-of-two-sorted-arrays/",
     "description": "Solve 'K-th Element of Two Sorted Arrays' (MEDIUM) under Binary Search — BS on Answer pattern."
   },
@@ -1339,7 +1339,7 @@
     "difficulty": "MEDIUM",
     "title": "Row with Max 1s",
     "slug": "row-with-max-1s",
-    "leetcodeUrl": "https://leetcode.com/problems/row-with-max-1s/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Row%20with%20Max%201s",
     "tufUrl": "https://takeuforward.org/data-structure/row-with-max-1s/",
     "description": "Solve 'Row with Max 1s' (MEDIUM) under Binary Search — 2D Binary Search pattern."
   },
@@ -1395,7 +1395,7 @@
     "difficulty": "HARD",
     "title": "Matrix Median",
     "slug": "matrix-median",
-    "leetcodeUrl": "https://leetcode.com/problems/matrix-median/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Matrix%20Median",
     "tufUrl": "https://takeuforward.org/data-structure/matrix-median/",
     "description": "Solve 'Matrix Median' (HARD) under Binary Search — 2D Binary Search pattern."
   },
@@ -1409,7 +1409,7 @@
     "difficulty": "EASY",
     "title": "Remove Outermost Parentheses",
     "slug": "remove-outermost-parentheses",
-    "leetcodeUrl": "https://leetcode.com/problems/remove-outermost-parentheses/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Remove%20Outermost%20Parentheses",
     "tufUrl": "https://takeuforward.org/data-structure/remove-outermost-parentheses/",
     "description": "Solve 'Remove Outermost Parentheses' (EASY) under Strings — String Manipulation pattern."
   },
@@ -1423,7 +1423,7 @@
     "difficulty": "MEDIUM",
     "title": "Reverse Words in a String",
     "slug": "reverse-words-in-a-string",
-    "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Reverse%20Words%20in%20a%20String",
     "tufUrl": "https://takeuforward.org/data-structure/reverse-words-in-a-string/",
     "description": "Solve 'Reverse Words in a String' (MEDIUM) under Strings — Two Pointers pattern."
   },
@@ -1437,7 +1437,7 @@
     "difficulty": "EASY",
     "title": "Largest Odd Number in String",
     "slug": "largest-odd-number-in-string",
-    "leetcodeUrl": "https://leetcode.com/problems/largest-odd-number-in-string/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Largest%20Odd%20Number%20in%20String",
     "tufUrl": "https://takeuforward.org/data-structure/largest-odd-number-in-string/",
     "description": "Solve 'Largest Odd Number in String' (EASY) under Strings — Greedy pattern."
   },
@@ -1451,7 +1451,7 @@
     "difficulty": "EASY",
     "title": "Longest Common Prefix",
     "slug": "longest-common-prefix",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Common%20Prefix",
     "tufUrl": "https://takeuforward.org/data-structure/longest-common-prefix/",
     "description": "Solve 'Longest Common Prefix' (EASY) under Strings — String Matching pattern."
   },
@@ -1465,7 +1465,7 @@
     "difficulty": "EASY",
     "title": "Isomorphic Strings",
     "slug": "isomorphic-strings",
-    "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Isomorphic%20Strings",
     "tufUrl": "https://takeuforward.org/data-structure/isomorphic-strings/",
     "description": "Solve 'Isomorphic Strings' (EASY) under Strings — Hashing pattern."
   },
@@ -1479,7 +1479,7 @@
     "difficulty": "EASY",
     "title": "Rotate String",
     "slug": "rotate-string",
-    "leetcodeUrl": "https://leetcode.com/problems/rotate-string/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Rotate%20String",
     "tufUrl": "https://takeuforward.org/data-structure/rotate-string/",
     "description": "Solve 'Rotate String' (EASY) under Strings — String Matching pattern."
   },
@@ -1493,7 +1493,7 @@
     "difficulty": "EASY",
     "title": "Valid Anagram",
     "slug": "valid-anagram",
-    "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Valid%20Anagram",
     "tufUrl": "https://takeuforward.org/data-structure/valid-anagram/",
     "description": "Solve 'Valid Anagram' (EASY) under Strings — Hashing pattern."
   },
@@ -1507,7 +1507,7 @@
     "difficulty": "MEDIUM",
     "title": "Sort Characters By Frequency",
     "slug": "sort-characters-by-frequency",
-    "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Sort%20Characters%20By%20Frequency",
     "tufUrl": "https://takeuforward.org/data-structure/sort-characters-by-frequency/",
     "description": "Solve 'Sort Characters By Frequency' (MEDIUM) under Strings — Hashing / Bucket Sort pattern."
   },
@@ -1521,7 +1521,7 @@
     "difficulty": "EASY",
     "title": "Maximum Nesting Depth of the Parentheses",
     "slug": "maximum-nesting-depth-of-the-parentheses",
-    "leetcodeUrl": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Maximum%20Nesting%20Depth%20of%20the%20Parentheses",
     "tufUrl": "https://takeuforward.org/data-structure/maximum-nesting-depth-of-the-parentheses/",
     "description": "Solve 'Maximum Nesting Depth of the Parentheses' (EASY) under Strings — Stack / Counter pattern."
   },
@@ -1535,7 +1535,7 @@
     "difficulty": "EASY",
     "title": "Roman to Integer",
     "slug": "roman-to-integer",
-    "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Roman%20to%20Integer",
     "tufUrl": "https://takeuforward.org/data-structure/roman-to-integer/",
     "description": "Solve 'Roman to Integer' (EASY) under Strings — String Parsing pattern."
   },
@@ -1563,7 +1563,7 @@
     "difficulty": "MEDIUM",
     "title": "Count Number of Substrings",
     "slug": "count-number-of-substrings",
-    "leetcodeUrl": "https://leetcode.com/problems/count-number-of-substrings/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Number%20of%20Substrings",
     "tufUrl": "https://takeuforward.org/data-structure/count-number-of-substrings/",
     "description": "Solve 'Count Number of Substrings' (MEDIUM) under Strings — Sliding Window pattern."
   },
@@ -1591,7 +1591,7 @@
     "difficulty": "MEDIUM",
     "title": "Sum of Beauty of All Substrings",
     "slug": "sum-of-beauty-of-all-substrings",
-    "leetcodeUrl": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Sum%20of%20Beauty%20of%20All%20Substrings",
     "tufUrl": "https://takeuforward.org/data-structure/sum-of-beauty-of-all-substrings/",
     "description": "Solve 'Sum of Beauty of All Substrings' (MEDIUM) under Strings — Frequency Array pattern."
   },
@@ -1605,7 +1605,7 @@
     "difficulty": "EASY",
     "title": "Introduction to Linked List",
     "slug": "introduction-to-linked-list",
-    "leetcodeUrl": "https://leetcode.com/problems/introduction-to-linked-list/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Introduction%20to%20Linked%20List",
     "tufUrl": "https://takeuforward.org/data-structure/introduction-to-linked-list/",
     "description": "Solve 'Introduction to Linked List' (EASY) under Linked Lists — LL Basics pattern."
   },
@@ -1619,7 +1619,7 @@
     "difficulty": "EASY",
     "title": "Insert Node in Linked List",
     "slug": "insert-node-in-linked-list",
-    "leetcodeUrl": "https://leetcode.com/problems/insert-node-in-linked-list/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Insert%20Node%20in%20Linked%20List",
     "tufUrl": "https://takeuforward.org/data-structure/insert-node-in-linked-list/",
     "description": "Solve 'Insert Node in Linked List' (EASY) under Linked Lists — LL Basics pattern."
   },
@@ -1633,7 +1633,7 @@
     "difficulty": "MEDIUM",
     "title": "Delete Node in a Linked List",
     "slug": "delete-node-in-a-linked-list",
-    "leetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Delete%20Node%20in%20a%20Linked%20List",
     "tufUrl": "https://takeuforward.org/data-structure/delete-node-in-a-linked-list/",
     "description": "Solve 'Delete Node in a Linked List' (MEDIUM) under Linked Lists — LL Basics pattern."
   },
@@ -1647,7 +1647,7 @@
     "difficulty": "EASY",
     "title": "Find Length of Linked List",
     "slug": "find-length-of-linked-list",
-    "leetcodeUrl": "https://leetcode.com/problems/find-length-of-linked-list/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20Length%20of%20Linked%20List",
     "tufUrl": "https://takeuforward.org/data-structure/find-length-of-linked-list/",
     "description": "Solve 'Find Length of Linked List' (EASY) under Linked Lists — LL Basics pattern."
   },
@@ -1661,7 +1661,7 @@
     "difficulty": "EASY",
     "title": "Search in Linked List",
     "slug": "search-in-linked-list",
-    "leetcodeUrl": "https://leetcode.com/problems/search-in-linked-list/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Search%20in%20Linked%20List",
     "tufUrl": "https://takeuforward.org/data-structure/search-in-linked-list/",
     "description": "Solve 'Search in Linked List' (EASY) under Linked Lists — LL Basics pattern."
   },
@@ -1675,7 +1675,7 @@
     "difficulty": "EASY",
     "title": "Introduction to Doubly Linked List",
     "slug": "introduction-to-doubly-linked-list",
-    "leetcodeUrl": "https://leetcode.com/problems/introduction-to-doubly-linked-list/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Introduction%20to%20Doubly%20Linked%20List",
     "tufUrl": "https://takeuforward.org/data-structure/introduction-to-doubly-linked-list/",
     "description": "Solve 'Introduction to Doubly Linked List' (EASY) under Linked Lists — DLL Basics pattern."
   },
@@ -1689,7 +1689,7 @@
     "difficulty": "EASY",
     "title": "Reverse a Doubly Linked List",
     "slug": "reverse-a-doubly-linked-list",
-    "leetcodeUrl": "https://leetcode.com/problems/reverse-a-doubly-linked-list/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Reverse%20a%20Doubly%20Linked%20List",
     "tufUrl": "https://takeuforward.org/data-structure/reverse-a-doubly-linked-list/",
     "description": "Solve 'Reverse a Doubly Linked List' (EASY) under Linked Lists — DLL Basics pattern."
   },
@@ -1759,7 +1759,7 @@
     "difficulty": "EASY",
     "title": "Find Length of Loop",
     "slug": "find-length-of-loop",
-    "leetcodeUrl": "https://leetcode.com/problems/find-length-of-loop/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20Length%20of%20Loop",
     "tufUrl": "https://takeuforward.org/data-structure/find-length-of-loop/",
     "description": "Solve 'Find Length of Loop' (EASY) under Linked Lists — Fast & Slow Pointers pattern."
   },
@@ -1843,7 +1843,7 @@
     "difficulty": "MEDIUM",
     "title": "Sort a Linked List of 0s, 1s and 2s",
     "slug": "sort-a-linked-list-of-0s-1s-and-2s",
-    "leetcodeUrl": "https://leetcode.com/problems/sort-a-linked-list-of-0s-1s-and-2s/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Sort%20a%20Linked%20List%20of%200s%2C%201s%20and%202s",
     "tufUrl": "https://takeuforward.org/data-structure/sort-a-linked-list-of-0s-1s-and-2s/",
     "description": "Solve 'Sort a Linked List of 0s, 1s and 2s' (MEDIUM) under Linked Lists — Pointer Manipulation pattern."
   },
@@ -1871,7 +1871,7 @@
     "difficulty": "MEDIUM",
     "title": "Add 1 to a Linked List Number",
     "slug": "add-1-to-a-linked-list-number",
-    "leetcodeUrl": "https://leetcode.com/problems/add-1-to-a-linked-list-number/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Add%201%20to%20a%20Linked%20List%20Number",
     "tufUrl": "https://takeuforward.org/data-structure/add-1-to-a-linked-list-number/",
     "description": "Solve 'Add 1 to a Linked List Number' (MEDIUM) under Linked Lists — Carry Simulation pattern."
   },
@@ -1899,7 +1899,7 @@
     "difficulty": "MEDIUM",
     "title": "Delete All Occurrences of a Key in DLL",
     "slug": "delete-all-occurrences-of-a-key-in-dll",
-    "leetcodeUrl": "https://leetcode.com/problems/delete-all-occurrences-of-a-key-in-dll/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Delete%20All%20Occurrences%20of%20a%20Key%20in%20DLL",
     "tufUrl": "https://takeuforward.org/data-structure/delete-all-occurrences-of-a-key-in-dll/",
     "description": "Solve 'Delete All Occurrences of a Key in DLL' (MEDIUM) under Linked Lists — DLL Pointers pattern."
   },
@@ -1913,7 +1913,7 @@
     "difficulty": "MEDIUM",
     "title": "Find Pairs with Given Sum in DLL",
     "slug": "find-pairs-with-given-sum-in-dll",
-    "leetcodeUrl": "https://leetcode.com/problems/find-pairs-with-given-sum-in-dll/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20Pairs%20with%20Given%20Sum%20in%20DLL",
     "tufUrl": "https://takeuforward.org/data-structure/find-pairs-with-given-sum-in-dll/",
     "description": "Solve 'Find Pairs with Given Sum in DLL' (MEDIUM) under Linked Lists — Two Pointers pattern."
   },
@@ -1927,7 +1927,7 @@
     "difficulty": "EASY",
     "title": "Remove Duplicates from Sorted DLL",
     "slug": "remove-duplicates-from-sorted-dll",
-    "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-dll/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Remove%20Duplicates%20from%20Sorted%20DLL",
     "tufUrl": "https://takeuforward.org/data-structure/remove-duplicates-from-sorted-dll/",
     "description": "Solve 'Remove Duplicates from Sorted DLL' (EASY) under Linked Lists — DLL Pointers pattern."
   },
@@ -1969,7 +1969,7 @@
     "difficulty": "MEDIUM",
     "title": "Flattening a Linked List",
     "slug": "flattening-a-linked-list",
-    "leetcodeUrl": "https://leetcode.com/problems/flattening-a-linked-list/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Flattening%20a%20Linked%20List",
     "tufUrl": "https://takeuforward.org/data-structure/flattening-a-linked-list/",
     "description": "Solve 'Flattening a Linked List' (MEDIUM) under Linked Lists — Merge Pattern pattern."
   },
@@ -1997,7 +1997,7 @@
     "difficulty": "MEDIUM",
     "title": "Pow(x, n)",
     "slug": "pow-x-n",
-    "leetcodeUrl": "https://leetcode.com/problems/pow-x-n/",
+    "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
     "tufUrl": "https://takeuforward.org/data-structure/pow-x-n/",
     "description": "Solve 'Pow(x, n)' (MEDIUM) under Recursion — Recursion pattern."
   },
@@ -2011,7 +2011,7 @@
     "difficulty": "MEDIUM",
     "title": "Count Good Numbers",
     "slug": "count-good-numbers",
-    "leetcodeUrl": "https://leetcode.com/problems/count-good-numbers/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Good%20Numbers",
     "tufUrl": "https://takeuforward.org/data-structure/count-good-numbers/",
     "description": "Solve 'Count Good Numbers' (MEDIUM) under Recursion — Recursion pattern."
   },
@@ -2025,7 +2025,7 @@
     "difficulty": "MEDIUM",
     "title": "Sort a Stack using Recursion",
     "slug": "sort-a-stack-using-recursion",
-    "leetcodeUrl": "https://leetcode.com/problems/sort-a-stack-using-recursion/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Sort%20a%20Stack%20using%20Recursion",
     "tufUrl": "https://takeuforward.org/data-structure/sort-a-stack-using-recursion/",
     "description": "Solve 'Sort a Stack using Recursion' (MEDIUM) under Recursion — Recursion pattern."
   },
@@ -2039,7 +2039,7 @@
     "difficulty": "MEDIUM",
     "title": "Reverse a Stack using Recursion",
     "slug": "reverse-a-stack-using-recursion",
-    "leetcodeUrl": "https://leetcode.com/problems/reverse-a-stack-using-recursion/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Reverse%20a%20Stack%20using%20Recursion",
     "tufUrl": "https://takeuforward.org/data-structure/reverse-a-stack-using-recursion/",
     "description": "Solve 'Reverse a Stack using Recursion' (MEDIUM) under Recursion — Recursion pattern."
   },
@@ -2081,7 +2081,7 @@
     "difficulty": "MEDIUM",
     "title": "Count Subsequences with Sum K",
     "slug": "count-subsequences-with-sum-k",
-    "leetcodeUrl": "https://leetcode.com/problems/count-subsequences-with-sum-k/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Subsequences%20with%20Sum%20K",
     "tufUrl": "https://takeuforward.org/data-structure/count-subsequences-with-sum-k/",
     "description": "Solve 'Count Subsequences with Sum K' (MEDIUM) under Recursion — Subsequences pattern."
   },
@@ -2123,7 +2123,7 @@
     "difficulty": "MEDIUM",
     "title": "Subset Sums",
     "slug": "subset-sums",
-    "leetcodeUrl": "https://leetcode.com/problems/subset-sums/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Subset%20Sums",
     "tufUrl": "https://takeuforward.org/data-structure/subset-sums/",
     "description": "Solve 'Subset Sums' (MEDIUM) under Recursion — Subsequences pattern."
   },
@@ -2221,7 +2221,7 @@
     "difficulty": "MEDIUM",
     "title": "Rat in a Maze",
     "slug": "rat-in-a-maze",
-    "leetcodeUrl": "https://leetcode.com/problems/rat-in-a-maze/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Rat%20in%20a%20Maze",
     "tufUrl": "https://takeuforward.org/data-structure/rat-in-a-maze/",
     "description": "Solve 'Rat in a Maze' (MEDIUM) under Backtracking — Grid Backtracking pattern."
   },
@@ -2249,7 +2249,7 @@
     "difficulty": "MEDIUM",
     "title": "M-Coloring Problem",
     "slug": "m-coloring-problem",
-    "leetcodeUrl": "https://leetcode.com/problems/m-coloring-problem/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=M-Coloring%20Problem",
     "tufUrl": "https://takeuforward.org/data-structure/m-coloring-problem/",
     "description": "Solve 'M-Coloring Problem' (MEDIUM) under Backtracking — Graph Coloring pattern."
   },
@@ -2277,7 +2277,7 @@
     "difficulty": "HARD",
     "title": "Expression Add Operators",
     "slug": "expression-add-operators",
-    "leetcodeUrl": "https://leetcode.com/problems/expression-add-operators/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Expression%20Add%20Operators",
     "tufUrl": "https://takeuforward.org/data-structure/expression-add-operators/",
     "description": "Solve 'Expression Add Operators' (HARD) under Backtracking — Backtracking pattern."
   },
@@ -2291,7 +2291,7 @@
     "difficulty": "EASY",
     "title": "Check if K-th Bit is Set",
     "slug": "check-if-k-th-bit-is-set",
-    "leetcodeUrl": "https://leetcode.com/problems/check-if-k-th-bit-is-set/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Check%20if%20K-th%20Bit%20is%20Set",
     "tufUrl": "https://takeuforward.org/data-structure/check-if-k-th-bit-is-set/",
     "description": "Solve 'Check if K-th Bit is Set' (EASY) under Bit Manipulation — Bitwise Basics pattern."
   },
@@ -2319,7 +2319,7 @@
     "difficulty": "EASY",
     "title": "Count Total Set Bits",
     "slug": "count-total-set-bits",
-    "leetcodeUrl": "https://leetcode.com/problems/count-total-set-bits/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Total%20Set%20Bits",
     "tufUrl": "https://takeuforward.org/data-structure/count-total-set-bits/",
     "description": "Solve 'Count Total Set Bits' (EASY) under Bit Manipulation — Bitwise Basics pattern."
   },
@@ -2347,7 +2347,7 @@
     "difficulty": "EASY",
     "title": "Minimum Bit Flips to Convert Number",
     "slug": "minimum-bit-flips-to-convert-number",
-    "leetcodeUrl": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Bit%20Flips%20to%20Convert%20Number",
     "tufUrl": "https://takeuforward.org/data-structure/minimum-bit-flips-to-convert-number/",
     "description": "Solve 'Minimum Bit Flips to Convert Number' (EASY) under Bit Manipulation — XOR pattern."
   },
@@ -2375,7 +2375,7 @@
     "difficulty": "MEDIUM",
     "title": "XOR of Numbers from L to R",
     "slug": "xor-of-numbers-from-l-to-r",
-    "leetcodeUrl": "https://leetcode.com/problems/xor-of-numbers-from-l-to-r/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=XOR%20of%20Numbers%20from%20L%20to%20R",
     "tufUrl": "https://takeuforward.org/data-structure/xor-of-numbers-from-l-to-r/",
     "description": "Solve 'XOR of Numbers from L to R' (MEDIUM) under Bit Manipulation — Bitmasking pattern."
   },
@@ -2389,7 +2389,7 @@
     "difficulty": "MEDIUM",
     "title": "Count Primes (Sieve of Eratosthenes)",
     "slug": "count-primes-sieve-of-eratosthenes",
-    "leetcodeUrl": "https://leetcode.com/problems/count-primes-sieve-of-eratosthenes/",
+    "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
     "tufUrl": "https://takeuforward.org/data-structure/count-primes-sieve-of-eratosthenes/",
     "description": "Solve 'Count Primes (Sieve of Eratosthenes)' (MEDIUM) under Maths — Number Theory pattern."
   },
@@ -2403,7 +2403,7 @@
     "difficulty": "MEDIUM",
     "title": "Prime Factorisation using Sieve",
     "slug": "prime-factorisation-using-sieve",
-    "leetcodeUrl": "https://leetcode.com/problems/prime-factorisation-using-sieve/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Prime%20Factorisation%20using%20Sieve",
     "tufUrl": "https://takeuforward.org/data-structure/prime-factorisation-using-sieve/",
     "description": "Solve 'Prime Factorisation using Sieve' (MEDIUM) under Maths — Number Theory pattern."
   },
@@ -2417,7 +2417,7 @@
     "difficulty": "EASY",
     "title": "Implement Stack using Arrays",
     "slug": "implement-stack-using-arrays",
-    "leetcodeUrl": "https://leetcode.com/problems/implement-stack-using-arrays/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Implement%20Stack%20using%20Arrays",
     "tufUrl": "https://takeuforward.org/data-structure/implement-stack-using-arrays/",
     "description": "Solve 'Implement Stack using Arrays' (EASY) under Stacks and Queues — Implementation pattern."
   },
@@ -2431,7 +2431,7 @@
     "difficulty": "EASY",
     "title": "Implement Queue using Arrays",
     "slug": "implement-queue-using-arrays",
-    "leetcodeUrl": "https://leetcode.com/problems/implement-queue-using-arrays/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Implement%20Queue%20using%20Arrays",
     "tufUrl": "https://takeuforward.org/data-structure/implement-queue-using-arrays/",
     "description": "Solve 'Implement Queue using Arrays' (EASY) under Stacks and Queues — Implementation pattern."
   },
@@ -2529,7 +2529,7 @@
     "difficulty": "MEDIUM",
     "title": "Next Smaller Element",
     "slug": "next-smaller-element",
-    "leetcodeUrl": "https://leetcode.com/problems/next-smaller-element/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Next%20Smaller%20Element",
     "tufUrl": "https://takeuforward.org/data-structure/next-smaller-element/",
     "description": "Solve 'Next Smaller Element' (MEDIUM) under Stacks and Queues — Monotonic Stack pattern."
   },
@@ -2585,7 +2585,7 @@
     "difficulty": "MEDIUM",
     "title": "Sum of Subarray Ranges",
     "slug": "sum-of-subarray-ranges",
-    "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Sum%20of%20Subarray%20Ranges",
     "tufUrl": "https://takeuforward.org/data-structure/sum-of-subarray-ranges/",
     "description": "Solve 'Sum of Subarray Ranges' (MEDIUM) under Stacks and Queues — Monotonic Stack pattern."
   },
@@ -2599,7 +2599,7 @@
     "difficulty": "MEDIUM",
     "title": "Remove K Digits",
     "slug": "remove-k-digits",
-    "leetcodeUrl": "https://leetcode.com/problems/remove-k-digits/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Remove%20K%20Digits",
     "tufUrl": "https://takeuforward.org/data-structure/remove-k-digits/",
     "description": "Solve 'Remove K Digits' (MEDIUM) under Stacks and Queues — Monotonic Stack pattern."
   },
@@ -2627,7 +2627,7 @@
     "difficulty": "HARD",
     "title": "Maximal Rectangle",
     "slug": "maximal-rectangle",
-    "leetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Maximal%20Rectangle",
     "tufUrl": "https://takeuforward.org/data-structure/maximal-rectangle/",
     "description": "Solve 'Maximal Rectangle' (HARD) under Stacks and Queues — Monotonic Stack pattern."
   },
@@ -2669,7 +2669,7 @@
     "difficulty": "MEDIUM",
     "title": "The Celebrity Problem",
     "slug": "the-celebrity-problem",
-    "leetcodeUrl": "https://leetcode.com/problems/the-celebrity-problem/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=The%20Celebrity%20Problem",
     "tufUrl": "https://takeuforward.org/data-structure/the-celebrity-problem/",
     "description": "Solve 'The Celebrity Problem' (MEDIUM) under Stacks and Queues — Two Pointers / Stack pattern."
   },
@@ -2795,7 +2795,7 @@
     "difficulty": "MEDIUM",
     "title": "Number of Substrings Containing All Three Characters",
     "slug": "number-of-substrings-containing-all-three-characters",
-    "leetcodeUrl": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Number%20of%20Substrings%20Containing%20All%20Three%20Characters",
     "tufUrl": "https://takeuforward.org/data-structure/number-of-substrings-containing-all-three-characters/",
     "description": "Solve 'Number of Substrings Containing All Three Characters' (MEDIUM) under Sliding Window — Variable Window pattern."
   },
@@ -2851,7 +2851,7 @@
     "difficulty": "EASY",
     "title": "Introduction to Priority Queues using Binary Heaps",
     "slug": "introduction-to-priority-queues-using-binary-heaps",
-    "leetcodeUrl": "https://leetcode.com/problems/introduction-to-priority-queues-using-binary-heaps/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Introduction%20to%20Priority%20Queues%20using%20Binary%20Heaps",
     "tufUrl": "https://takeuforward.org/data-structure/introduction-to-priority-queues-using-binary-heaps/",
     "description": "Solve 'Introduction to Priority Queues using Binary Heaps' (EASY) under Heaps — Heap Basics pattern."
   },
@@ -2865,7 +2865,7 @@
     "difficulty": "EASY",
     "title": "Check if an Array Represents a Min-Heap",
     "slug": "check-if-an-array-represents-a-min-heap",
-    "leetcodeUrl": "https://leetcode.com/problems/check-if-an-array-represents-a-min-heap/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Check%20if%20an%20Array%20Represents%20a%20Min-Heap",
     "tufUrl": "https://takeuforward.org/data-structure/check-if-an-array-represents-a-min-heap/",
     "description": "Solve 'Check if an Array Represents a Min-Heap' (EASY) under Heaps — Heap Basics pattern."
   },
@@ -2893,7 +2893,7 @@
     "difficulty": "MEDIUM",
     "title": "Kth Smallest Element in an Array",
     "slug": "kth-smallest-element-in-an-array",
-    "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-an-array/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Kth%20Smallest%20Element%20in%20an%20Array",
     "tufUrl": "https://takeuforward.org/data-structure/kth-smallest-element-in-an-array/",
     "description": "Solve 'Kth Smallest Element in an Array' (MEDIUM) under Heaps — Top K Pattern pattern."
   },
@@ -2907,7 +2907,7 @@
     "difficulty": "MEDIUM",
     "title": "Merge K Sorted Arrays",
     "slug": "merge-k-sorted-arrays",
-    "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-arrays/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Merge%20K%20Sorted%20Arrays",
     "tufUrl": "https://takeuforward.org/data-structure/merge-k-sorted-arrays/",
     "description": "Solve 'Merge K Sorted Arrays' (MEDIUM) under Heaps — K-Way Merge pattern."
   },
@@ -2949,7 +2949,7 @@
     "difficulty": "MEDIUM",
     "title": "Hand of Straights",
     "slug": "hand-of-straights",
-    "leetcodeUrl": "https://leetcode.com/problems/hand-of-straights/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Hand%20of%20Straights",
     "tufUrl": "https://takeuforward.org/data-structure/hand-of-straights/",
     "description": "Solve 'Hand of Straights' (MEDIUM) under Heaps — Greedy + Heap pattern."
   },
@@ -2991,7 +2991,7 @@
     "difficulty": "MEDIUM",
     "title": "Maximum Sum Combination",
     "slug": "maximum-sum-combination",
-    "leetcodeUrl": "https://leetcode.com/problems/maximum-sum-combination/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Maximum%20Sum%20Combination",
     "tufUrl": "https://takeuforward.org/data-structure/maximum-sum-combination/",
     "description": "Solve 'Maximum Sum Combination' (MEDIUM) under Heaps — Heap + Greedy pattern."
   },
@@ -3019,7 +3019,7 @@
     "difficulty": "MEDIUM",
     "title": "Fractional Knapsack",
     "slug": "fractional-knapsack",
-    "leetcodeUrl": "https://leetcode.com/problems/fractional-knapsack/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Fractional%20Knapsack",
     "tufUrl": "https://takeuforward.org/data-structure/fractional-knapsack/",
     "description": "Solve 'Fractional Knapsack' (MEDIUM) under Greedy — Greedy pattern."
   },
@@ -3033,7 +3033,7 @@
     "difficulty": "EASY",
     "title": "Minimum Number of Coins",
     "slug": "minimum-number-of-coins",
-    "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-coins/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Number%20of%20Coins",
     "tufUrl": "https://takeuforward.org/data-structure/minimum-number-of-coins/",
     "description": "Solve 'Minimum Number of Coins' (EASY) under Greedy — Greedy pattern."
   },
@@ -3047,7 +3047,7 @@
     "difficulty": "EASY",
     "title": "Lemonade Change",
     "slug": "lemonade-change",
-    "leetcodeUrl": "https://leetcode.com/problems/lemonade-change/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Lemonade%20Change",
     "tufUrl": "https://takeuforward.org/data-structure/lemonade-change/",
     "description": "Solve 'Lemonade Change' (EASY) under Greedy — Greedy pattern."
   },
@@ -3061,7 +3061,7 @@
     "difficulty": "MEDIUM",
     "title": "Valid Parenthesis String",
     "slug": "valid-parenthesis-string",
-    "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Valid%20Parenthesis%20String",
     "tufUrl": "https://takeuforward.org/data-structure/valid-parenthesis-string/",
     "description": "Solve 'Valid Parenthesis String' (MEDIUM) under Greedy — Greedy pattern."
   },
@@ -3075,7 +3075,7 @@
     "difficulty": "MEDIUM",
     "title": "N Meetings in One Room",
     "slug": "n-meetings-in-one-room",
-    "leetcodeUrl": "https://leetcode.com/problems/n-meetings-in-one-room/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=N%20Meetings%20in%20One%20Room",
     "tufUrl": "https://takeuforward.org/data-structure/n-meetings-in-one-room/",
     "description": "Solve 'N Meetings in One Room' (MEDIUM) under Greedy — Interval Scheduling pattern."
   },
@@ -3117,7 +3117,7 @@
     "difficulty": "MEDIUM",
     "title": "Minimum Number of Platforms Required",
     "slug": "minimum-number-of-platforms-required",
-    "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-platforms-required/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Number%20of%20Platforms%20Required",
     "tufUrl": "https://takeuforward.org/data-structure/minimum-number-of-platforms-required/",
     "description": "Solve 'Minimum Number of Platforms Required' (MEDIUM) under Greedy — Interval Scheduling pattern."
   },
@@ -3131,7 +3131,7 @@
     "difficulty": "MEDIUM",
     "title": "Job Sequencing Problem",
     "slug": "job-sequencing-problem",
-    "leetcodeUrl": "https://leetcode.com/problems/job-sequencing-problem/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Job%20Sequencing%20Problem",
     "tufUrl": "https://takeuforward.org/data-structure/job-sequencing-problem/",
     "description": "Solve 'Job Sequencing Problem' (MEDIUM) under Greedy — Greedy pattern."
   },
@@ -3187,7 +3187,7 @@
     "difficulty": "EASY",
     "title": "Binary Tree Preorder Traversal",
     "slug": "binary-tree-preorder-traversal",
-    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Binary%20Tree%20Preorder%20Traversal",
     "tufUrl": "https://takeuforward.org/data-structure/binary-tree-preorder-traversal/",
     "description": "Solve 'Binary Tree Preorder Traversal' (EASY) under Trees — Tree Traversal pattern."
   },
@@ -3201,7 +3201,7 @@
     "difficulty": "EASY",
     "title": "Binary Tree Inorder Traversal",
     "slug": "binary-tree-inorder-traversal",
-    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Binary%20Tree%20Inorder%20Traversal",
     "tufUrl": "https://takeuforward.org/data-structure/binary-tree-inorder-traversal/",
     "description": "Solve 'Binary Tree Inorder Traversal' (EASY) under Trees — Tree Traversal pattern."
   },
@@ -3215,7 +3215,7 @@
     "difficulty": "EASY",
     "title": "Binary Tree Postorder Traversal",
     "slug": "binary-tree-postorder-traversal",
-    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Binary%20Tree%20Postorder%20Traversal",
     "tufUrl": "https://takeuforward.org/data-structure/binary-tree-postorder-traversal/",
     "description": "Solve 'Binary Tree Postorder Traversal' (EASY) under Trees — Tree Traversal pattern."
   },
@@ -3299,7 +3299,7 @@
     "difficulty": "EASY",
     "title": "Same Tree",
     "slug": "same-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/same-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Same%20Tree",
     "tufUrl": "https://takeuforward.org/data-structure/same-tree/",
     "description": "Solve 'Same Tree' (EASY) under Trees — DFS pattern."
   },
@@ -3327,7 +3327,7 @@
     "difficulty": "MEDIUM",
     "title": "Boundary Traversal of Binary Tree",
     "slug": "boundary-traversal-of-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/boundary-traversal-of-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Boundary%20Traversal%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/data-structure/boundary-traversal-of-binary-tree/",
     "description": "Solve 'Boundary Traversal of Binary Tree' (MEDIUM) under Trees — Tree Traversal pattern."
   },
@@ -3355,7 +3355,7 @@
     "difficulty": "MEDIUM",
     "title": "Top View of Binary Tree",
     "slug": "top-view-of-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/top-view-of-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Top%20View%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/data-structure/top-view-of-binary-tree/",
     "description": "Solve 'Top View of Binary Tree' (MEDIUM) under Trees — BFS + Coordinates pattern."
   },
@@ -3369,7 +3369,7 @@
     "difficulty": "MEDIUM",
     "title": "Bottom View of Binary Tree",
     "slug": "bottom-view-of-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/bottom-view-of-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Bottom%20View%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/data-structure/bottom-view-of-binary-tree/",
     "description": "Solve 'Bottom View of Binary Tree' (MEDIUM) under Trees — BFS + Coordinates pattern."
   },
@@ -3383,7 +3383,7 @@
     "difficulty": "MEDIUM",
     "title": "Binary Tree Right Side View",
     "slug": "binary-tree-right-side-view",
-    "leetcodeUrl": "https://leetcode.com/problems/binary-tree-right-side-view/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Binary%20Tree%20Right%20Side%20View",
     "tufUrl": "https://takeuforward.org/data-structure/binary-tree-right-side-view/",
     "description": "Solve 'Binary Tree Right Side View' (MEDIUM) under Trees — BFS / DFS pattern."
   },
@@ -3397,7 +3397,7 @@
     "difficulty": "EASY",
     "title": "Symmetric Tree",
     "slug": "symmetric-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Symmetric%20Tree",
     "tufUrl": "https://takeuforward.org/data-structure/symmetric-tree/",
     "description": "Solve 'Symmetric Tree' (EASY) under Trees — DFS pattern."
   },
@@ -3411,7 +3411,7 @@
     "difficulty": "MEDIUM",
     "title": "Root to Node Path in Binary Tree",
     "slug": "root-to-node-path-in-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/root-to-node-path-in-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Root%20to%20Node%20Path%20in%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/data-structure/root-to-node-path-in-binary-tree/",
     "description": "Solve 'Root to Node Path in Binary Tree' (MEDIUM) under Trees — DFS pattern."
   },
@@ -3439,7 +3439,7 @@
     "difficulty": "MEDIUM",
     "title": "Maximum Width of Binary Tree",
     "slug": "maximum-width-of-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Maximum%20Width%20of%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/data-structure/maximum-width-of-binary-tree/",
     "description": "Solve 'Maximum Width of Binary Tree' (MEDIUM) under Trees — BFS Indexing pattern."
   },
@@ -3453,7 +3453,7 @@
     "difficulty": "MEDIUM",
     "title": "Check for Children Sum Property",
     "slug": "check-for-children-sum-property",
-    "leetcodeUrl": "https://leetcode.com/problems/check-for-children-sum-property/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Check%20for%20Children%20Sum%20Property",
     "tufUrl": "https://takeuforward.org/data-structure/check-for-children-sum-property/",
     "description": "Solve 'Check for Children Sum Property' (MEDIUM) under Trees — Tree Property pattern."
   },
@@ -3495,7 +3495,7 @@
     "difficulty": "MEDIUM",
     "title": "Construct Binary Tree from Inorder and Postorder Traversal",
     "slug": "construct-binary-tree-from-inorder-and-postorder-traversal",
-    "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Construct%20Binary%20Tree%20from%20Inorder%20and%20Postorder%20Traversal",
     "tufUrl": "https://takeuforward.org/data-structure/construct-binary-tree-from-inorder-and-postorder-traversal/",
     "description": "Solve 'Construct Binary Tree from Inorder and Postorder Traversal' (MEDIUM) under Trees — Tree Construction pattern."
   },
@@ -3551,7 +3551,7 @@
     "difficulty": "EASY",
     "title": "Find Min/Max in BST",
     "slug": "find-min-max-in-bst",
-    "leetcodeUrl": "https://leetcode.com/problems/find-min-max-in-bst/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20Min%2FMax%20in%20BST",
     "tufUrl": "https://takeuforward.org/data-structure/find-min-max-in-bst/",
     "description": "Solve 'Find Min/Max in BST' (EASY) under Binary Search Trees — BST Basics pattern."
   },
@@ -3565,7 +3565,7 @@
     "difficulty": "MEDIUM",
     "title": "Ceil in a BST",
     "slug": "ceil-in-a-bst",
-    "leetcodeUrl": "https://leetcode.com/problems/ceil-in-a-bst/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Ceil%20in%20a%20BST",
     "tufUrl": "https://takeuforward.org/data-structure/ceil-in-a-bst/",
     "description": "Solve 'Ceil in a BST' (MEDIUM) under Binary Search Trees — BST Search pattern."
   },
@@ -3579,7 +3579,7 @@
     "difficulty": "MEDIUM",
     "title": "Floor in a BST",
     "slug": "floor-in-a-bst",
-    "leetcodeUrl": "https://leetcode.com/problems/floor-in-a-bst/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Floor%20in%20a%20BST",
     "tufUrl": "https://takeuforward.org/data-structure/floor-in-a-bst/",
     "description": "Solve 'Floor in a BST' (MEDIUM) under Binary Search Trees — BST Search pattern."
   },
@@ -3677,7 +3677,7 @@
     "difficulty": "MEDIUM",
     "title": "Inorder Successor/Predecessor in BST",
     "slug": "inorder-successor-predecessor-in-bst",
-    "leetcodeUrl": "https://leetcode.com/problems/inorder-successor-predecessor-in-bst/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Inorder%20Successor%2FPredecessor%20in%20BST",
     "tufUrl": "https://takeuforward.org/data-structure/inorder-successor-predecessor-in-bst/",
     "description": "Solve 'Inorder Successor/Predecessor in BST' (MEDIUM) under Binary Search Trees — Inorder Property pattern."
   },
@@ -3719,7 +3719,7 @@
     "difficulty": "MEDIUM",
     "title": "Recover Binary Search Tree",
     "slug": "recover-binary-search-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/recover-binary-search-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Recover%20Binary%20Search%20Tree",
     "tufUrl": "https://takeuforward.org/data-structure/recover-binary-search-tree/",
     "description": "Solve 'Recover Binary Search Tree' (MEDIUM) under Binary Search Trees — Inorder Recovery pattern."
   },
@@ -3733,7 +3733,7 @@
     "difficulty": "HARD",
     "title": "Largest BST in Binary Tree",
     "slug": "largest-bst-in-binary-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/largest-bst-in-binary-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Largest%20BST%20in%20Binary%20Tree",
     "tufUrl": "https://takeuforward.org/data-structure/largest-bst-in-binary-tree/",
     "description": "Solve 'Largest BST in Binary Tree' (HARD) under Binary Search Trees — Postorder Info pattern."
   },
@@ -3747,7 +3747,7 @@
     "difficulty": "EASY",
     "title": "BFS of Graph",
     "slug": "bfs-of-graph",
-    "leetcodeUrl": "https://leetcode.com/problems/bfs-of-graph/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=BFS%20of%20Graph",
     "tufUrl": "https://takeuforward.org/data-structure/bfs-of-graph/",
     "description": "Solve 'BFS of Graph' (EASY) under Graphs — Graph Traversal pattern."
   },
@@ -3761,7 +3761,7 @@
     "difficulty": "EASY",
     "title": "DFS of Graph",
     "slug": "dfs-of-graph",
-    "leetcodeUrl": "https://leetcode.com/problems/dfs-of-graph/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=DFS%20of%20Graph",
     "tufUrl": "https://takeuforward.org/data-structure/dfs-of-graph/",
     "description": "Solve 'DFS of Graph' (EASY) under Graphs — Graph Traversal pattern."
   },
@@ -3817,7 +3817,7 @@
     "difficulty": "MEDIUM",
     "title": "Detect Cycle in Undirected Graph",
     "slug": "detect-cycle-in-undirected-graph",
-    "leetcodeUrl": "https://leetcode.com/problems/detect-cycle-in-undirected-graph/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Detect%20Cycle%20in%20Undirected%20Graph",
     "tufUrl": "https://takeuforward.org/data-structure/detect-cycle-in-undirected-graph/",
     "description": "Solve 'Detect Cycle in Undirected Graph' (MEDIUM) under Graphs — Cycle Detection pattern."
   },
@@ -3915,7 +3915,7 @@
     "difficulty": "MEDIUM",
     "title": "Detect Cycle in Directed Graph",
     "slug": "detect-cycle-in-directed-graph",
-    "leetcodeUrl": "https://leetcode.com/problems/detect-cycle-in-directed-graph/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Detect%20Cycle%20in%20Directed%20Graph",
     "tufUrl": "https://takeuforward.org/data-structure/detect-cycle-in-directed-graph/",
     "description": "Solve 'Detect Cycle in Directed Graph' (MEDIUM) under Graphs — Cycle Detection pattern."
   },
@@ -3929,7 +3929,7 @@
     "difficulty": "MEDIUM",
     "title": "Topological Sort",
     "slug": "topological-sort",
-    "leetcodeUrl": "https://leetcode.com/problems/topological-sort/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Topological%20Sort",
     "tufUrl": "https://takeuforward.org/data-structure/topological-sort/",
     "description": "Solve 'Topological Sort' (MEDIUM) under Graphs — Topological Sort pattern."
   },
@@ -3985,7 +3985,7 @@
     "difficulty": "HARD",
     "title": "Alien Dictionary",
     "slug": "alien-dictionary",
-    "leetcodeUrl": "https://leetcode.com/problems/alien-dictionary/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Alien%20Dictionary",
     "tufUrl": "https://takeuforward.org/data-structure/alien-dictionary/",
     "description": "Solve 'Alien Dictionary' (HARD) under Graphs — Topological Sort pattern."
   },
@@ -3999,7 +3999,7 @@
     "difficulty": "MEDIUM",
     "title": "Shortest Path in Undirected Graph with Unit Weights",
     "slug": "shortest-path-in-undirected-graph-with-unit-weights",
-    "leetcodeUrl": "https://leetcode.com/problems/shortest-path-in-undirected-graph-with-unit-weights/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Shortest%20Path%20in%20Undirected%20Graph%20with%20Unit%20Weights",
     "tufUrl": "https://takeuforward.org/data-structure/shortest-path-in-undirected-graph-with-unit-weights/",
     "description": "Solve 'Shortest Path in Undirected Graph with Unit Weights' (MEDIUM) under Graphs — BFS Shortest Path pattern."
   },
@@ -4013,7 +4013,7 @@
     "difficulty": "MEDIUM",
     "title": "Shortest Path in DAG",
     "slug": "shortest-path-in-dag",
-    "leetcodeUrl": "https://leetcode.com/problems/shortest-path-in-dag/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Shortest%20Path%20in%20DAG",
     "tufUrl": "https://takeuforward.org/data-structure/shortest-path-in-dag/",
     "description": "Solve 'Shortest Path in DAG' (MEDIUM) under Graphs — DAG Shortest Path pattern."
   },
@@ -4027,7 +4027,7 @@
     "difficulty": "MEDIUM",
     "title": "Dijkstra's Algorithm",
     "slug": "dijkstra-s-algorithm",
-    "leetcodeUrl": "https://leetcode.com/problems/dijkstra-s-algorithm/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Dijkstra's%20Algorithm",
     "tufUrl": "https://takeuforward.org/data-structure/dijkstra-s-algorithm/",
     "description": "Solve 'Dijkstra's Algorithm' (MEDIUM) under Graphs — Dijkstra pattern."
   },
@@ -4097,7 +4097,7 @@
     "difficulty": "MEDIUM",
     "title": "Number of Ways to Arrive at Destination",
     "slug": "number-of-ways-to-arrive-at-destination",
-    "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Number%20of%20Ways%20to%20Arrive%20at%20Destination",
     "tufUrl": "https://takeuforward.org/data-structure/number-of-ways-to-arrive-at-destination/",
     "description": "Solve 'Number of Ways to Arrive at Destination' (MEDIUM) under Graphs — Dijkstra pattern."
   },
@@ -4111,7 +4111,7 @@
     "difficulty": "MEDIUM",
     "title": "Bellman-Ford Algorithm",
     "slug": "bellman-ford-algorithm",
-    "leetcodeUrl": "https://leetcode.com/problems/bellman-ford-algorithm/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Bellman-Ford%20Algorithm",
     "tufUrl": "https://takeuforward.org/data-structure/bellman-ford-algorithm/",
     "description": "Solve 'Bellman-Ford Algorithm' (MEDIUM) under Graphs — Bellman-Ford pattern."
   },
@@ -4125,7 +4125,7 @@
     "difficulty": "MEDIUM",
     "title": "Floyd Warshall Algorithm",
     "slug": "floyd-warshall-algorithm",
-    "leetcodeUrl": "https://leetcode.com/problems/floyd-warshall-algorithm/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Floyd%20Warshall%20Algorithm",
     "tufUrl": "https://takeuforward.org/data-structure/floyd-warshall-algorithm/",
     "description": "Solve 'Floyd Warshall Algorithm' (MEDIUM) under Graphs — Floyd-Warshall pattern."
   },
@@ -4139,7 +4139,7 @@
     "difficulty": "MEDIUM",
     "title": "Prim's Algorithm (MST)",
     "slug": "prim-s-algorithm-mst",
-    "leetcodeUrl": "https://leetcode.com/problems/prim-s-algorithm-mst/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Prim's%20Algorithm%20(MST)",
     "tufUrl": "https://takeuforward.org/data-structure/prim-s-algorithm-mst/",
     "description": "Solve 'Prim's Algorithm (MST)' (MEDIUM) under Graphs — MST pattern."
   },
@@ -4153,7 +4153,7 @@
     "difficulty": "MEDIUM",
     "title": "Disjoint Set (Union by Rank & Path Compression)",
     "slug": "disjoint-set-union-by-rank-path-compression",
-    "leetcodeUrl": "https://leetcode.com/problems/disjoint-set-union-by-rank-path-compression/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Disjoint%20Set%20(Union%20by%20Rank%20%26%20Path%20Compression)",
     "tufUrl": "https://takeuforward.org/data-structure/disjoint-set-union-by-rank-path-compression/",
     "description": "Solve 'Disjoint Set (Union by Rank & Path Compression)' (MEDIUM) under Graphs — Disjoint Set pattern."
   },
@@ -4167,7 +4167,7 @@
     "difficulty": "MEDIUM",
     "title": "Kruskal's Algorithm (MST)",
     "slug": "kruskal-s-algorithm-mst",
-    "leetcodeUrl": "https://leetcode.com/problems/kruskal-s-algorithm-mst/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Kruskal's%20Algorithm%20(MST)",
     "tufUrl": "https://takeuforward.org/data-structure/kruskal-s-algorithm-mst/",
     "description": "Solve 'Kruskal's Algorithm (MST)' (MEDIUM) under Graphs — MST pattern."
   },
@@ -4181,7 +4181,7 @@
     "difficulty": "MEDIUM",
     "title": "Number of Operations to Make Network Connected",
     "slug": "number-of-operations-to-make-network-connected",
-    "leetcodeUrl": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Number%20of%20Operations%20to%20Make%20Network%20Connected",
     "tufUrl": "https://takeuforward.org/data-structure/number-of-operations-to-make-network-connected/",
     "description": "Solve 'Number of Operations to Make Network Connected' (MEDIUM) under Graphs — Disjoint Set pattern."
   },
@@ -4195,7 +4195,7 @@
     "difficulty": "MEDIUM",
     "title": "Most Stones Removed with Same Row or Column",
     "slug": "most-stones-removed-with-same-row-or-column",
-    "leetcodeUrl": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Most%20Stones%20Removed%20with%20Same%20Row%20or%20Column",
     "tufUrl": "https://takeuforward.org/data-structure/most-stones-removed-with-same-row-or-column/",
     "description": "Solve 'Most Stones Removed with Same Row or Column' (MEDIUM) under Graphs — Disjoint Set pattern."
   },
@@ -4223,7 +4223,7 @@
     "difficulty": "HARD",
     "title": "Making A Large Island",
     "slug": "making-a-large-island",
-    "leetcodeUrl": "https://leetcode.com/problems/making-a-large-island/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Making%20A%20Large%20Island",
     "tufUrl": "https://takeuforward.org/data-structure/making-a-large-island/",
     "description": "Solve 'Making A Large Island' (HARD) under Graphs — Disjoint Set pattern."
   },
@@ -4251,7 +4251,7 @@
     "difficulty": "MEDIUM",
     "title": "Strongly Connected Components (Kosaraju's Algo)",
     "slug": "strongly-connected-components-kosaraju-s-algo",
-    "leetcodeUrl": "https://leetcode.com/problems/strongly-connected-components-kosaraju-s-algo/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Strongly%20Connected%20Components%20(Kosaraju's%20Algo)",
     "tufUrl": "https://takeuforward.org/data-structure/strongly-connected-components-kosaraju-s-algo/",
     "description": "Solve 'Strongly Connected Components (Kosaraju's Algo)' (MEDIUM) under Graphs — Kosaraju's Algorithm pattern."
   },
@@ -4279,7 +4279,7 @@
     "difficulty": "EASY",
     "title": "Frog Jump",
     "slug": "frog-jump",
-    "leetcodeUrl": "https://leetcode.com/problems/frog-jump/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Frog%20Jump",
     "tufUrl": "https://takeuforward.org/data-structure/frog-jump/",
     "description": "Solve 'Frog Jump' (EASY) under Dynamic Programming — 1D DP pattern."
   },
@@ -4321,7 +4321,7 @@
     "difficulty": "MEDIUM",
     "title": "Ninja's Training",
     "slug": "ninja-s-training",
-    "leetcodeUrl": "https://leetcode.com/problems/ninja-s-training/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Ninja's%20Training",
     "tufUrl": "https://takeuforward.org/data-structure/ninja-s-training/",
     "description": "Solve 'Ninja's Training' (MEDIUM) under Dynamic Programming — 2D DP pattern."
   },
@@ -4349,7 +4349,7 @@
     "difficulty": "MEDIUM",
     "title": "Unique Paths II",
     "slug": "unique-paths-ii",
-    "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Unique%20Paths%20II",
     "tufUrl": "https://takeuforward.org/data-structure/unique-paths-ii/",
     "description": "Solve 'Unique Paths II' (MEDIUM) under Dynamic Programming — Grid DP pattern."
   },
@@ -4391,7 +4391,7 @@
     "difficulty": "MEDIUM",
     "title": "Minimum Falling Path Sum",
     "slug": "minimum-falling-path-sum",
-    "leetcodeUrl": "https://leetcode.com/problems/minimum-falling-path-sum/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Falling%20Path%20Sum",
     "tufUrl": "https://takeuforward.org/data-structure/minimum-falling-path-sum/",
     "description": "Solve 'Minimum Falling Path Sum' (MEDIUM) under Dynamic Programming — Grid DP pattern."
   },
@@ -4405,7 +4405,7 @@
     "difficulty": "HARD",
     "title": "Cherry Pickup II",
     "slug": "cherry-pickup-ii",
-    "leetcodeUrl": "https://leetcode.com/problems/cherry-pickup-ii/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Cherry%20Pickup%20II",
     "tufUrl": "https://takeuforward.org/data-structure/cherry-pickup-ii/",
     "description": "Solve 'Cherry Pickup II' (HARD) under Dynamic Programming — 3D DP pattern."
   },
@@ -4419,7 +4419,7 @@
     "difficulty": "MEDIUM",
     "title": "Subset Sum Equal to Target",
     "slug": "subset-sum-equal-to-target",
-    "leetcodeUrl": "https://leetcode.com/problems/subset-sum-equal-to-target/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Subset%20Sum%20Equal%20to%20Target",
     "tufUrl": "https://takeuforward.org/data-structure/subset-sum-equal-to-target/",
     "description": "Solve 'Subset Sum Equal to Target' (MEDIUM) under Dynamic Programming — 0/1 Knapsack pattern."
   },
@@ -4447,7 +4447,7 @@
     "difficulty": "MEDIUM",
     "title": "0/1 Knapsack",
     "slug": "0-1-knapsack",
-    "leetcodeUrl": "https://leetcode.com/problems/0-1-knapsack/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=0%2F1%20Knapsack",
     "tufUrl": "https://takeuforward.org/data-structure/0-1-knapsack/",
     "description": "Solve '0/1 Knapsack' (MEDIUM) under Dynamic Programming — 0/1 Knapsack pattern."
   },
@@ -4489,7 +4489,7 @@
     "difficulty": "MEDIUM",
     "title": "Coin Change II",
     "slug": "coin-change-ii",
-    "leetcodeUrl": "https://leetcode.com/problems/coin-change-ii/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Coin%20Change%20II",
     "tufUrl": "https://takeuforward.org/data-structure/coin-change-ii/",
     "description": "Solve 'Coin Change II' (MEDIUM) under Dynamic Programming — Unbounded Knapsack pattern."
   },
@@ -4503,7 +4503,7 @@
     "difficulty": "MEDIUM",
     "title": "Rod Cutting Problem",
     "slug": "rod-cutting-problem",
-    "leetcodeUrl": "https://leetcode.com/problems/rod-cutting-problem/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Rod%20Cutting%20Problem",
     "tufUrl": "https://takeuforward.org/data-structure/rod-cutting-problem/",
     "description": "Solve 'Rod Cutting Problem' (MEDIUM) under Dynamic Programming — Unbounded Knapsack pattern."
   },
@@ -4531,7 +4531,7 @@
     "difficulty": "MEDIUM",
     "title": "Longest Common Substring",
     "slug": "longest-common-substring",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-common-substring/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Common%20Substring",
     "tufUrl": "https://takeuforward.org/data-structure/longest-common-substring/",
     "description": "Solve 'Longest Common Substring' (MEDIUM) under Dynamic Programming — LCS Pattern pattern."
   },
@@ -4545,7 +4545,7 @@
     "difficulty": "MEDIUM",
     "title": "Longest Palindromic Subsequence",
     "slug": "longest-palindromic-subsequence",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Palindromic%20Subsequence",
     "tufUrl": "https://takeuforward.org/data-structure/longest-palindromic-subsequence/",
     "description": "Solve 'Longest Palindromic Subsequence' (MEDIUM) under Dynamic Programming — LCS Pattern pattern."
   },
@@ -4559,7 +4559,7 @@
     "difficulty": "MEDIUM",
     "title": "Minimum Insertion Steps to Make a String Palindrome",
     "slug": "minimum-insertion-steps-to-make-a-string-palindrome",
-    "leetcodeUrl": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Insertion%20Steps%20to%20Make%20a%20String%20Palindrome",
     "tufUrl": "https://takeuforward.org/data-structure/minimum-insertion-steps-to-make-a-string-palindrome/",
     "description": "Solve 'Minimum Insertion Steps to Make a String Palindrome' (MEDIUM) under Dynamic Programming — LCS Pattern pattern."
   },
@@ -4573,7 +4573,7 @@
     "difficulty": "HARD",
     "title": "Shortest Common Supersequence",
     "slug": "shortest-common-supersequence",
-    "leetcodeUrl": "https://leetcode.com/problems/shortest-common-supersequence/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Shortest%20Common%20Supersequence",
     "tufUrl": "https://takeuforward.org/data-structure/shortest-common-supersequence/",
     "description": "Solve 'Shortest Common Supersequence' (HARD) under Dynamic Programming — LCS Pattern pattern."
   },
@@ -4615,7 +4615,7 @@
     "difficulty": "HARD",
     "title": "Wildcard Matching",
     "slug": "wildcard-matching",
-    "leetcodeUrl": "https://leetcode.com/problems/wildcard-matching/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Wildcard%20Matching",
     "tufUrl": "https://takeuforward.org/data-structure/wildcard-matching/",
     "description": "Solve 'Wildcard Matching' (HARD) under Dynamic Programming — String DP pattern."
   },
@@ -4699,7 +4699,7 @@
     "difficulty": "MEDIUM",
     "title": "Largest Divisible Subset",
     "slug": "largest-divisible-subset",
-    "leetcodeUrl": "https://leetcode.com/problems/largest-divisible-subset/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Largest%20Divisible%20Subset",
     "tufUrl": "https://takeuforward.org/data-structure/largest-divisible-subset/",
     "description": "Solve 'Largest Divisible Subset' (MEDIUM) under Dynamic Programming — LIS Pattern pattern."
   },
@@ -4713,7 +4713,7 @@
     "difficulty": "MEDIUM",
     "title": "Longest String Chain",
     "slug": "longest-string-chain",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-string-chain/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20String%20Chain",
     "tufUrl": "https://takeuforward.org/data-structure/longest-string-chain/",
     "description": "Solve 'Longest String Chain' (MEDIUM) under Dynamic Programming — LIS Pattern pattern."
   },
@@ -4727,7 +4727,7 @@
     "difficulty": "MEDIUM",
     "title": "Longest Bitonic Subsequence",
     "slug": "longest-bitonic-subsequence",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-bitonic-subsequence/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Bitonic%20Subsequence",
     "tufUrl": "https://takeuforward.org/data-structure/longest-bitonic-subsequence/",
     "description": "Solve 'Longest Bitonic Subsequence' (MEDIUM) under Dynamic Programming — LIS Pattern pattern."
   },
@@ -4741,7 +4741,7 @@
     "difficulty": "MEDIUM",
     "title": "Number of Longest Increasing Subsequence",
     "slug": "number-of-longest-increasing-subsequence",
-    "leetcodeUrl": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Number%20of%20Longest%20Increasing%20Subsequence",
     "tufUrl": "https://takeuforward.org/data-structure/number-of-longest-increasing-subsequence/",
     "description": "Solve 'Number of Longest Increasing Subsequence' (MEDIUM) under Dynamic Programming — LIS Pattern pattern."
   },
@@ -4755,7 +4755,7 @@
     "difficulty": "HARD",
     "title": "Matrix Chain Multiplication",
     "slug": "matrix-chain-multiplication",
-    "leetcodeUrl": "https://leetcode.com/problems/matrix-chain-multiplication/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Matrix%20Chain%20Multiplication",
     "tufUrl": "https://takeuforward.org/data-structure/matrix-chain-multiplication/",
     "description": "Solve 'Matrix Chain Multiplication' (HARD) under Dynamic Programming — Partition DP pattern."
   },
@@ -4769,7 +4769,7 @@
     "difficulty": "HARD",
     "title": "Minimum Cost to Cut a Stick",
     "slug": "minimum-cost-to-cut-a-stick",
-    "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Minimum%20Cost%20to%20Cut%20a%20Stick",
     "tufUrl": "https://takeuforward.org/data-structure/minimum-cost-to-cut-a-stick/",
     "description": "Solve 'Minimum Cost to Cut a Stick' (HARD) under Dynamic Programming — Partition DP pattern."
   },
@@ -4811,7 +4811,7 @@
     "difficulty": "MEDIUM",
     "title": "Partition Array for Maximum Sum",
     "slug": "partition-array-for-maximum-sum",
-    "leetcodeUrl": "https://leetcode.com/problems/partition-array-for-maximum-sum/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Partition%20Array%20for%20Maximum%20Sum",
     "tufUrl": "https://takeuforward.org/data-structure/partition-array-for-maximum-sum/",
     "description": "Solve 'Partition Array for Maximum Sum' (MEDIUM) under Dynamic Programming — Partition DP pattern."
   },
@@ -4825,7 +4825,7 @@
     "difficulty": "MEDIUM",
     "title": "Count Square Submatrices with All Ones",
     "slug": "count-square-submatrices-with-all-ones",
-    "leetcodeUrl": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Count%20Square%20Submatrices%20with%20All%20Ones",
     "tufUrl": "https://takeuforward.org/data-structure/count-square-submatrices-with-all-ones/",
     "description": "Solve 'Count Square Submatrices with All Ones' (MEDIUM) under Dynamic Programming — Matrix DP pattern."
   },
@@ -4853,7 +4853,7 @@
     "difficulty": "MEDIUM",
     "title": "Implement Trie II (Prefix Tree)",
     "slug": "implement-trie-ii-prefix-tree",
-    "leetcodeUrl": "https://leetcode.com/problems/implement-trie-ii-prefix-tree/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Implement%20Trie%20II%20(Prefix%20Tree)",
     "tufUrl": "https://takeuforward.org/data-structure/implement-trie-ii-prefix-tree/",
     "description": "Solve 'Implement Trie II (Prefix Tree)' (MEDIUM) under Tries — Trie Basics pattern."
   },
@@ -4867,7 +4867,7 @@
     "difficulty": "MEDIUM",
     "title": "Longest Word With All Prefixes",
     "slug": "longest-word-with-all-prefixes",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-word-with-all-prefixes/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Word%20With%20All%20Prefixes",
     "tufUrl": "https://takeuforward.org/data-structure/longest-word-with-all-prefixes/",
     "description": "Solve 'Longest Word With All Prefixes' (MEDIUM) under Tries — Trie + Strings pattern."
   },
@@ -4881,7 +4881,7 @@
     "difficulty": "MEDIUM",
     "title": "Number of Distinct Substrings in a String",
     "slug": "number-of-distinct-substrings-in-a-string",
-    "leetcodeUrl": "https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Number%20of%20Distinct%20Substrings%20in%20a%20String",
     "tufUrl": "https://takeuforward.org/data-structure/number-of-distinct-substrings-in-a-string/",
     "description": "Solve 'Number of Distinct Substrings in a String' (MEDIUM) under Tries — Trie + Strings pattern."
   },
@@ -4923,7 +4923,7 @@
     "difficulty": "MEDIUM",
     "title": "Rabin-Karp Algorithm",
     "slug": "rabin-karp-algorithm",
-    "leetcodeUrl": "https://leetcode.com/problems/rabin-karp-algorithm/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Rabin-Karp%20Algorithm",
     "tufUrl": "https://takeuforward.org/data-structure/rabin-karp-algorithm/",
     "description": "Solve 'Rabin-Karp Algorithm' (MEDIUM) under Strings — String Matching pattern."
   },
@@ -4937,7 +4937,7 @@
     "difficulty": "HARD",
     "title": "Find the Index of the First Occurrence in a String (KMP)",
     "slug": "find-the-index-of-the-first-occurrence-in-a-string-kmp",
-    "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string-kmp/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String%20(KMP)",
     "tufUrl": "https://takeuforward.org/data-structure/find-the-index-of-the-first-occurrence-in-a-string-kmp/",
     "description": "Solve 'Find the Index of the First Occurrence in a String (KMP)' (HARD) under Strings — KMP Algorithm pattern."
   },
@@ -4951,7 +4951,7 @@
     "difficulty": "MEDIUM",
     "title": "Z-Algorithm (Pattern Searching)",
     "slug": "z-algorithm-pattern-searching",
-    "leetcodeUrl": "https://leetcode.com/problems/z-algorithm-pattern-searching/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Z-Algorithm%20(Pattern%20Searching)",
     "tufUrl": "https://takeuforward.org/data-structure/z-algorithm-pattern-searching/",
     "description": "Solve 'Z-Algorithm (Pattern Searching)' (MEDIUM) under Strings — Z-Algorithm pattern."
   },
@@ -4965,7 +4965,7 @@
     "difficulty": "HARD",
     "title": "Shortest Palindrome",
     "slug": "shortest-palindrome",
-    "leetcodeUrl": "https://leetcode.com/problems/shortest-palindrome/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Shortest%20Palindrome",
     "tufUrl": "https://takeuforward.org/data-structure/shortest-palindrome/",
     "description": "Solve 'Shortest Palindrome' (HARD) under Strings — KMP / Palindrome pattern."
   },
@@ -4979,7 +4979,7 @@
     "difficulty": "HARD",
     "title": "Longest Happy Prefix",
     "slug": "longest-happy-prefix",
-    "leetcodeUrl": "https://leetcode.com/problems/longest-happy-prefix/",
+    "leetcodeUrl": "https://leetcode.com/problemset/?search=Longest%20Happy%20Prefix",
     "tufUrl": "https://takeuforward.org/data-structure/longest-happy-prefix/",
     "description": "Solve 'Longest Happy Prefix' (HARD) under Strings — String Hashing pattern."
   }

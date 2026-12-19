@@ -20,6 +20,35 @@ import { api } from '../api/client';
 
 const DIFF_WEIGHT = { EASY: 1, MEDIUM: 2, HARD: 3 };
 
+const A2Z_TOPIC_ORDER = [
+  'Basics',
+  'Maths',
+  'Hashing',
+  'Sorting',
+  'Arrays',
+  'Binary Search',
+  'Strings',
+  'Linked Lists',
+  'Recursion',
+  'Backtracking',
+  'Bit Manipulation',
+  'Stacks and Queues',
+  'Sliding Window',
+  'Two Pointers',
+  'Heaps',
+  'Greedy',
+  'Trees',
+  'Binary Search Trees',
+  'Graphs',
+  'Dynamic Programming',
+  'Tries',
+];
+
+function getTopicRank(topicName) {
+  const idx = A2Z_TOPIC_ORDER.indexOf(topicName);
+  return idx === -1 ? 999 : idx;
+}
+
 export default function QuestionsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const [questions, setQuestions] = useState([]);
@@ -142,7 +171,8 @@ export default function QuestionsPage() {
         case 'number-asc':
         default:
           if (sheetFilter === 'all') {
-            return a.topicName.localeCompare(b.topicName) ||
+            return getTopicRank(a.topicName) - getTopicRank(b.topicName) ||
+              a.topicName.localeCompare(b.topicName) ||
               DIFF_WEIGHT[a.difficulty] - DIFF_WEIGHT[b.difficulty] ||
               a.questionNumber - b.questionNumber;
           }

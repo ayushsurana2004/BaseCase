@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Code2, ArrowRight } from 'lucide-react';
+import { Code2, ArrowRight, Loader2 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 export default function RegisterPage() {
@@ -11,6 +11,16 @@ export default function RegisterPage() {
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
+  const [slowStart, setSlowStart] = useState(false);
+
+  useEffect(() => {
+    if (!loading) {
+      setSlowStart(false);
+      return;
+    }
+    const t = setTimeout(() => setSlowStart(true), 3000);
+    return () => clearTimeout(t);
+  }, [loading]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -86,9 +96,23 @@ export default function RegisterPage() {
             disabled={loading}
             className="w-full py-2.5 px-4 rounded-xl bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-95 transition disabled:opacity-50"
           >
-            Create Account
-            <ArrowRight className="w-4 h-4" />
+            {loading ? (
+              <>
+                <Loader2 className="w-4 h-4 animate-spin" />
+                Creating Account...
+              </>
+            ) : (
+              <>
+                Create Account
+                <ArrowRight className="w-4 h-4" />
+              </>
+            )}
           </button>
+          {slowStart && (
+            <p className="text-center text-xs text-amber-600 dark:text-amber-400">
+              Waking up backend server (free-tier cold start can take ~30–50s)...
+            </p>
+          )}
         </form>
 
         <p className="mt-6 text-center text-sm text-slate-500 dark:text-slate-400">

@@ -16,10 +16,24 @@ async function request(path, options = {}) {
     headers['Authorization'] = `Bearer ${token}`;
   }
 
-  const res = await fetch(`${BASE_URL}${path}`, {
-    ...options,
-    headers,
-  });
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 65000);
+
+  let res;
+  try {
+    res = await fetch(`${BASE_URL}${path}`, {
+      ...options,
+      headers,
+      signal: controller.signal,
+    });
+  } catch (err) {
+    if (err.name === 'AbortError') {
+      throw new Error('Server took too long to respond. Please try again in a moment.');
+    }
+    throw new Error('Unable to reach the backend server. Please check your connection or backend URL.');
+  } finally {
+    clearTimeout(timeoutId);
+  }
 
   if (res.status === 401 || res.status === 403) {
     if (!path.startsWith('/auth/')) {

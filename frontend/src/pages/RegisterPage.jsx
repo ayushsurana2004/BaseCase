@@ -27,8 +27,8 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f4f6fb] dark:bg-gradient-to-br dark:from-[#0d1025] dark:via-[#111730] dark:to-[#171333] flex items-center justify-center p-4">
-      <div className="w-full max-w-md bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-3xl shadow-xl shadow-slate-200/70 border border-slate-100 dark:border-indigo-500/20 p-8">
+    <div className="min-h-screen bg-[#f4f6fb] dark:bg-[#09090b] flex items-center justify-center p-4">
+      <div className="w-full max-w-md bg-white dark:bg-[#121216] rounded-3xl shadow-xl shadow-slate-200/70 border border-slate-100 dark:border-zinc-800 p-8">
         <div className="flex items-center gap-3 mb-6">
           <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-600 to-purple-600 flex items-center justify-center text-white shadow-lg shadow-indigo-500/25">
             <Code2 className="w-6 h-6" />
@@ -84,7 +84,7 @@ export default function RegisterPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-95 transition disabled:opacity-50"
+            className="w-full py-2.5 px-4 rounded-xl bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-95 transition disabled:opacity-50"
           >
             Create Account
             <ArrowRight className="w-4 h-4" />
@@ -93,7 +93,7 @@ export default function RegisterPage() {
 
         <p className="mt-6 text-center text-sm text-slate-500 dark:text-slate-400">
           Already have an account?{' '}
-          <Link to="/login" className="text-indigo-600 font-semibold hover:underline">
+          <Link to="/login" className="text-emerald-600 dark:text-amber-400 font-semibold hover:underline">
             Sign in
           </Link>
         </p>

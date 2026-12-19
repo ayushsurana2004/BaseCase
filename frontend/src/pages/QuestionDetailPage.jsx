@@ -244,13 +244,13 @@ export default function QuestionDetailPage() {
     <Layout>
       <Link
         to="/questions"
-        className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-indigo-600 mb-3"
+        className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-emerald-600 dark:text-amber-400 mb-3"
       >
         <ArrowLeft className="w-3.5 h-3.5" /> Back to Questions
       </Link>
 
       {/* Top Header + Compact Submission History Banner */}
-      <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm mb-4">
+      <div className="bg-white dark:bg-[#121216] rounded-2xl p-5 border border-slate-200/70 dark:border-zinc-800 shadow-sm mb-4">
         <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
           <div>
             <div className="flex flex-wrap items-center gap-2 mb-1.5">
@@ -293,7 +293,7 @@ export default function QuestionDetailPage() {
               )}
               <button
                 onClick={() => setShowHistoryDrawer(!showHistoryDrawer)}
-                className="inline-flex items-center gap-1 font-semibold text-indigo-600 hover:underline ml-1"
+                className="inline-flex items-center gap-1 font-semibold text-emerald-600 dark:text-amber-400 hover:underline ml-1"
               >
                 <History className="w-3.5 h-3.5" />
                 History
@@ -328,7 +328,7 @@ export default function QuestionDetailPage() {
             {detail.status !== 'SOLVED' ? (
               <button
                 onClick={() => updateStatus('SOLVED')}
-                className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-xs font-semibold shadow-sm hover:opacity-95 transition"
+                className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white text-xs font-semibold shadow-sm hover:opacity-95 transition"
               >
                 <Check className="w-3.5 h-3.5" /> Mark Solved
               </button>
@@ -382,7 +382,7 @@ export default function QuestionDetailPage() {
                             {a.submittedCode && (
                               <button
                                 onClick={() => setExpandedCodeId(expandedCodeId === a.id ? null : a.id)}
-                                className="inline-flex items-center gap-1 text-indigo-600 font-semibold hover:underline"
+                                className="inline-flex items-center gap-1 text-emerald-600 dark:text-amber-400 font-semibold hover:underline"
                               >
                                 <Code className="w-3 h-3" /> {expandedCodeId === a.id ? 'Hide Code' : 'View Code'}
                               </button>
@@ -411,13 +411,13 @@ export default function QuestionDetailPage() {
       {/* Side-by-Side Split: Left = Description & Notes | Right = Code Editor & Compiler */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Left Pane: Problem Description & Personal Notes */}
-        <div className="lg:col-span-5 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm flex flex-col">
-          <div className="flex items-center justify-between gap-2 border-b border-slate-100 dark:border-indigo-500/20 pb-3 mb-4">
+        <div className="lg:col-span-5 bg-white dark:bg-[#121216] rounded-2xl p-5 border border-slate-200/70 dark:border-zinc-800 shadow-sm flex flex-col">
+          <div className="flex items-center justify-between gap-2 border-b border-slate-100 dark:border-zinc-800 pb-3 mb-4">
             <div className="flex gap-4 text-sm font-semibold">
               <button
                 onClick={() => setLeftTab('description')}
                 className={`pb-1 border-b-2 transition ${
-                  leftTab === 'description' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-slate-500'
+                  leftTab === 'description' ? 'border-emerald-600 dark:border-amber-400 text-emerald-600 dark:text-amber-400' : 'border-transparent text-slate-500'
                 }`}
               >
                 Description
@@ -425,7 +425,7 @@ export default function QuestionDetailPage() {
               <button
                 onClick={() => setLeftTab('notes')}
                 className={`pb-1 border-b-2 transition ${
-                  leftTab === 'notes' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-slate-500'
+                  leftTab === 'notes' ? 'border-emerald-600 dark:border-amber-400 text-emerald-600 dark:text-amber-400' : 'border-transparent text-slate-500'
                 }`}
               >
                 Personal Notes
@@ -439,7 +439,7 @@ export default function QuestionDetailPage() {
                   setStdin(detail.sampleInput || '');
                   setExpectedOutput(detail.sampleOutput || '');
                 }}
-                className="text-xs font-semibold text-indigo-600 hover:text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-lg"
+                className="text-xs font-semibold text-emerald-600 dark:text-amber-400 hover:text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-lg"
               >
                 Load Sample
               </button>
@@ -486,10 +486,10 @@ export default function QuestionDetailPage() {
         </div>
 
         {/* Right Pane: Code Editor & Compiler */}
-        <div className="lg:col-span-7 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm space-y-4">
-          <div className="flex items-center justify-between border-b border-slate-100 dark:border-indigo-500/20 pb-3">
+        <div className="lg:col-span-7 bg-white dark:bg-[#121216] rounded-2xl p-5 border border-slate-200/70 dark:border-zinc-800 shadow-sm space-y-4">
+          <div className="flex items-center justify-between border-b border-slate-100 dark:border-zinc-800 pb-3">
             <div className="flex items-center gap-2 font-bold text-slate-900 dark:text-white text-sm">
-              <Terminal className="w-4 h-4 text-indigo-600 dark:text-indigo-400" /> Code Editor &amp; Compiler
+              <Terminal className="w-4 h-4 text-emerald-600 dark:text-amber-400 dark:text-indigo-400" /> Code Editor &amp; Compiler
             </div>
             <div className="flex items-center gap-2">
               <button
@@ -574,7 +574,7 @@ export default function QuestionDetailPage() {
                 <div className="flex items-center gap-2">
                   <ResultBadge result={execResult.result} />
                   {execResult.attemptRecorded && (
-                    <span className="text-xs font-semibold text-indigo-600">
+                    <span className="text-xs font-semibold text-emerald-600 dark:text-amber-400">
                       Saved as Attempt #{execResult.attemptNumber}
                     </span>
                   )}
@@ -706,7 +706,7 @@ export default function QuestionDetailPage() {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="px-5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700 disabled:opacity-50"
+                  className="px-5 py-2 rounded-xl bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white text-xs font-semibold hover:bg-indigo-700 disabled:opacity-50"
                 >
                   {submitting ? 'Saving...' : 'Save Attempt'}
                 </button>

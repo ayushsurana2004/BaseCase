@@ -86,7 +86,7 @@ export default function ProblemDescription({ description, expandedDefault = fals
         <button
           type="button"
           onClick={() => setExpanded(!expanded)}
-          className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-indigo-600"
+          className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-emerald-600 dark:text-amber-400"
         >
           {expanded ? <><Minimize2 className="w-3 h-3" /> Compact</> : <><Maximize2 className="w-3 h-3" /> Expand Full Description</>}
         </button>
@@ -104,7 +104,7 @@ export default function ProblemDescription({ description, expandedDefault = fals
 
           if (b.type === 'example') {
             return (
-              <div key={idx} className="rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/90 dark:border-slate-700 border-l-4 border-l-indigo-500 p-3.5 shadow-sm">
+              <div key={idx} className="rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/90 dark:border-slate-700 border-l-4 border-l-emerald-500 dark:border-l-amber-500 p-3.5 shadow-sm">
                 <div className="text-xs font-bold text-slate-900 dark:text-slate-100 mb-2">{b.title}</div>
                 <div className="space-y-1 font-mono text-xs text-slate-700 dark:text-slate-300">
                   {b.items.map((item, j) => {

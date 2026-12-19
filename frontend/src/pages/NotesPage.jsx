@@ -22,7 +22,7 @@ export default function NotesPage() {
         <p className="text-sm text-slate-500 dark:text-slate-400">Quick access to problems marked for revision or favourited.</p>
       </div>
 
-      <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl border border-slate-200/70 dark:border-indigo-500/20 shadow-sm divide-y divide-slate-100 dark:divide-slate-800">
+      <div className="bg-white dark:bg-[#121216] rounded-2xl border border-slate-200/70 dark:border-zinc-800 shadow-sm divide-y divide-slate-100 dark:divide-slate-800">
         {loading ? (
           <div className="p-8 text-center text-sm text-slate-500 dark:text-slate-400">Loading...</div>
         ) : questions.length === 0 ? (

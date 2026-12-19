@@ -23,7 +23,7 @@ export default function SettingsPage() {
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="space-y-6">
-          <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-6 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
+          <div className="bg-white dark:bg-[#121216] rounded-2xl p-6 border border-slate-200/70 dark:border-zinc-800 shadow-sm">
             <h2 className="font-bold text-slate-900 dark:text-white text-base mb-4">Appearance</h2>
             <div className="flex items-center justify-between">
               <div>
@@ -44,7 +44,7 @@ export default function SettingsPage() {
                 <button
                   onClick={() => setDark(true)}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
-                    dark ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
+                    dark ? 'bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
                   <Moon className="w-3.5 h-3.5" /> Dark
@@ -53,7 +53,7 @@ export default function SettingsPage() {
             </div>
           </div>
 
-          <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-6 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
+          <div className="bg-white dark:bg-[#121216] rounded-2xl p-6 border border-slate-200/70 dark:border-zinc-800 shadow-sm">
             <h2 className="font-bold text-slate-900 dark:text-white text-base mb-4">Profile</h2>
             <div className="space-y-3 text-sm">
               <div>
@@ -68,14 +68,14 @@ export default function SettingsPage() {
           </div>
         </div>
 
-        <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-6 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
+        <div className="bg-white dark:bg-[#121216] rounded-2xl p-6 border border-slate-200/70 dark:border-zinc-800 shadow-sm">
           <h2 className="font-bold text-slate-900 dark:text-white text-base mb-4">Active DSA Sheets</h2>
           <div className="space-y-4">
             {sheets.map((s) => (
               <div key={s.id} className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700">
                 <div className="flex items-center justify-between">
                   <span className="font-semibold text-sm text-slate-900 dark:text-white">{s.name}</span>
-                  <span className="text-xs font-bold text-indigo-600 dark:text-indigo-400">{s.totalQuestions} Questions</span>
+                  <span className="text-xs font-bold text-emerald-600 dark:text-amber-400 dark:text-indigo-400">{s.totalQuestions} Questions</span>
                 </div>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">{s.description}</p>
                 {s.sourceUrl && (
@@ -83,7 +83,7 @@ export default function SettingsPage() {
                     href={s.sourceUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-block text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline mt-2"
+                    className="inline-block text-xs font-semibold text-emerald-600 dark:text-amber-400 dark:text-indigo-400 hover:underline mt-2"
                   >
                     Open Official Sheet →
                   </a>

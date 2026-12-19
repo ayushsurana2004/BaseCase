@@ -330,40 +330,24 @@ export default function QuestionsPage() {
           <p className="text-sm text-slate-500 dark:text-slate-400">Independent tracking for Striver&apos;s A2Z & Striver&apos;s 180</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
-          {/* Pattern / List View Toggle Switch */}
+          {/* Single Expand All / Collapse All Toggle */}
           <button
             type="button"
-            onClick={() => setViewMode(viewMode === 'accordion' ? 'list' : 'accordion')}
-            className="inline-flex items-center gap-2.5 bg-white dark:bg-[#121216] border border-zinc-200 dark:border-zinc-800 px-3 py-1.5 rounded-xl text-xs font-mono font-semibold text-zinc-700 dark:text-zinc-200 hover:border-zinc-300 dark:hover:border-zinc-700 transition"
+            onClick={() => {
+              if (viewMode !== 'accordion') setViewMode('accordion');
+              toggleExpandCollapseAll();
+            }}
+            className="inline-flex items-center gap-2.5 bg-white dark:bg-[#121216] border border-zinc-200 dark:border-zinc-800 px-3.5 py-1.5 rounded-xl text-xs font-mono font-semibold text-zinc-700 dark:text-zinc-200 hover:border-zinc-300 dark:hover:border-zinc-700 transition"
           >
-            <span className={viewMode === 'accordion' ? 'text-emerald-600 dark:text-amber-400' : 'text-zinc-400'}>Pattern</span>
+            <span>{allExpanded ? 'Collapse All' : 'Expand All'}</span>
             <span className={`relative inline-flex h-4 w-8 items-center rounded-full transition-colors ${
-              viewMode === 'list' ? 'bg-zinc-900 dark:bg-amber-500' : 'bg-emerald-500'
+              allExpanded ? 'bg-emerald-500 dark:bg-amber-500' : 'bg-zinc-300 dark:bg-zinc-700'
             }`}>
               <span className={`inline-block h-3 w-3 transform rounded-full bg-white dark:bg-zinc-950 transition-transform ${
-                viewMode === 'list' ? 'translate-x-4' : 'translate-x-1'
+                allExpanded ? 'translate-x-4' : 'translate-x-1'
               }`} />
             </span>
-            <span className={viewMode === 'list' ? 'text-zinc-900 dark:text-amber-400' : 'text-zinc-400'}>List</span>
           </button>
-
-          {/* Expand All / Collapse All Toggle Switch */}
-          {viewMode === 'accordion' && (
-            <button
-              type="button"
-              onClick={toggleExpandCollapseAll}
-              className="inline-flex items-center gap-2.5 bg-white dark:bg-[#121216] border border-zinc-200 dark:border-zinc-800 px-3 py-1.5 rounded-xl text-xs font-mono font-semibold text-zinc-700 dark:text-zinc-200 hover:border-zinc-300 dark:hover:border-zinc-700 transition"
-            >
-              <span>{allExpanded ? 'Collapse All' : 'Expand All'}</span>
-              <span className={`relative inline-flex h-4 w-8 items-center rounded-full transition-colors ${
-                allExpanded ? 'bg-emerald-500 dark:bg-amber-500' : 'bg-zinc-300 dark:bg-zinc-700'
-              }`}>
-                <span className={`inline-block h-3 w-3 transform rounded-full bg-white dark:bg-zinc-950 transition-transform ${
-                  allExpanded ? 'translate-x-4' : 'translate-x-1'
-                }`} />
-              </span>
-            </button>
-          )}
 
           <button
             type="button"

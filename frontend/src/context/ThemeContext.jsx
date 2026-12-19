@@ -13,9 +13,11 @@ export function ThemeProvider({ children }) {
     const root = document.documentElement;
     if (dark) {
       root.classList.add('dark');
+      document.body.classList.add('dark');
       localStorage.setItem('dsa_theme', 'dark');
     } else {
       root.classList.remove('dark');
+      document.body.classList.remove('dark');
       localStorage.setItem('dsa_theme', 'light');
     }
   }, [dark]);

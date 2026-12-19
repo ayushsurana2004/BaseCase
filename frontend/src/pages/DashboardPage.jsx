@@ -184,7 +184,7 @@ export default function DashboardPage() {
         <div className="absolute -right-12 -top-12 w-56 h-56 rounded-full bg-purple-500/20 blur-2xl pointer-events-none" />
         <div className="relative flex flex-col lg:flex-row lg:items-center justify-between gap-5">
           <div className="space-y-2">
-            <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-indigo-200 bg-white dark:bg-slate-900/10 px-3 py-1 rounded-full">
+            <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-indigo-200 bg-white/10 px-3 py-1 rounded-full">
               <Flame className="w-3.5 h-3.5 text-amber-400" />
               {nextRecommended?.status === 'ATTEMPTED' ? 'Resume In-Progress Problem' : 'Recommended Next Problem'}
             </div>
@@ -192,7 +192,7 @@ export default function DashboardPage() {
               <div>
                 <h2 className="text-lg sm:text-xl font-bold text-white flex flex-wrap items-center gap-2.5">
                   {nextRecommended.title}
-                  <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white dark:bg-slate-900/15 text-indigo-100">
+                  <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white/15 text-indigo-100">
                     {nextRecommended.sheetSlug === 'striver-a2z' ? 'A2Z Sheet' : "Striver's 180"}
                   </span>
                 </h2>
@@ -208,14 +208,14 @@ export default function DashboardPage() {
           <div className="flex flex-wrap items-center gap-3 shrink-0">
             <button
               onClick={pickRandomUnsolved}
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900/10 hover:bg-white dark:bg-slate-900/20 text-white text-xs sm:text-sm font-semibold border border-white/15 transition"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold border border-white/15 transition"
             >
               <Shuffle className="w-4 h-4" /> Random Problem
             </button>
             {nextRecommended && (
               <Link
                 to={`/questions/${nextRecommended.id}`}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white dark:bg-slate-900 text-indigo-950 hover:bg-indigo-50 text-xs sm:text-sm font-bold shadow-md transition"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-indigo-950 hover:bg-indigo-50 text-xs sm:text-sm font-bold shadow-md transition"
               >
                 <Zap className="w-4 h-4 text-indigo-600" /> Solve Now <ArrowRight className="w-4 h-4" />
               </Link>

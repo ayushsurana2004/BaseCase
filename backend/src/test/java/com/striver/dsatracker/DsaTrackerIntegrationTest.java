@@ -25,6 +25,7 @@ class DsaTrackerIntegrationTest {
     @Autowired private AttemptService attemptService;
     @Autowired private ProgressService progressService;
     @Autowired private DashboardService dashboardService;
+    @Autowired private ErrorHintService errorHintService;
     @Autowired private SheetQuestionRepository sheetQuestionRepository;
 
     @Test
@@ -102,5 +103,26 @@ class DsaTrackerIntegrationTest {
         assertEquals(0, bobOv.solvedSheetEntries());
         assertEquals(0, bobOv.totalSubmissions());
         assertNull(bobOv.overallAccuracyPercent());
+    }
+
+    @Test
+    void errorHintServiceProvidesTargetedHintsOnFailures() {
+        SheetQuestion sq = sheetQuestionRepository.findAllWithDetails().get(0);
+        assertNull(errorHintService.generateHint(AttemptResult.ACCEPTED, "C++", "", "", sq));
+
+        String ceHint = errorHintService.generateHint(
+            AttemptResult.COMPILATION_ERROR, "C++", "", "error: expected ';' before 'return'", sq);
+        assertNotNull(ceHint);
+        assertTrue(ceHint.contains("semicolon"));
+
+        String reHint = errorHintService.generateHint(
+            AttemptResult.RUNTIME_ERROR, "Java", "java.lang.ArrayIndexOutOfBoundsException: Index 5", "", sq);
+        assertNotNull(reHint);
+        assertTrue(reHint.contains("Bounds Hint"));
+
+        String tleHint = errorHintService.generateHint(
+            AttemptResult.TIME_LIMIT_EXCEEDED, "C++", "", "", sq);
+        assertNotNull(tleHint);
+        assertTrue(tleHint.contains("TLE Hint"));
     }
 }

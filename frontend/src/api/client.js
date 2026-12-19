@@ -52,6 +52,7 @@ export const api = {
   // Attempts
   getAttempts: (id) => request(`/sheet-questions/${id}/attempts`),
   recordAttempt: (id, body) => request(`/sheet-questions/${id}/attempts`, { method: 'POST', body: JSON.stringify(body) }),
+  executeCode: (id, body) => request(`/sheet-questions/${id}/execute`, { method: 'POST', body: JSON.stringify(body) }),
   getAttemptStats: (range = 'all') => request(`/attempts/statistics?range=${range}`),
 
   // Dashboard

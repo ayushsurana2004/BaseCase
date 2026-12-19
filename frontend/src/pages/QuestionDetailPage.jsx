@@ -10,20 +10,73 @@ import {
   Save,
   X,
   Code,
+  Play,
+  Send,
+  Lightbulb,
+  Terminal,
 } from 'lucide-react';
 import Layout from '../components/Layout';
 import { DifficultyBadge, SheetBadge, StatusBadge, ResultBadge } from '../components/Badges';
 import { api } from '../api/client';
+
+const STARTER_CODE = {
+  'C++': `#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    
+    // Write your solution here
+    
+    return 0;
+}
+`,
+  Java: `import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        // Write your solution here
+        
+    }
+}
+`,
+  Python: `import sys
+
+def solve():
+    # Write your solution here
+    pass
+
+if __name__ == "__main__":
+    solve()
+`,
+  JavaScript: `const fs = require('fs');
+const input = fs.readFileSync(0, 'utf8').trim();
+
+// Write your solution here
+console.log(input);
+`,
+};
 
 export default function QuestionDetailPage() {
   const { id } = useParams();
   const [detail, setDetail] = useState(null);
   const [history, setHistory] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [tab, setTab] = useState('description');
+  const [tab, setTab] = useState('compiler'); // 'compiler' | 'description' | 'notes'
   const [notes, setNotes] = useState('');
   const [savingNotes, setSavingNotes] = useState(false);
   const [notesSavedMsg, setNotesSavedMsg] = useState('');
+
+  // In-app Compiler state
+  const [editorLang, setEditorLang] = useState('C++');
+  const [code, setCode] = useState(STARTER_CODE['C++']);
+  const [stdin, setStdin] = useState('');
+  const [expectedOutput, setExpectedOutput] = useState('');
+  const [running, setRunning] = useState(false);
+  const [execResult, setExecResult] = useState(null);
+  const [showHint, setShowHint] = useState(false);
 
   // Add Attempt Modal state
   const [showModal, setShowModal] = useState(false);
@@ -49,6 +102,55 @@ export default function QuestionDetailPage() {
   useEffect(() => {
     loadAll();
   }, [id]);
+
+  const handleLangChange = (newLang) => {
+    setEditorLang(newLang);
+    setCode(STARTER_CODE[newLang] || '');
+    setExecResult(null);
+    setShowHint(false);
+  };
+
+  const handleKeyDown = (e) => {
+    if (e.key === 'Tab') {
+      e.preventDefault();
+      const start = e.target.selectionStart;
+      const end = e.target.selectionEnd;
+      const next = code.substring(0, start) + '    ' + code.substring(end);
+      setCode(next);
+      setTimeout(() => {
+        e.target.selectionStart = e.target.selectionEnd = start + 4;
+      }, 0);
+    }
+  };
+
+  const handleExecute = async (submit) => {
+    setRunning(true);
+    setExecResult(null);
+    setShowHint(false);
+    try {
+      const res = await api.executeCode(id, {
+        language: editorLang,
+        code,
+        stdin,
+        expectedOutput,
+        submit,
+      });
+      setExecResult(res);
+      if (res.attemptRecorded) {
+        await loadAll();
+      }
+    } catch (err) {
+      setExecResult({
+        result: 'OTHER',
+        stdout: '',
+        stderr: err.message,
+        compileOutput: '',
+        hint: 'Check your connection or record the attempt manually.',
+      });
+    } finally {
+      setRunning(false);
+    }
+  };
 
   const updateStatus = async (status) => {
     const res = await api.updateProgress(id, { status });
@@ -163,7 +265,7 @@ export default function QuestionDetailPage() {
               onClick={() => setShowModal(true)}
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition"
             >
-              <Plus className="w-4 h-4" /> Add Attempt
+              <Plus className="w-4 h-4" /> Log Manual Attempt
             </button>
 
             {detail.status !== 'SOLVED' ? (
@@ -188,30 +290,169 @@ export default function QuestionDetailPage() {
         </div>
       </div>
 
-      {/* Main Split: Description/Notes + My Submission History */}
+      {/* Main Split: Compiler / Description / Notes + My Submission History */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        {/* Left: Description & Notes */}
-        <div className="lg:col-span-5 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm flex flex-col">
-          <div className="flex gap-4 border-b border-slate-100 pb-3 mb-4 text-sm font-semibold">
-            <button
-              onClick={() => setTab('description')}
-              className={`pb-1 border-b-2 transition ${
-                tab === 'description' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-slate-500'
-              }`}
-            >
-              Description
-            </button>
-            <button
-              onClick={() => setTab('notes')}
-              className={`pb-1 border-b-2 transition ${
-                tab === 'notes' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-slate-500'
-              }`}
-            >
-              Personal Notes
-            </button>
+        {/* Left: In-App Code Editor, Description & Notes */}
+        <div className="lg:col-span-7 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm flex flex-col">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3 mb-4">
+            <div className="flex gap-4 text-sm font-semibold">
+              <button
+                onClick={() => setTab('compiler')}
+                className={`pb-1 border-b-2 transition flex items-center gap-1.5 ${
+                  tab === 'compiler' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-slate-500'
+                }`}
+              >
+                <Terminal className="w-4 h-4" /> Code &amp; Compile
+              </button>
+              <button
+                onClick={() => setTab('description')}
+                className={`pb-1 border-b-2 transition ${
+                  tab === 'description' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-slate-500'
+                }`}
+              >
+                Description
+              </button>
+              <button
+                onClick={() => setTab('notes')}
+                className={`pb-1 border-b-2 transition ${
+                  tab === 'notes' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-slate-500'
+                }`}
+              >
+                Personal Notes
+              </button>
+            </div>
+
+            {tab === 'compiler' && (
+              <select
+                value={editorLang}
+                onChange={(e) => handleLangChange(e.target.value)}
+                className="text-xs font-semibold bg-slate-100 border border-slate-200 rounded-lg px-2.5 py-1.5 text-slate-800"
+              >
+                <option value="C++">C++ (GCC)</option>
+                <option value="Java">Java (15)</option>
+                <option value="Python">Python 3</option>
+                <option value="JavaScript">JavaScript (Node)</option>
+              </select>
+            )}
           </div>
 
-          {tab === 'description' ? (
+          {tab === 'compiler' ? (
+            <div className="space-y-4">
+              <textarea
+                rows={13}
+                value={code}
+                onChange={(e) => setCode(e.target.value)}
+                onKeyDown={handleKeyDown}
+                spellCheck={false}
+                className="w-full p-4 rounded-xl bg-[#0f172a] text-slate-100 font-mono text-xs leading-relaxed border border-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 resize-y"
+              />
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label className="block text-[11px] font-semibold text-slate-500 mb-1">Custom Input (stdin)</label>
+                  <textarea
+                    rows={2}
+                    value={stdin}
+                    onChange={(e) => setStdin(e.target.value)}
+                    placeholder="e.g., 4&#10;2 7 11 15"
+                    className="w-full p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-xs"
+                  />
+                </div>
+                <div>
+                  <label className="block text-[11px] font-semibold text-slate-500 mb-1">Expected Output (optional)</label>
+                  <textarea
+                    rows={2}
+                    value={expectedOutput}
+                    onChange={(e) => setExpectedOutput(e.target.value)}
+                    placeholder="Leave blank to just run & inspect stdout"
+                    className="w-full p-2.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-xs"
+                  />
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <span className="text-xs text-slate-400">
+                  Tip: Press <kbd className="px-1.5 py-0.5 bg-slate-100 rounded border text-[10px]">Tab</kbd> to indent
+                </span>
+                <div className="flex items-center gap-2.5">
+                  <button
+                    onClick={() => handleExecute(false)}
+                    disabled={running}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition disabled:opacity-50"
+                  >
+                    <Play className="w-3.5 h-3.5" /> {running ? 'Running...' : 'Run Code'}
+                  </button>
+                  <button
+                    onClick={() => handleExecute(true)}
+                    disabled={running}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:opacity-95 text-white text-xs font-semibold shadow-sm transition disabled:opacity-50"
+                  >
+                    <Send className="w-3.5 h-3.5" /> {running ? 'Submitting...' : 'Submit & Record'}
+                  </button>
+                </div>
+              </div>
+
+              {/* Execution Output + Smart Error Hint */}
+              {execResult && (
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <ResultBadge result={execResult.result} />
+                      {execResult.attemptRecorded && (
+                        <span className="text-xs font-semibold text-indigo-600">
+                          Saved as Attempt #{execResult.attemptNumber}
+                        </span>
+                      )}
+                    </div>
+
+                    {execResult.hint && (
+                      <button
+                        onClick={() => setShowHint(!showHint)}
+                        className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-800 text-xs font-semibold transition"
+                      >
+                        <Lightbulb className="w-3.5 h-3.5" />
+                        {showHint ? 'Hide Hint' : 'Get Error Hint'}
+                      </button>
+                    )}
+                  </div>
+
+                  {showHint && execResult.hint && (
+                    <div className="p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed flex items-start gap-2">
+                      <Lightbulb className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+                      <span>{execResult.hint}</span>
+                    </div>
+                  )}
+
+                  {execResult.compileOutput && (
+                    <div>
+                      <div className="text-[11px] font-semibold text-rose-600 mb-1">Compiler Output</div>
+                      <pre className="p-3 rounded-lg bg-rose-950 text-rose-100 font-mono text-xs overflow-x-auto whitespace-pre-wrap">
+                        {execResult.compileOutput}
+                      </pre>
+                    </div>
+                  )}
+
+                  {execResult.stderr && (
+                    <div>
+                      <div className="text-[11px] font-semibold text-rose-600 mb-1">Error Output (stderr)</div>
+                      <pre className="p-3 rounded-lg bg-rose-950 text-rose-100 font-mono text-xs overflow-x-auto whitespace-pre-wrap">
+                        {execResult.stderr}
+                      </pre>
+                    </div>
+                  )}
+
+                  {execResult.stdout !== '' && (
+                    <div>
+                      <div className="text-[11px] font-semibold text-slate-500 mb-1">Output (stdout)</div>
+                      <pre className="p-3 rounded-lg bg-slate-900 text-slate-100 font-mono text-xs overflow-x-auto whitespace-pre-wrap">
+                        {execResult.stdout}
+                      </pre>
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          ) : tab === 'description' ? (
             <div className="space-y-4 text-sm text-slate-600 leading-relaxed flex-1">
               <p>{detail.description}</p>
               <div className="pt-4 border-t border-slate-100 flex flex-wrap gap-3">
@@ -236,14 +477,11 @@ export default function QuestionDetailPage() {
                   </a>
                 )}
               </div>
-              <p className="text-xs text-slate-400 pt-2">
-                Note: External submissions on LeetCode/GFG are logged manually using &ldquo;Add Attempt&rdquo; for accurate audit history.
-              </p>
             </div>
           ) : (
             <div className="flex flex-col flex-1">
               <textarea
-                rows={8}
+                rows={10}
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
                 placeholder="Write your approach, time/space complexity, and edge cases..."
@@ -264,19 +502,18 @@ export default function QuestionDetailPage() {
         </div>
 
         {/* Right: My Submission History */}
-        <div className="lg:col-span-7 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm">
+        <div className="lg:col-span-5 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm">
           <div className="flex items-center justify-between mb-4">
             <h2 className="font-bold text-slate-900 text-base">My Submission History</h2>
             <button
               onClick={() => setShowModal(true)}
               className="text-xs font-semibold text-indigo-600 hover:underline"
             >
-              + Record Attempt
+              + Manual Log
             </button>
           </div>
 
-          {/* Attempt Stats Strip */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
+          <div className="grid grid-cols-2 gap-3 mb-5">
             <div className="bg-slate-50 rounded-xl p-3 border border-slate-100">
               <div className="text-[11px] text-slate-500 font-medium">Total Attempts</div>
               <div className="text-lg font-bold text-slate-900">{history?.totalAttempts ?? 0}</div>
@@ -301,17 +538,16 @@ export default function QuestionDetailPage() {
 
           {(!history || history.attempts.length === 0) ? (
             <div className="text-center py-10 text-sm text-slate-500 border border-dashed border-slate-200 rounded-xl">
-              No submissions recorded for this sheet entry yet.
+              No submissions recorded yet. Run &amp; Submit your code on the left!
             </div>
           ) : (
             <div className="overflow-x-auto">
-              <table className="w-full text-left text-sm">
+              <table className="w-full text-left text-xs sm:text-sm">
                 <thead>
                   <tr className="border-b border-slate-100 text-xs text-slate-400 font-semibold">
-                    <th className="pb-2.5 pr-3">Attempt</th>
-                    <th className="pb-2.5 pr-3">Language</th>
-                    <th className="pb-2.5 pr-3">Result</th>
-                    <th className="pb-2.5 pr-3">Date</th>
+                    <th className="pb-2.5 pr-2">#</th>
+                    <th className="pb-2.5 pr-2">Lang</th>
+                    <th className="pb-2.5 pr-2">Result</th>
                     <th className="pb-2.5">Details</th>
                   </tr>
                 </thead>
@@ -319,14 +555,11 @@ export default function QuestionDetailPage() {
                   {history.attempts.map((a) => (
                     <React.Fragment key={a.id}>
                       <tr className="hover:bg-slate-50/60">
-                        <td className="py-3 pr-3 font-semibold text-slate-700">#{a.attemptNumber}</td>
-                        <td className="py-3 pr-3 text-slate-700">{a.language}</td>
-                        <td className="py-3 pr-3"><ResultBadge result={a.result} /></td>
-                        <td className="py-3 pr-3 text-xs text-slate-500">
-                          {new Date(a.attemptedAt).toLocaleString()}
-                        </td>
+                        <td className="py-3 pr-2 font-semibold text-slate-700">#{a.attemptNumber}</td>
+                        <td className="py-3 pr-2 text-slate-700">{a.language}</td>
+                        <td className="py-3 pr-2"><ResultBadge result={a.result} /></td>
                         <td className="py-3 text-xs text-slate-500">
-                          {a.notes && <span className="block truncate max-w-[180px]" title={a.notes}>{a.notes}</span>}
+                          {a.notes && <span className="block truncate max-w-[140px]" title={a.notes}>{a.notes}</span>}
                           {a.submittedCode && (
                             <button
                               onClick={() => setExpandedCodeId(expandedCodeId === a.id ? null : a.id)}
@@ -339,7 +572,7 @@ export default function QuestionDetailPage() {
                       </tr>
                       {expandedCodeId === a.id && a.submittedCode && (
                         <tr>
-                          <td colSpan={5} className="pb-3">
+                          <td colSpan={4} className="pb-3">
                             <pre className="bg-slate-900 text-slate-100 p-3 rounded-xl text-xs overflow-x-auto">
                               {a.submittedCode}
                             </pre>
@@ -355,12 +588,12 @@ export default function QuestionDetailPage() {
         </div>
       </div>
 
-      {/* Add Attempt Modal */}
+      {/* Manual Add Attempt Modal */}
       {showModal && (
         <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
           <div className="bg-white rounded-2xl w-full max-w-lg p-6 shadow-xl">
             <div className="flex items-center justify-between mb-4">
-              <h3 className="font-bold text-lg text-slate-900">Record Submission Attempt</h3>
+              <h3 className="font-bold text-lg text-slate-900">Record Manual Submission Attempt</h3>
               <button onClick={() => setShowModal(false)} className="text-slate-400 hover:text-slate-700">
                 <X className="w-5 h-5" />
               </button>

@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Code2, Sparkles, ArrowRight } from 'lucide-react';
+import { Code2, ArrowRight, UserX } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 export default function LoginPage() {
-  const { login, demoLogin } = useAuth();
+  const { login, guestLogin } = useAuth();
   const navigate = useNavigate();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -25,11 +25,11 @@ export default function LoginPage() {
     }
   };
 
-  const handleDemo = async () => {
+  const handleGuest = async () => {
     setError('');
     setLoading(true);
     try {
-      await demoLogin();
+      await guestLogin();
       navigate('/');
     } catch (err) {
       setError(err.message);
@@ -52,29 +52,13 @@ export default function LoginPage() {
         </div>
 
         <h2 className="text-lg font-semibold text-slate-800 dark:text-slate-100 mb-1">Welcome back</h2>
-        <p className="text-sm text-slate-500 dark:text-slate-400 mb-6">Sign in to track your sheets, attempts, and accuracy.</p>
+        <p className="text-sm text-slate-500 dark:text-slate-400 mb-6">Sign in with your email and password to save your progress.</p>
 
         {error && (
           <div className="mb-4 p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-sm">
             {error}
           </div>
         )}
-
-        <button
-          type="button"
-          onClick={handleDemo}
-          disabled={loading}
-          className="w-full mb-5 py-2.5 px-4 rounded-xl bg-zinc-900 dark:bg-amber-500 dark:text-zinc-950 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-95 transition shadow-md shadow-indigo-500/20 disabled:opacity-50"
-        >
-          <Sparkles className="w-4 h-4" />
-          Instant Demo Login as Ayush
-        </button>
-
-        <div className="relative flex py-2 items-center mb-5">
-          <div className="flex-grow border-t border-slate-200 dark:border-slate-700"></div>
-          <span className="flex-shrink mx-3 text-xs text-slate-400 uppercase font-medium">or sign in with email</span>
-          <div className="flex-grow border-t border-slate-200 dark:border-slate-700"></div>
-        </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
@@ -84,8 +68,8 @@ export default function LoginPage() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="ayush@strivertracker.dev"
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/30"
+              placeholder="you@example.com"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-zinc-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/30"
             />
           </div>
           <div>
@@ -96,18 +80,37 @@ export default function LoginPage() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••"
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/30"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-zinc-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/30"
             />
           </div>
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-2.5 px-4 rounded-xl bg-slate-900 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:bg-slate-800 transition disabled:opacity-50"
+            className="w-full py-2.5 px-4 rounded-xl bg-zinc-900 dark:bg-amber-500 text-white dark:text-zinc-950 font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-95 transition disabled:opacity-50"
           >
             Sign In
             <ArrowRight className="w-4 h-4" />
           </button>
         </form>
+
+        <div className="relative flex py-4 items-center">
+          <div className="flex-grow border-t border-slate-200 dark:border-zinc-800"></div>
+          <span className="flex-shrink mx-3 text-[11px] text-slate-400 uppercase font-medium">or</span>
+          <div className="flex-grow border-t border-slate-200 dark:border-zinc-800"></div>
+        </div>
+
+        <button
+          type="button"
+          onClick={handleGuest}
+          disabled={loading}
+          className="w-full py-2.5 px-4 rounded-xl border border-slate-200 dark:border-zinc-700 bg-slate-50 dark:bg-zinc-900/70 text-slate-700 dark:text-zinc-200 font-semibold text-sm flex items-center justify-center gap-2 hover:bg-slate-100 dark:hover:bg-zinc-800 transition disabled:opacity-50"
+        >
+          <UserX className="w-4 h-4" />
+          Use without Signup
+        </button>
+        <p className="mt-2 text-center text-[11px] text-slate-400 dark:text-zinc-500">
+          Starts with all progress reset. Progress is not saved without an account.
+        </p>
 
         <p className="mt-6 text-center text-sm text-slate-500 dark:text-slate-400">
           Don&apos;t have an account?{' '}

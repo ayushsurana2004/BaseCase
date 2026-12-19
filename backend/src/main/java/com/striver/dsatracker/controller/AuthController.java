@@ -32,6 +32,11 @@ public class AuthController {
         return authService.demoLogin();
     }
 
+    @PostMapping("/guest")
+    public AuthResponse guestLogin() {
+        return authService.guestLogin();
+    }
+
     @GetMapping("/me")
     public UserDto me(@AuthenticationPrincipal User user) {
         return new UserDto(user.getId(), user.getName(), user.getEmail());

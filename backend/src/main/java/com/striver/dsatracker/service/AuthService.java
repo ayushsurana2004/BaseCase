@@ -52,4 +52,15 @@ public class AuthService {
         String token = jwtService.generateToken(demo.getId(), demo.getEmail());
         return new AuthResponse(token, new UserDto(demo.getId(), demo.getName(), demo.getEmail()));
     }
+
+    public AuthResponse guestLogin() {
+        String id = java.util.UUID.randomUUID().toString().replace("-", "").substring(0, 12);
+        User guest = new User();
+        guest.setName("Guest");
+        guest.setEmail("guest_" + id + "@guest.basecase.local");
+        guest.setPasswordHash(passwordEncoder.encode(java.util.UUID.randomUUID().toString()));
+        guest = userRepository.save(guest);
+        String token = jwtService.generateToken(guest.getId(), guest.getEmail());
+        return new AuthResponse(token, new UserDto(guest.getId(), guest.getName(), guest.getEmail()));
+    }
 }

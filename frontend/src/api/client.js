@@ -3,7 +3,7 @@ const BASE_URL = import.meta.env.VITE_API_URL
   : '/api';
 
 function getToken() {
-  return localStorage.getItem('dsa_token');
+  return localStorage.getItem('dsa_token') || sessionStorage.getItem('dsa_token');
 }
 
 async function request(path, options = {}) {
@@ -25,6 +25,9 @@ async function request(path, options = {}) {
     if (!path.startsWith('/auth/')) {
       localStorage.removeItem('dsa_token');
       localStorage.removeItem('dsa_user');
+      sessionStorage.removeItem('dsa_token');
+      sessionStorage.removeItem('dsa_user');
+      sessionStorage.removeItem('dsa_guest');
       window.location.href = '/login';
     }
   }
@@ -40,7 +43,7 @@ export const api = {
   // Auth
   register: (body) => request('/auth/register', { method: 'POST', body: JSON.stringify(body) }),
   login: (body) => request('/auth/login', { method: 'POST', body: JSON.stringify(body) }),
-  demoLogin: () => request('/auth/demo', { method: 'POST' }),
+  guestLogin: () => request('/auth/guest', { method: 'POST' }),
   me: () => request('/auth/me'),
 
   // Sheets & Questions

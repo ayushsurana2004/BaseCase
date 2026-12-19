@@ -138,12 +138,12 @@ export default function DashboardPage() {
           <div className="h-32 bg-slate-200 rounded-3xl" />
           <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4">
             {[...Array(6)].map((_, i) => (
-              <div key={i} className="h-28 bg-white dark:bg-slate-900 rounded-2xl border border-slate-100 dark:border-slate-800" />
+              <div key={i} className="h-28 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl border border-slate-100 dark:border-indigo-500/20" />
             ))}
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-            <div className="h-36 bg-white dark:bg-slate-900 rounded-2xl" />
-            <div className="h-36 bg-white dark:bg-slate-900 rounded-2xl" />
+            <div className="h-36 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl" />
+            <div className="h-36 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl" />
           </div>
         </div>
       </Layout>
@@ -169,7 +169,7 @@ export default function DashboardPage() {
             Track your progress, sharpen weak patterns, and conquer today&apos;s problems.
           </p>
         </div>
-        <div className="text-xs font-medium text-slate-500 dark:text-slate-400 bg-white dark:bg-slate-900 px-3.5 py-2 rounded-xl border border-slate-200/80 dark:border-slate-700 shadow-sm self-start sm:self-auto">
+        <div className="text-xs font-medium text-slate-500 dark:text-slate-400 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] px-3.5 py-2 rounded-xl border border-slate-200/80 dark:border-slate-700 shadow-sm self-start sm:self-auto">
           {todayStr}
           {range !== 'all' && (
             <span className="ml-2 text-indigo-600 font-semibold">
@@ -226,7 +226,7 @@ export default function DashboardPage() {
 
       {/* 2. Overall Statistics Cards */}
       <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4 mb-6">
-        <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+        <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-4 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
             <span className="w-7 h-7 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center">
               <Layers className="w-3.5 h-3.5" />
@@ -250,7 +250,7 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+        <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-4 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
             <span className="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
               <CheckCircle2 className="w-3.5 h-3.5" />
@@ -263,7 +263,7 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+        <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-4 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
             <span className="w-7 h-7 rounded-lg bg-violet-50 text-violet-600 flex items-center justify-center">
               <Play className="w-3.5 h-3.5" />
@@ -310,7 +310,7 @@ export default function DashboardPage() {
           return (
             <div
               key={s.sheetId}
-              className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm hover:shadow-md transition-all"
+              className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm hover:shadow-md transition-all"
             >
               <div className="flex items-center justify-between mb-3.5">
                 <div className="flex items-center gap-3">
@@ -367,7 +367,7 @@ export default function DashboardPage() {
 
       {/* 4. Difficulty Distribution & 5. Your DSA Pattern Analysis */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 mb-6">
-        <div className="xl:col-span-5 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm flex flex-col justify-between">
+        <div className="xl:col-span-5 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm flex flex-col justify-between">
           <div className="flex items-center justify-between gap-2 mb-5">
             <div className="flex items-center gap-2">
               <BarChart2 className="w-4 h-4 text-indigo-600" />
@@ -409,7 +409,7 @@ export default function DashboardPage() {
                     <strong className="text-slate-900 dark:text-white text-base">{item.solved}</strong> / {item.total}
                   </div>
                   <div className="text-xl font-extrabold text-slate-900 dark:text-white mt-1 mb-2">{item.completionPercent}%</div>
-                  <div className="h-1.5 bg-white dark:bg-slate-900 rounded-full overflow-hidden mb-2">
+                  <div className="h-1.5 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-full overflow-hidden mb-2">
                     <div className={`h-full rounded-full ${cfg.bar}`} style={{ width: `${item.completionPercent}%` }} />
                   </div>
                   <div className="text-[11px] text-slate-500 dark:text-slate-400">
@@ -421,7 +421,7 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        <div className="xl:col-span-7 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+        <div className="xl:col-span-7 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
             <div>
               <h2 className="font-bold text-slate-900 dark:text-white text-base flex items-center gap-2">
@@ -434,13 +434,13 @@ export default function DashboardPage() {
               <div className="inline-flex bg-slate-100 dark:bg-slate-800 p-0.5 rounded-lg text-xs font-medium">
                 <button
                   onClick={() => setTopicView('solved')}
-                  className={`px-2.5 py-1 rounded-md ${topicView === 'solved' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}`}
+                  className={`px-2.5 py-1 rounded-md ${topicView === 'solved' ? 'bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}`}
                 >
                   Solved
                 </button>
                 <button
                   onClick={() => setTopicView('distribution')}
-                  className={`px-2.5 py-1 rounded-md ${topicView === 'distribution' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}`}
+                  className={`px-2.5 py-1 rounded-md ${topicView === 'distribution' ? 'bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400'}`}
                 >
                   Total Qs
                 </button>
@@ -494,7 +494,7 @@ export default function DashboardPage() {
 
       {/* 6. Overall Performance + 7. Topics to Improve + 8. Recent Activity */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <div className="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+        <div className="lg:col-span-4 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
           <div className="flex items-center justify-between mb-4">
             <h2 className="font-bold text-slate-900 dark:text-white text-base">Overall Performance</h2>
             <span
@@ -539,7 +539,7 @@ export default function DashboardPage() {
                 </span>
                 <strong className="text-slate-900 dark:text-white">{overview?.failedSubmissions ?? 0}</strong>
               </div>
-              <div className="flex items-center justify-between pt-1 border-t border-slate-100 dark:border-slate-800">
+              <div className="flex items-center justify-between pt-1 border-t border-slate-100 dark:border-indigo-500/20">
                 <span className="text-slate-500 dark:text-slate-400">Total Submissions</span>
                 <strong className="text-slate-900 dark:text-white">{overview?.totalSubmissions ?? 0}</strong>
               </div>
@@ -551,7 +551,7 @@ export default function DashboardPage() {
           </div>
 
           {attemptStats && (
-            <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-2">
+            <div className="pt-3 border-t border-slate-100 dark:border-indigo-500/20 flex flex-wrap gap-2">
               {Object.entries(attemptStats.byLanguage || {}).map(([lang, m]) => (
                 <span key={lang} className="text-[11px] bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 px-2.5 py-1 rounded-lg text-slate-700 dark:text-slate-300 font-medium">
                   {lang}: <strong>{formatAccuracy(m.accuracyPercent)}</strong> ({m.accepted}/{m.total})
@@ -561,7 +561,7 @@ export default function DashboardPage() {
           )}
         </div>
 
-        <div className="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+        <div className="lg:col-span-4 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
           <div className="flex items-center gap-2 mb-4">
             <AlertTriangle className="w-4 h-4 text-rose-500" />
             <h2 className="font-bold text-slate-900 dark:text-white text-base">Topics to Improve</h2>
@@ -597,7 +597,7 @@ export default function DashboardPage() {
           )}
         </div>
 
-        <div className="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+        <div className="lg:col-span-4 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2">
               <Clock className="w-4 h-4 text-indigo-600" />

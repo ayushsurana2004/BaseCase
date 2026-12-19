@@ -50,7 +50,7 @@ export default function Layout({ children, range, onRangeChange, searchQuery, on
   const initials = user?.name ? user.name.slice(0, 1).toUpperCase() : 'A';
 
   const SidebarContent = () => (
-    <div className="flex flex-col h-full bg-[#13162b] text-slate-300 w-64 select-none">
+    <div className="flex flex-col h-full bg-[#13162b] dark:bg-gradient-to-b dark:from-[#0e1128] dark:via-[#141838] dark:to-[#1a1438] dark:border-r dark:border-indigo-500/15 text-slate-300 w-64 select-none">
       {/* Brand */}
       <div className="flex items-center gap-3 px-6 py-6">
         <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white shadow-lg shadow-indigo-500/30">
@@ -108,7 +108,7 @@ export default function Layout({ children, range, onRangeChange, searchQuery, on
   );
 
   return (
-    <div className="min-h-screen flex bg-[#f4f6fb] dark:bg-[#0b0f19] text-slate-900 dark:text-slate-100 transition-colors">
+    <div className="min-h-screen flex bg-[#f4f6fb] dark:bg-gradient-to-br dark:from-[#0d1025] dark:via-[#111730] dark:to-[#171333] text-slate-900 dark:text-slate-100 transition-colors">
       {/* Desktop Sidebar */}
       <aside className="hidden lg:block shrink-0">
         <div className="sticky top-0 h-screen">
@@ -135,7 +135,7 @@ export default function Layout({ children, range, onRangeChange, searchQuery, on
       {/* Main Column */}
       <div className="flex-1 flex flex-col min-w-0">
         {/* Topbar */}
-        <header className="sticky top-0 z-30 bg-white/90 dark:bg-[#111827]/90 backdrop-blur border-b border-slate-200/80 dark:border-slate-800 px-4 sm:px-8 py-3.5 flex items-center justify-between gap-4">
+        <header className="sticky top-0 z-30 bg-white/90 dark:bg-[#111730]/80 backdrop-blur-md border-b border-slate-200/80 dark:border-indigo-500/20 px-4 sm:px-8 py-3.5 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3 flex-1 max-w-xl">
             <button
               onClick={() => setMobileOpen(true)}

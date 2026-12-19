@@ -23,7 +23,7 @@ export default function SettingsPage() {
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="space-y-6">
-          <div className="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+          <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-6 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
             <h2 className="font-bold text-slate-900 dark:text-white text-base mb-4">Appearance</h2>
             <div className="flex items-center justify-between">
               <div>
@@ -53,7 +53,7 @@ export default function SettingsPage() {
             </div>
           </div>
 
-          <div className="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+          <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-6 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
             <h2 className="font-bold text-slate-900 dark:text-white text-base mb-4">Profile</h2>
             <div className="space-y-3 text-sm">
               <div>
@@ -68,7 +68,7 @@ export default function SettingsPage() {
           </div>
         </div>
 
-        <div className="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+        <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-6 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
           <h2 className="font-bold text-slate-900 dark:text-white text-base mb-4">Active DSA Sheets</h2>
           <div className="space-y-4">
             {sheets.map((s) => (

@@ -250,7 +250,7 @@ export default function QuestionDetailPage() {
       </Link>
 
       {/* Top Header + Compact Submission History Banner */}
-      <div className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm mb-4">
+      <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm mb-4">
         <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
           <div>
             <div className="flex flex-wrap items-center gap-2 mb-1.5">
@@ -411,8 +411,8 @@ export default function QuestionDetailPage() {
       {/* Side-by-Side Split: Left = Description & Notes | Right = Code Editor & Compiler */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Left Pane: Problem Description & Personal Notes */}
-        <div className="lg:col-span-5 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm flex flex-col">
-          <div className="flex items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3 mb-4">
+        <div className="lg:col-span-5 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm flex flex-col">
+          <div className="flex items-center justify-between gap-2 border-b border-slate-100 dark:border-indigo-500/20 pb-3 mb-4">
             <div className="flex gap-4 text-sm font-semibold">
               <button
                 onClick={() => setLeftTab('description')}
@@ -486,8 +486,8 @@ export default function QuestionDetailPage() {
         </div>
 
         {/* Right Pane: Code Editor & Compiler */}
-        <div className="lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm space-y-4">
-          <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
+        <div className="lg:col-span-7 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm space-y-4">
+          <div className="flex items-center justify-between border-b border-slate-100 dark:border-indigo-500/20 pb-3">
             <div className="flex items-center gap-2 font-bold text-slate-900 dark:text-white text-sm">
               <Terminal className="w-4 h-4 text-indigo-600 dark:text-indigo-400" /> Code Editor &amp; Compiler
             </div>

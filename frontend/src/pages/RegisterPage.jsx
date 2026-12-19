@@ -27,8 +27,8 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f4f6fb] dark:bg-[#0b0f19] flex items-center justify-center p-4">
-      <div className="w-full max-w-md bg-white dark:bg-slate-900 rounded-3xl shadow-xl shadow-slate-200/70 border border-slate-100 dark:border-slate-800 p-8">
+    <div className="min-h-screen bg-[#f4f6fb] dark:bg-gradient-to-br dark:from-[#0d1025] dark:via-[#111730] dark:to-[#171333] flex items-center justify-center p-4">
+      <div className="w-full max-w-md bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-3xl shadow-xl shadow-slate-200/70 border border-slate-100 dark:border-indigo-500/20 p-8">
         <div className="flex items-center gap-3 mb-6">
           <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-600 to-purple-600 flex items-center justify-center text-white shadow-lg shadow-indigo-500/25">
             <Code2 className="w-6 h-6" />

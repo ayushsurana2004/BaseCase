@@ -254,7 +254,7 @@ export default function QuestionsPage() {
           <p className="text-sm text-slate-500 dark:text-slate-400">Independent tracking for Striver&apos;s A2Z & Striver&apos;s 180</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <div className="inline-flex bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 p-0.5 rounded-xl text-xs font-semibold">
+          <div className="inline-flex bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] border border-slate-200 dark:border-slate-700 p-0.5 rounded-xl text-xs font-semibold">
             <button
               onClick={() => setViewMode('accordion')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition ${
@@ -276,13 +276,13 @@ export default function QuestionsPage() {
             <>
               <button
                 onClick={expandAll}
-                className="text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
+                className="text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
               >
                 Expand All
               </button>
               <button
                 onClick={collapseAll}
-                className="text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
+                className="text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
               >
                 Collapse All
               </button>
@@ -290,7 +290,7 @@ export default function QuestionsPage() {
           )}
           <button
             onClick={resetFilters}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:text-white bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] border border-slate-200 dark:border-slate-700 px-3 py-2 rounded-xl"
           >
             <RotateCcw className="w-3.5 h-3.5" /> Reset
           </button>
@@ -298,7 +298,7 @@ export default function QuestionsPage() {
       </div>
 
       {/* Compact Progress Summary */}
-      <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm mb-5 flex flex-wrap items-center justify-between gap-4">
+      <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-4 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm mb-5 flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-wrap items-center gap-5 text-sm">
           <span>Showing: <strong className="text-slate-900 dark:text-white">{summary.total}</strong></span>
           <span>Solved: <strong className="text-emerald-600">{summary.solved}</strong></span>
@@ -314,8 +314,8 @@ export default function QuestionsPage() {
       </div>
 
       {/* Sheet Selector Tabs + Filters */}
-      <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200/70 dark:border-slate-800 shadow-sm mb-5 space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-3">
+      <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-4 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm mb-5 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-indigo-500/20 pb-3">
           <div className="flex flex-wrap gap-2">
             {[
               { key: 'all', label: `All Sheets (${a2zCount + s180Count})` },
@@ -340,7 +340,7 @@ export default function QuestionsPage() {
             <button
               onClick={() => setFavOnly(!favOnly)}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
-                favOnly ? 'bg-rose-50 text-rose-600 border-rose-200' : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
+                favOnly ? 'bg-rose-50 text-rose-600 border-rose-200' : 'bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
               }`}
             >
               <Heart className={`w-3.5 h-3.5 ${favOnly ? 'fill-rose-500 text-rose-500' : ''}`} />
@@ -349,7 +349,7 @@ export default function QuestionsPage() {
             <button
               onClick={() => setRevOnly(!revOnly)}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
-                revOnly ? 'bg-amber-50 text-amber-700 border-amber-200' : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
+                revOnly ? 'bg-amber-50 text-amber-700 border-amber-200' : 'bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
               }`}
             >
               <Bookmark className={`w-3.5 h-3.5 ${revOnly ? 'fill-amber-500 text-amber-500' : ''}`} />
@@ -424,11 +424,11 @@ export default function QuestionsPage() {
       </div>
 
       {loading ? (
-        <div className="bg-white dark:bg-slate-900 rounded-2xl p-8 text-center text-sm text-slate-500 dark:text-slate-400 border border-slate-200/70 dark:border-slate-800">
+        <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-8 text-center text-sm text-slate-500 dark:text-slate-400 border border-slate-200/70 dark:border-indigo-500/20">
           Loading questions...
         </div>
       ) : filtered.length === 0 ? (
-        <div className="bg-white dark:bg-slate-900 rounded-2xl p-10 text-center text-sm text-slate-500 dark:text-slate-400 border border-slate-200/70 dark:border-slate-800">
+        <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-10 text-center text-sm text-slate-500 dark:text-slate-400 border border-slate-200/70 dark:border-indigo-500/20">
           No questions match your current filters.
         </div>
       ) : viewMode === 'accordion' ? (
@@ -440,7 +440,7 @@ export default function QuestionsPage() {
             return (
               <div
                 key={ch.key}
-                className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-700 shadow-sm overflow-hidden"
+                className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl border border-slate-200/80 dark:border-slate-700 shadow-sm overflow-hidden"
               >
                 {/* Chapter Header */}
                 <button
@@ -471,14 +471,14 @@ export default function QuestionsPage() {
 
                 {/* Nested Sections / Patterns */}
                 {isChOpen && (
-                  <div className="px-4 pb-4 space-y-2.5 border-t border-slate-100 dark:border-slate-800 pt-3 bg-slate-50/40">
+                  <div className="px-4 pb-4 space-y-2.5 border-t border-slate-100 dark:border-indigo-500/20 pt-3 bg-slate-50/40">
                     {ch.sections.map((sec) => {
                       const isSecOpen = !!openSections[sec.key];
                       const secPct = sec.total === 0 ? 0 : Math.round((sec.solved * 100) / sec.total);
                       return (
                         <div
                           key={sec.key}
-                          className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-700 overflow-hidden"
+                          className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-xl border border-slate-200/80 dark:border-slate-700 overflow-hidden"
                         >
                           <button
                             onClick={() => toggleSection(sec.key)}
@@ -504,10 +504,10 @@ export default function QuestionsPage() {
                           </button>
 
                           {isSecOpen && (
-                            <div className="overflow-x-auto border-t border-slate-100 dark:border-slate-800">
+                            <div className="overflow-x-auto border-t border-slate-100 dark:border-indigo-500/20">
                               <table className="w-full text-left text-sm">
                                 <thead>
-                                  <tr className="bg-slate-50/70 dark:bg-slate-800/60 text-[11px] text-slate-400 font-semibold border-b border-slate-100 dark:border-slate-800">
+                                  <tr className="bg-slate-50/70 dark:bg-slate-800/60 text-[11px] text-slate-400 font-semibold border-b border-slate-100 dark:border-indigo-500/20">
                                     <th className="py-2.5 pl-4 pr-2 w-10">Done</th>
                                     <th className="py-2.5 px-3">Topic / Problem</th>
                                     <th className="py-2.5 px-2 text-center">Difficulty</th>
@@ -627,7 +627,7 @@ export default function QuestionsPage() {
         </div>
       ) : (
         /* Flat List View */
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/70 dark:border-slate-800 shadow-sm overflow-hidden divide-y divide-slate-100 dark:divide-slate-800">
+        <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl border border-slate-200/70 dark:border-indigo-500/20 shadow-sm overflow-hidden divide-y divide-slate-100 dark:divide-slate-800">
           {filtered.map((q) => (
             <div
               key={q.id}
@@ -667,7 +667,7 @@ export default function QuestionsPage() {
                 <select
                   value={q.status}
                   onChange={(e) => changeStatus(q, e.target.value)}
-                  className="text-xs font-semibold rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1 text-slate-700 dark:text-slate-300"
+                  className="text-xs font-semibold rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] px-2 py-1 text-slate-700 dark:text-slate-300"
                 >
                   <option value="NOT_STARTED">Not Started</option>
                   <option value="ATTEMPTED">Attempted</option>

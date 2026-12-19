@@ -36,7 +36,7 @@ export default function AnalyticsPage() {
         <div className="space-y-6">
           {/* Sheet, Difficulty & Language Accuracy Breakdown */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            <div className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+            <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
               <h2 className="font-bold text-slate-900 dark:text-white text-sm mb-3">Sheet-wise Accuracy</h2>
               <div className="space-y-2.5 text-sm">
                 {Object.entries(attemptStats?.bySheet || {}).map(([slug, m]) => (
@@ -50,7 +50,7 @@ export default function AnalyticsPage() {
               </div>
             </div>
 
-            <div className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+            <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
               <h2 className="font-bold text-slate-900 dark:text-white text-sm mb-3">Difficulty-wise Accuracy</h2>
               <div className="space-y-2.5 text-sm">
                 {Object.entries(attemptStats?.byDifficulty || {}).map(([diff, m]) => (
@@ -64,7 +64,7 @@ export default function AnalyticsPage() {
               </div>
             </div>
 
-            <div className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm">
+            <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm">
               <h2 className="font-bold text-slate-900 dark:text-white text-sm mb-3">Language-wise Accuracy</h2>
               <div className="space-y-2.5 text-sm">
                 {Object.entries(attemptStats?.byLanguage || {}).length === 0 ? (
@@ -84,11 +84,11 @@ export default function AnalyticsPage() {
           </div>
 
           {/* Full Topic Table */}
-          <div className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/70 dark:border-slate-800 shadow-sm overflow-x-auto">
+          <div className="bg-white dark:bg-gradient-to-br dark:from-[#151b33] dark:to-[#1b1938] rounded-2xl p-5 border border-slate-200/70 dark:border-indigo-500/20 shadow-sm overflow-x-auto">
             <h2 className="font-bold text-slate-900 dark:text-white text-base mb-4">Complete Topic & Pattern Breakdown</h2>
             <table className="w-full text-left text-sm">
               <thead>
-                <tr className="border-b border-slate-100 dark:border-slate-800 text-xs text-slate-400 font-semibold">
+                <tr className="border-b border-slate-100 dark:border-indigo-500/20 text-xs text-slate-400 font-semibold">
                   <th className="pb-3 pr-4">Topic</th>
                   <th className="pb-3 pr-4">Total Qs</th>
                   <th className="pb-3 pr-4">Solved</th>

@@ -220,18 +220,33 @@ export default function QuestionDetailPage() {
       return;
     }
 
-    // Enter inside {} auto-indents
-    if (e.key === 'Enter' && start === end && code[start - 1] === '{' && code[start] === '}') {
+    // Enter: auto-indent inside {} or preserve/increase current line indentation
+    if (e.key === 'Enter') {
       e.preventDefault();
       const lineStart = code.lastIndexOf('\n', start - 1) + 1;
-      const indentMatch = code.slice(lineStart, start).match(/^\s*/);
+      const beforeCursorOnLine = code.slice(lineStart, start);
+      const indentMatch = beforeCursorOnLine.match(/^\s*/);
       const baseIndent = indentMatch ? indentMatch[0] : '';
-      const innerIndent = baseIndent + '    ';
-      const next = code.substring(0, start) + '\n' + innerIndent + '\n' + baseIndent + code.substring(end);
+
+      if (start === end && code[start - 1] === '{' && code[start] === '}') {
+        const innerIndent = baseIndent + '    ';
+        const next = code.substring(0, start) + '\n' + innerIndent + '\n' + baseIndent + code.substring(end);
+        updateCode(next);
+        setTimeout(() => {
+          el.selectionStart = el.selectionEnd = start + 1 + innerIndent.length;
+        }, 0);
+        return;
+      }
+
+      const trimmedBefore = beforeCursorOnLine.trimEnd();
+      const shouldIndent =
+        trimmedBefore.endsWith('{') ||
+        (editorLang === 'Python' && trimmedBefore.endsWith(':'));
+      const nextIndent = shouldIndent ? baseIndent + '    ' : baseIndent;
+      const next = code.substring(0, start) + '\n' + nextIndent + code.substring(end);
       updateCode(next);
       setTimeout(() => {
-        const pos = start + 1 + innerIndent.length;
-        el.selectionStart = el.selectionEnd = pos;
+        el.selectionStart = el.selectionEnd = start + 1 + nextIndent.length;
       }, 0);
     }
   };

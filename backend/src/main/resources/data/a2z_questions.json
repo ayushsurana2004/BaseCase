@@ -14,8 +14,8 @@
     "description": "Read an integer or character from standard input and print it to standard output.\n\nExample 1:\nInput: x = 7\nOutput: 7\n\nConstraints:\n• -10^9 <= x <= 10^9",
     "sampleInput": "7",
     "sampleOutput": "7",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"userInputOutput\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int userInputOutput(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int userInputOutput(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def userInputOutput(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    userInputOutput(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 2,
@@ -32,8 +32,8 @@
     "description": "Given a data type name (\"Character\", \"Integer\", \"Long\", \"Float\", \"Double\"), return its size in bytes.\n\nExample 1:\nInput: type = \"Integer\"\nOutput: 4\n\nExample 2:\nInput: type = \"Double\"\nOutput: 8\n\nConstraints:\n• type is one of the 5 standard primitive types.",
     "sampleInput": "Integer",
     "sampleOutput": "4",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"dataTypes\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int dataTypes(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int dataTypes(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def dataTypes(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    dataTypes(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 3,
@@ -50,8 +50,8 @@
     "description": "Given two integers n and m, compare them and print \"lesser\" if n < m, \"greater\" if n > m, or \"equal\" if n == m.\n\nExample 1:\nInput: n = 4, m = 8\nOutput: lesser\n\nExample 2:\nInput: n = 8, m = 8\nOutput: equal\n\nConstraints:\n• -10^9 <= n, m <= 10^9",
     "sampleInput": "4\n8",
     "sampleOutput": "lesser",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"ifElseStatements\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int ifElseStatements(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int ifElseStatements(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def ifElseStatements(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    ifElseStatements(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 4,
@@ -68,8 +68,8 @@
     "description": "Given an integer choice (1 for circle, 2 for rectangle) and dimensions, compute the area: pi * r^2 for circle, l * b for rectangle.\n\nExample 1:\nInput: choice = 1, r = 5\nOutput: 78.5398\n\nExample 2:\nInput: choice = 2, l = 5, b = 10\nOutput: 50\n\nConstraints:\n• 1 <= r, l, b <= 10^4",
     "sampleInput": "2\n5 10",
     "sampleOutput": "50",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"switchStatement\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int switchStatement(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int switchStatement(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def switchStatement(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    switchStatement(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 5,
@@ -86,8 +86,8 @@
     "description": "Given an integer n, print the n-th Fibonacci number (1-indexed: F(1)=1, F(2)=1) using a for loop.\n\nExample 1:\nInput: n = 6\nOutput: 8\nExplanation: 1, 1, 2, 3, 5, 8.\n\nConstraints:\n• 1 <= n <= 45",
     "sampleInput": "6",
     "sampleOutput": "8",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"forLoops\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int forLoops(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int forLoops(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def forLoops(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    forLoops(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 6,
@@ -104,8 +104,8 @@
     "description": "Given an integer n, print its multiplication table from 10 down to 1 in reverse order using a while loop.\n\nExample 1:\nInput: n = 2\nOutput: 20 18 16 14 12 10 8 6 4 2\n\nConstraints:\n• 1 <= n <= 1000",
     "sampleInput": "2",
     "sampleOutput": "20 18 16 14 12 10 8 6 4 2",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"whileLoops\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int whileLoops(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int whileLoops(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def whileLoops(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    whileLoops(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 7,
@@ -122,8 +122,8 @@
     "description": "Given two integers a and b, return [a + 1, b + 2] where a is passed by value (incremented in helper) and b is passed by reference.\n\nExample 1:\nInput: a = 1, b = 2\nOutput: [2, 4]\n\nConstraints:\n• 1 <= a, b <= 10^5",
     "sampleInput": "1\n2",
     "sampleOutput": "[2,4]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"functionsPassByReferenceAndValue\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int functionsPassByReferenceAndValue(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int functionsPassByReferenceAndValue(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def functionsPassByReferenceAndValue(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    functionsPassByReferenceAndValue(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 8,
@@ -140,8 +140,8 @@
     "description": "Given an integer N, return the number of digits in N that evenly divide N (or total digit count).\n\nExample 1:\nInput: N = 12345\nOutput: 5\n\nConstraints:\n• 1 <= N <= 10^9",
     "sampleInput": "12345",
     "sampleOutput": "5",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"countDigits\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int countDigits(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int countDigits(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def countDigits(self, n: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    countDigits(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 9,
@@ -194,8 +194,8 @@
     "description": "Given two positive integers a and b, find their Greatest Common Divisor (GCD / HCF) using the Euclidean Algorithm.\n\nExample 1:\nInput: a = 20, b = 15\nOutput: 5\n\nConstraints:\n• 1 <= a, b <= 10^9",
     "sampleInput": "20\n15",
     "sampleOutput": "5",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"gcd\",\"params\":[{\"name\":\"a\",\"type\":\"integer\"},{\"name\":\"b\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int gcd(int a, int b) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int gcd(int a, int b) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def gcd(self, a: int, b: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    gcd(a, b) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 12,
@@ -212,8 +212,8 @@
     "description": "Given an integer n, check if it is an Armstrong number (sum of each digit raised to the power of total digits equals n).\n\nExample 1:\nInput: n = 153\nOutput: true\nExplanation: 1^3 + 5^3 + 3^3 = 153.\n\nConstraints:\n• 0 <= n <= 10^9",
     "sampleInput": "153",
     "sampleOutput": "true",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"isArmstrong\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"boolean\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    bool isArmstrong(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public boolean isArmstrong(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def isArmstrong(self, n: int) -> bool:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    isArmstrong(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 13,
@@ -230,8 +230,8 @@
     "description": "Given an integer N, print all positive divisors of N in ascending order.\n\nExample 1:\nInput: N = 36\nOutput: [1, 2, 3, 4, 6, 9, 12, 18, 36]\n\nExample 2:\nInput: N = 12\nOutput: [1, 2, 3, 4, 6, 12]\n\nConstraints:\n• 1 <= N <= 10^9",
     "sampleInput": "36",
     "sampleOutput": "[1,2,3,4,6,9,12,18,36]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"printDivisors\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> printDivisors(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] printDivisors(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def printDivisors(self, n: int) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    printDivisors(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 14,
@@ -248,8 +248,8 @@
     "description": "Given an integer n, determine whether n is a prime number in O(sqrt(n)) time.\n\nExample 1:\nInput: n = 17\nOutput: true\n\nExample 2:\nInput: n = 12\nOutput: false\n\nConstraints:\n• 1 <= n <= 10^9",
     "sampleInput": "17",
     "sampleOutput": "true",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"isPrime\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"boolean\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    bool isPrime(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public boolean isPrime(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def isPrime(self, n: int) -> bool:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    isPrime(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 15,
@@ -266,8 +266,8 @@
     "description": "Given an integer N, print numbers from 1 to N without using any loop (using recursion).\n\nExample 1:\nInput: N = 5\nOutput: 1 2 3 4 5\n\nConstraints:\n• 1 <= N <= 1000",
     "sampleInput": "5",
     "sampleOutput": "1 2 3 4 5",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"print1ToNWithoutLoop\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int print1ToNWithoutLoop(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int print1ToNWithoutLoop(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def print1ToNWithoutLoop(self, n: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    print1ToNWithoutLoop(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 16,
@@ -284,8 +284,8 @@
     "description": "Given an integer N, print numbers from N down to 1 without using any loop (using recursion).\n\nExample 1:\nInput: N = 5\nOutput: 5 4 3 2 1\n\nConstraints:\n• 1 <= N <= 1000",
     "sampleInput": "5",
     "sampleOutput": "5 4 3 2 1",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"printNTo1WithoutLoop\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int printNTo1WithoutLoop(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int printNTo1WithoutLoop(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def printNTo1WithoutLoop(self, n: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    printNTo1WithoutLoop(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 17,
@@ -302,8 +302,8 @@
     "description": "Given an integer N, find the sum of the first N natural numbers using recursion.\n\nExample 1:\nInput: N = 5\nOutput: 15\nExplanation: 1 + 2 + 3 + 4 + 5 = 15.\n\nConstraints:\n• 1 <= N <= 10^4",
     "sampleInput": "5",
     "sampleOutput": "15",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"sumFirstN\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int sumFirstN(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int sumFirstN(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def sumFirstN(self, n: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    sumFirstN(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 18,
@@ -320,8 +320,8 @@
     "description": "Given an integer N, return N! (factorial of N) using recursion.\n\nExample 1:\nInput: N = 5\nOutput: 120\n\nConstraints:\n• 0 <= N <= 20",
     "sampleInput": "5",
     "sampleOutput": "120",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"factorial\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"long\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    long long factorial(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public long factorial(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def factorial(self, n: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    factorial(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 19,
@@ -338,8 +338,8 @@
     "description": "Given an array arr of size N, reverse the array in-place.\n\nExample 1:\nInput: arr = [1, 2, 3, 4, 5]\nOutput: [5, 4, 3, 2, 1]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[1,2,3,4,5]",
     "sampleOutput": "[5,4,3,2,1]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"reverseArray\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> reverseArray(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] reverseArray(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def reverseArray(self, arr: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    reverseArray(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 20,
@@ -392,8 +392,8 @@
     "description": "Given an array arr of size N, count the frequency of each distinct element in the array.\n\nExample 1:\nInput: arr = [10, 5, 10, 15, 10, 5]\nOutput: {10: 3, 5: 2, 15: 1}\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[10,5,10,15,10,5]",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"countFrequencyOfEachElement\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int countFrequencyOfEachElement(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int countFrequencyOfEachElement(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def countFrequencyOfEachElement(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    countFrequencyOfEachElement(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 23,
@@ -428,8 +428,8 @@
     "description": "Given an array of integers nums of size N, sort the array in ascending order using Selection Sort.\n\nExample 1:\nInput: nums = [13, 46, 24, 52, 20, 9]\nOutput: [9, 13, 20, 24, 46, 52]\n\nConstraints:\n• 1 <= N <= 10^4",
     "sampleInput": "[13,46,24,52,20,9]",
     "sampleOutput": "[9,13,20,24,46,52]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"selectionSort\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> selectionSort(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] selectionSort(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def selectionSort(self, nums: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    selectionSort(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 25,
@@ -446,8 +446,8 @@
     "description": "Given an array of integers nums of size N, sort the array in ascending order using Bubble Sort.\n\nExample 1:\nInput: nums = [13, 46, 24, 52, 20, 9]\nOutput: [9, 13, 20, 24, 46, 52]\n\nConstraints:\n• 1 <= N <= 10^4",
     "sampleInput": "[13,46,24,52,20,9]",
     "sampleOutput": "[9,13,20,24,46,52]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"bubbleSort\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> bubbleSort(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] bubbleSort(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def bubbleSort(self, nums: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    bubbleSort(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 26,
@@ -464,8 +464,8 @@
     "description": "Given an array of integers nums of size N, sort the array in ascending order using Insertion Sort.\n\nExample 1:\nInput: nums = [13, 46, 24, 52, 20, 9]\nOutput: [9, 13, 20, 24, 46, 52]\n\nConstraints:\n• 1 <= N <= 10^4",
     "sampleInput": "[13,46,24,52,20,9]",
     "sampleOutput": "[9,13,20,24,46,52]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"insertionSort\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> insertionSort(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] insertionSort(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def insertionSort(self, nums: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    insertionSort(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 27,
@@ -482,8 +482,8 @@
     "description": "Given an array of integers nums of size N, sort the array in ascending order using Merge Sort (O(N log N) time).\n\nExample 1:\nInput: nums = [4, 2, 1, 6, 7]\nOutput: [1, 2, 4, 6, 7]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[4,2,1,6,7]",
     "sampleOutput": "[1,2,4,6,7]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"mergeSort\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> mergeSort(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] mergeSort(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def mergeSort(self, nums: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    mergeSort(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 28,
@@ -500,8 +500,8 @@
     "description": "Given an array of integers nums of size N, sort the array in ascending order using Quick Sort.\n\nExample 1:\nInput: nums = [4, 6, 2, 5, 7, 9, 1, 3]\nOutput: [1, 2, 3, 4, 5, 6, 7, 9]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[4,6,2,5,7,9,1,3]",
     "sampleOutput": "[1,2,3,4,5,6,7,9]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"quickSort\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> quickSort(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] quickSort(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def quickSort(self, nums: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    quickSort(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 29,
@@ -518,8 +518,8 @@
     "description": "Given an array arr of size N, find and return the largest element in the array.\n\nExample 1:\nInput: arr = [2, 5, 1, 3, 0]\nOutput: 5\n\nExample 2:\nInput: arr = [8, 10, 5, 7, 9]\nOutput: 10\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[2,5,1,3,0]",
     "sampleOutput": "5",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"largestElement\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int largestElement(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int largestElement(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def largestElement(self, arr: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    largestElement(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 30,
@@ -536,8 +536,8 @@
     "description": "Given an array arr of size N, find the second largest distinct element in the array without sorting. Return -1 if it does not exist.\n\nExample 1:\nInput: arr = [12, 35, 1, 10, 34, 1]\nOutput: 34\n\nExample 2:\nInput: arr = [10, 10, 10]\nOutput: -1\n\nConstraints:\n• 2 <= N <= 10^5",
     "sampleInput": "[12,35,1,10,34,1]",
     "sampleOutput": "34",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"secondLargest\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int secondLargest(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int secondLargest(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def secondLargest(self, arr: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    secondLargest(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 31,
@@ -590,8 +590,8 @@
     "description": "Given an integer array nums of size N, left rotate the array by one position in-place.\n\nExample 1:\nInput: nums = [1, 2, 3, 4, 5]\nOutput: [2, 3, 4, 5, 1]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[1,2,3,4,5]",
     "sampleOutput": "[2,3,4,5,1]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"rotateArrayByOne\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> rotateArrayByOne(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] rotateArrayByOne(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def rotateArrayByOne(self, nums: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    rotateArrayByOne(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 34,
@@ -644,8 +644,8 @@
     "description": "Given an array arr of size N and an integer num, find the 0-based index of the first occurrence of num in arr, or return -1 if not found.\n\nExample 1:\nInput: arr = [1, 2, 3, 4, 5], num = 3\nOutput: 2\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[1,2,3,4,5]\n3",
     "sampleOutput": "2",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"linearSearch\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"num\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int linearSearch(vector<int>& arr, int num) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int linearSearch(int[] arr, int num) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def linearSearch(self, arr: list[int], num: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    linearSearch(arr, num) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 37,
@@ -662,8 +662,8 @@
     "description": "Given two sorted arrays a[] and b[], return an array containing the union of both arrays (all distinct elements present in either array in sorted order).\n\nExample 1:\nInput: a = [1, 2, 3, 4, 5], b = [2, 3, 4, 4, 5, 6]\nOutput: [1, 2, 3, 4, 5, 6]\n\nConstraints:\n• 1 <= n, m <= 10^5",
     "sampleInput": "[1,2,3,4,5]\n[2,3,4,4,5,6]",
     "sampleOutput": "[1,2,3,4,5,6]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findUnion\",\"params\":[{\"name\":\"a\",\"type\":\"integer[]\"},{\"name\":\"b\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> findUnion(vector<int>& a, vector<int>& b) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] findUnion(int[] a, int[] b) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findUnion(self, a: list[int], b: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findUnion(a, b) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 38,
@@ -734,8 +734,8 @@
     "description": "Given an array arr of size N containing non-negative integers and an integer K, find the length of the longest subarray with sum equal to K using Two Pointers / Sliding Window.\n\nExample 1:\nInput: arr = [10, 5, 2, 7, 1, 9], K = 15\nOutput: 4\nExplanation: Subarray [5, 2, 7, 1] has sum 15 and length 4.\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[10,5,2,7,1,9]\n15",
     "sampleOutput": "4",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"longestSubarrayWithSumK\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int longestSubarrayWithSumK(vector<int>& arr, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int longestSubarrayWithSumK(int[] arr, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def longestSubarrayWithSumK(self, arr: list[int], k: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    longestSubarrayWithSumK(arr, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 42,
@@ -752,8 +752,8 @@
     "description": "Given an array arr of size N containing positive, negative, and zero integers, and an integer K, find the length of the longest subarray whose sum equals K.\n\nExample 1:\nInput: arr = [-1, 1, 1], K = 1\nOutput: 3\n\nExample 2:\nInput: arr = [10, 5, 2, 7, 1, 9], K = 15\nOutput: 4\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[-1,1,1]\n1",
     "sampleOutput": "3",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"longestSubarraySumK\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int longestSubarraySumK(vector<int>& arr, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int longestSubarraySumK(int[] arr, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def longestSubarraySumK(self, arr: list[int], k: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    longestSubarraySumK(arr, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 43,
@@ -842,8 +842,8 @@
     "description": "Given an integer array nums, find and print the contiguous subarray that has the maximum sum.\n\nExample 1:\nInput: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]\nOutput: [4, -1, 2, 1]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[-2,1,-3,4,-1,2,1,-5,4]",
     "sampleOutput": "[4,-1,2,1]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"maxSubarray\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> maxSubarray(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] maxSubarray(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def maxSubarray(self, nums: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    maxSubarray(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 48,
@@ -914,8 +914,8 @@
     "description": "Given an array arr of size N, find all leaders in the array. An element is a leader if it is greater than or equal to all elements to its right.\n\nExample 1:\nInput: arr = [16, 17, 4, 3, 5, 2]\nOutput: [17, 5, 2]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[16,17,4,3,5,2]",
     "sampleOutput": "[17,5,2]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"leaders\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> leaders(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] leaders(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def leaders(self, arr: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    leaders(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 52,
@@ -1094,8 +1094,8 @@
     "description": "Given an array arr containing both positive and negative integers, find the length of the longest subarray with a sum equal to 0.\n\nExample 1:\nInput: arr = [15, -2, 2, -8, 1, 7, 10, 23]\nOutput: 5\nExplanation: The longest subarray with sum 0 is [-2, 2, -8, 1, 7].\n\nExample 2:\nInput: arr = [2, 10, 4]\nOutput: 0\nExplanation: There is no subarray with sum 0.\n\nConstraints:\n• 1 <= arr.length <= 10^5\n• -10^5 <= arr[i] <= 10^5",
     "sampleInput": "[15,-2,2,-8,1,7,10,23]",
     "sampleOutput": "5",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"maxLenZeroSum\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int maxLenZeroSum(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int maxLenZeroSum(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def maxLenZeroSum(self, arr: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    maxLenZeroSum(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 62,
@@ -1112,8 +1112,8 @@
     "description": "Given an array of integers nums and an integer k, return the total number of subarrays whose bitwise XOR of all elements equals k.\n\nExample 1:\nInput: nums = [4, 2, 2, 6, 4], k = 6\nOutput: 4\nExplanation: The subarrays having XOR equal to 6 are [4, 2], [4, 2, 2, 6, 4], [2, 2, 6], and [6].\n\nExample 2:\nInput: nums = [5, 6, 7, 8, 9], k = 5\nOutput: 2\n\nConstraints:\n• 1 <= nums.length <= 10^5\n• 0 <= nums[i], k <= 10^9",
     "sampleInput": "[4,2,2,6,4]\n6",
     "sampleOutput": "4",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"subarraysWithXorK\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int subarraysWithXorK(vector<int>& nums, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int subarraysWithXorK(int[] nums, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def subarraysWithXorK(self, nums: list[int], k: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    subarraysWithXorK(nums, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 63,
@@ -1166,8 +1166,8 @@
     "description": "Given an unsorted array of size N with elements from 1 to N. One number A is missing and one number B occurs twice. Find [B, A] (repeating and missing) in O(N) time and O(1) space.\n\nExample 1:\nInput: arr = [3, 1, 2, 5, 3]\nOutput: [3, 4]\n\nConstraints:\n• 2 <= N <= 10^5",
     "sampleInput": "[3,1,2,5,3]",
     "sampleOutput": "[3,4]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findMissingRepeating\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> findMissingRepeating(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] findMissingRepeating(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findMissingRepeating(self, arr: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findMissingRepeating(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 66,
@@ -1184,8 +1184,8 @@
     "description": "Given an array of integers nums of size N, find the total number of inversions in the array.\n\nTwo elements nums[i] and nums[j] form an inversion if nums[i] > nums[j] and i < j.\n\nExample 1:\nInput: nums = [2, 4, 1, 3, 5]\nOutput: 3\nExplanation: The inversions are (2, 1), (4, 1), and (4, 3).\n\nExample 2:\nInput: nums = [5, 4, 3, 2, 1]\nOutput: 10\nExplanation: Every pair (i, j) with i < j is an inversion.\n\nConstraints:\n• 1 <= N <= 10^5\n• 1 <= nums[i] <= 10^9",
     "sampleInput": "[2,4,1,3,5]",
     "sampleOutput": "3",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"countInversions\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int countInversions(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int countInversions(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def countInversions(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    countInversions(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 67,
@@ -1256,8 +1256,8 @@
     "description": "Given a sorted array arr of size N and an integer x, find the smallest index i such that arr[i] >= x. Return N if no such index exists.\n\nExample 1:\nInput: arr = [1, 2, 2, 3], x = 2\nOutput: 1\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[1,2,2,3]\n2",
     "sampleOutput": "1",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"lowerBound\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"x\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int lowerBound(vector<int>& arr, int x) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int lowerBound(int[] arr, int x) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def lowerBound(self, arr: list[int], x: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    lowerBound(arr, x) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 71,
@@ -1274,8 +1274,8 @@
     "description": "Given a sorted array arr of size N and an integer x, find the smallest index i such that arr[i] > x. Return N if no such index exists.\n\nExample 1:\nInput: arr = [1, 2, 2, 3], x = 2\nOutput: 3\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[1,2,2,3]\n2",
     "sampleOutput": "3",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"upperBound\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"x\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int upperBound(vector<int>& arr, int x) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int upperBound(int[] arr, int x) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def upperBound(self, arr: list[int], x: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    upperBound(arr, x) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 72,
@@ -1310,8 +1310,8 @@
     "description": "Given a sorted array arr of size N and an integer x, find the floor (largest element <= x) and ceiling (smallest element >= x) of x. Use -1 if either does not exist.\n\nExample 1:\nInput: arr = [3, 4, 4, 7, 8, 10], x = 5\nOutput: [4, 7]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[3,4,4,7,8,10]\n5",
     "sampleOutput": "[4,7]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"getFloorAndCeil\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"x\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> getFloorAndCeil(vector<int>& arr, int x) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] getFloorAndCeil(int[] arr, int x) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def getFloorAndCeil(self, arr: list[int], x: int) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    getFloorAndCeil(arr, x) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 74,
@@ -1346,8 +1346,8 @@
     "description": "Given a sorted array arr of size N and a target x, count the number of occurrences of x in O(log N) time.\n\nExample 1:\nInput: arr = [1, 1, 2, 2, 2, 2, 3], x = 2\nOutput: 4\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[1,1,2,2,2,2,3]\n2",
     "sampleOutput": "4",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"countOccurrences\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"x\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int countOccurrences(vector<int>& arr, int x) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int countOccurrences(int[] arr, int x) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def countOccurrences(self, arr: list[int], x: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    countOccurrences(arr, x) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 76,
@@ -1418,8 +1418,8 @@
     "description": "Given a strictly increasing sorted array that has been right-rotated K times, find the value of K in O(log N) time.\n\nExample 1:\nInput: arr = [4, 5, 6, 7, 0, 1, 2, 3]\nOutput: 4\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[4,5,6,7,0,1,2,3]",
     "sampleOutput": "4",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findKRotation\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int findKRotation(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int findKRotation(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findKRotation(self, arr: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findKRotation(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 80,
@@ -1490,8 +1490,8 @@
     "description": "You are given two positive integers n and m. Find the n-th root of m. If the n-th root is not an integer, return -1.\n\nExample 1:\nInput: n = 3, m = 27\nOutput: 3\nExplanation: 3^3 = 27.\n\nExample 2:\nInput: n = 4, m = 69\nOutput: -1\nExplanation: 4th root of 69 is not an integer.\n\nConstraints:\n• 1 <= n <= 30\n• 1 <= m <= 10^9",
     "sampleInput": "3\n27",
     "sampleOutput": "3",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"nthRoot\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"},{\"name\":\"m\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int nthRoot(int n, int m) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int nthRoot(int n, int m) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def nthRoot(self, n: int, m: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    nthRoot(n, m) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 84,
@@ -1598,8 +1598,8 @@
     "description": "You are given an array stalls of size N representing the positions of stalls along a straight line, and an integer k representing the number of aggressive cows. Assign stalls to k cows such that the minimum distance between any two cows is as large as possible. Return the largest possible minimum distance.\n\nExample 1:\nInput: stalls = [1, 2, 4, 8, 9], k = 3\nOutput: 3\nExplanation: Place cows at positions 1, 4, and 8 (or 9). Minimum distance is 3.\n\nExample 2:\nInput: stalls = [10, 1, 2, 7, 5], k = 3\nOutput: 4\n\nConstraints:\n• 2 <= N <= 10^5\n• 2 <= k <= N\n• 0 <= stalls[i] <= 10^9",
     "sampleInput": "[1,2,4,8,9]\n3",
     "sampleOutput": "3",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"aggressiveCows\",\"params\":[{\"name\":\"stalls\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int aggressiveCows(vector<int>& stalls, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int aggressiveCows(int[] stalls, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def aggressiveCows(self, stalls: list[int], k: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    aggressiveCows(stalls, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 90,
@@ -1616,8 +1616,8 @@
     "description": "Given an array pages where pages[i] is the number of pages in the i-th book, and m students. Allocate books in contiguous order such that each student gets at least one book, and the maximum number of pages assigned to any student is minimized. Return -1 if allocation is not possible.\n\nExample 1:\nInput: pages = [12, 34, 67, 90], m = 2\nOutput: 113\nExplanation: Allocation [12, 34, 67] and [90] gives max pages = 113.\n\nExample 2:\nInput: pages = [15, 17, 20], m = 5\nOutput: -1\n\nConstraints:\n• 1 <= N <= 10^5\n• 1 <= pages[i] <= 10^6",
     "sampleInput": "[12,34,67,90]\n2",
     "sampleOutput": "113",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findPages\",\"params\":[{\"name\":\"pages\",\"type\":\"integer[]\"},{\"name\":\"m\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int findPages(vector<int>& pages, int m) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int findPages(int[] pages, int m) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findPages(self, pages: list[int], m: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findPages(pages, m) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 91,
@@ -1652,8 +1652,8 @@
     "description": "Given an array boards of length N where boards[i] is the length of the i-th board, and K painters. Each painter takes 1 unit of time to paint 1 unit of board and can only paint contiguous boards. Find the minimum time to paint all boards.\n\nExample 1:\nInput: boards = [10, 20, 30, 40], K = 2\nOutput: 60\nExplanation: Painter 1 paints [10, 20, 30] (60), Painter 2 paints [40] (40).\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[10,20,30,40]\n2",
     "sampleOutput": "60",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"paintersPartition\",\"params\":[{\"name\":\"boards\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int paintersPartition(vector<int>& boards, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int paintersPartition(int[] boards, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def paintersPartition(self, boards: list[int], k: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    paintersPartition(boards, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 93,
@@ -1670,8 +1670,8 @@
     "description": "Given a sorted array stations of N gas station positions on a number line, and an integer K representing additional gas stations to add. Minimize the maximum distance between adjacent gas stations and return it.\n\nExample 1:\nInput: stations = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], K = 9\nOutput: 0.50\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[1,2,3,4,5,6,7,8,9,10]\n9",
     "sampleOutput": "0.5",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"minimiseMaxDistance\",\"params\":[{\"name\":\"stations\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"double\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    double minimiseMaxDistance(vector<int>& stations, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public double minimiseMaxDistance(int[] stations, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def minimiseMaxDistance(self, stations: list[int], k: int) -> float:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    minimiseMaxDistance(stations, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 94,
@@ -1706,8 +1706,8 @@
     "description": "Given two sorted arrays arr1 and arr2 of sizes N and M, and an integer K. Find the K-th smallest element (1-indexed) of the combined sorted array in O(log(min(N, M))) time.\n\nExample 1:\nInput: arr1 = [2, 3, 6, 7, 9], arr2 = [1, 4, 8, 10], K = 5\nOutput: 6\n\nConstraints:\n• 1 <= N, M <= 10^5",
     "sampleInput": "[2,3,6,7,9]\n[1,4,8,10]\n5",
     "sampleOutput": "6",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"kthElement\",\"params\":[{\"name\":\"arr1\",\"type\":\"integer[]\"},{\"name\":\"arr2\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int kthElement(vector<int>& arr1, vector<int>& arr2, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int kthElement(int[] arr1, int[] arr2, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def kthElement(self, arr1: list[int], arr2: list[int], k: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    kthElement(arr1, arr2, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 96,
@@ -1724,8 +1724,8 @@
     "description": "Given a boolean 2D array mat of size N x M where each row is sorted (0s followed by 1s), find the 0-based index of the first row that contains the maximum number of 1s. Return -1 if no row has a 1.\n\nExample 1:\nInput: mat = [[0, 1, 1, 1], [0, 0, 1, 1], [1, 1, 1, 1], [0, 0, 0, 0]]\nOutput: 2\n\nConstraints:\n• 1 <= N, M <= 10^3",
     "sampleInput": "[[0,1,1,1],[0,0,1,1],[1,1,1,1],[0,0,0,0]]",
     "sampleOutput": "2",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"rowWithMax1s\",\"params\":[{\"name\":\"mat\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int rowWithMax1s(vector<vector<int>>& mat) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int rowWithMax1s(int[][] mat) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def rowWithMax1s(self, mat: list[list[int]]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    rowWithMax1s(mat) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 97,
@@ -1796,8 +1796,8 @@
     "description": "Given a row-wise sorted matrix of size R x C where R and C are always odd, find the median of the matrix.\n\nExample 1:\nInput: matrix = [[1, 3, 5], [2, 6, 9], [3, 6, 9]]\nOutput: 5\nExplanation: Sorted elements are [1, 2, 3, 3, 5, 6, 6, 9, 9]. The median is 5.\n\nConstraints:\n• 1 <= R, C <= 400\n• 1 <= matrix[i][j] <= 10^9",
     "sampleInput": "[[1,3,5],[2,6,9],[3,6,9]]",
     "sampleOutput": "5",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"matrixMedian\",\"params\":[{\"name\":\"matrix\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int matrixMedian(vector<vector<int>>& matrix) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int matrixMedian(int[][] matrix) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def matrixMedian(self, matrix: list[list[int]]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    matrixMedian(matrix) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 101,
@@ -2012,8 +2012,8 @@
     "description": "Given a string s of lowercase English letters and an integer k, count all possible substrings that have exactly k distinct characters.\n\nExample 1:\nInput: s = \"aba\", k = 2\nOutput: 3\nExplanation: \"ab\", \"ba\", \"aba\".\n\nConstraints:\n• 1 <= s.length <= 10^5",
     "sampleInput": "\"aba\"\n2",
     "sampleOutput": "3",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"countSubstringsWithKDistinct\",\"params\":[{\"name\":\"s\",\"type\":\"string\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int countSubstringsWithKDistinct(string s, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int countSubstringsWithKDistinct(String s, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def countSubstringsWithKDistinct(self, s: str, k: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    countSubstringsWithKDistinct(s, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 113,
@@ -2066,8 +2066,8 @@
     "description": "Given an array arr of size N, construct a singly linked list from the elements in order and return its head.\n\nExample 1:\nInput: arr = [1, 2, 3, 4, 5]\nOutput: 1 -> 2 -> 3 -> 4 -> 5\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[1,2,3,4,5]",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"introductionToLinkedList\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int introductionToLinkedList(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int introductionToLinkedList(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def introductionToLinkedList(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    introductionToLinkedList(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 116,
@@ -2084,8 +2084,8 @@
     "description": "Given the head of a singly linked list and a value x, insert a new node with value x at the beginning (or end) of the linked list and return the updated head.\n\nExample 1:\nInput: head = [10, 20, 30], x = 5 (insert at front)\nOutput: 5 -> 10 -> 20 -> 30\n\nConstraints:\n• 0 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"insertNodeInLinkedList\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int insertNodeInLinkedList(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int insertNodeInLinkedList(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def insertNodeInLinkedList(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    insertNodeInLinkedList(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 117,
@@ -2120,8 +2120,8 @@
     "description": "Given the head of a singly linked list, count and return the total number of nodes in the linked list.\n\nExample 1:\nInput: head = [1, 2, 3, 4, 5]\nOutput: 5\n\nConstraints:\n• 0 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findLengthOfLinkedList\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int findLengthOfLinkedList(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int findLengthOfLinkedList(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findLengthOfLinkedList(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findLengthOfLinkedList(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 119,
@@ -2138,8 +2138,8 @@
     "description": "Given the head of a singly linked list and a key, return true if a node with value key exists in the linked list, otherwise false.\n\nExample 1:\nInput: head = [1, 2, 3, 4], key = 3\nOutput: true\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"searchInLinkedList\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int searchInLinkedList(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int searchInLinkedList(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def searchInLinkedList(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    searchInLinkedList(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 120,
@@ -2156,8 +2156,8 @@
     "description": "Given an integer array arr of size N, construct a Doubly Linked List (with next and prev pointers) and return its head.\n\nExample 1:\nInput: arr = [1, 2, 3, 4]\nOutput: 1 <-> 2 <-> 3 <-> 4\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"introductionToDoublyLinkedList\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int introductionToDoublyLinkedList(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int introductionToDoublyLinkedList(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def introductionToDoublyLinkedList(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    introductionToDoublyLinkedList(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 121,
@@ -2174,8 +2174,8 @@
     "description": "Given the head of a Doubly Linked List, reverse the DLL in-place by swapping next and prev pointers and return the new head.\n\nExample 1:\nInput: 3 <-> 4 <-> 5\nOutput: 5 <-> 4 <-> 3\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"reverseADoublyLinkedList\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int reverseADoublyLinkedList(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int reverseADoublyLinkedList(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def reverseADoublyLinkedList(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    reverseADoublyLinkedList(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 122,
@@ -2264,8 +2264,8 @@
     "description": "Given the head of a linked list that may contain a cycle, find the number of nodes in the loop. Return 0 if there is no loop.\n\nExample 1:\nInput: 1 -> 2 -> 3 -> 4 -> 5 -> (back to 2)\nOutput: 4\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findLengthOfLoop\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int findLengthOfLoop(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int findLengthOfLoop(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findLengthOfLoop(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findLengthOfLoop(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 127,
@@ -2372,8 +2372,8 @@
     "description": "Given a linked list of N nodes where nodes can contain values 0, 1, or 2 only, sort the linked list in-place by rearranging links in O(N) time and O(1) extra space.\n\nExample 1:\nInput: 1 -> 2 -> 2 -> 1 -> 2 -> 0 -> 2 -> 2\nOutput: 0 -> 1 -> 1 -> 2 -> 2 -> 2 -> 2 -> 2\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"sortALinkedListOf0s1sAnd2s\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int sortALinkedListOf0s1sAnd2s(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int sortALinkedListOf0s1sAnd2s(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def sortALinkedListOf0s1sAnd2s(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    sortALinkedListOf0s1sAnd2s(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 133,
@@ -2408,8 +2408,8 @@
     "description": "A number is represented in a linked list such that each digit corresponds to a node. Add 1 to the number and return the head of the modified linked list.\n\nExample 1:\nInput: 4 -> 5 -> 6\nOutput: 4 -> 5 -> 7\n\nExample 2:\nInput: 9 -> 9 -> 9\nOutput: 1 -> 0 -> 0 -> 0\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"add1ToALinkedListNumber\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int add1ToALinkedListNumber(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int add1ToALinkedListNumber(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def add1ToALinkedListNumber(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    add1ToALinkedListNumber(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 135,
@@ -2444,8 +2444,8 @@
     "description": "You are given the head of a Doubly Linked List and a key x. Delete all nodes in the doubly linked list whose value equals x and return the updated head.\n\nExample 1:\nInput: head = 2 <-> 2 <-> 10 <-> 8 <-> 4 <-> 2 <-> 5 <-> 2, x = 2\nOutput: 10 <-> 8 <-> 4 <-> 5\nExplanation: All occurrences of 2 are removed and prev/next pointers are updated.\n\nExample 2:\nInput: head = 9 <-> 1 <-> 3 <-> 4 <-> 5 <-> 1 <-> 8 <-> 4, x = 9\nOutput: 1 <-> 3 <-> 4 <-> 5 <-> 1 <-> 8 <-> 4\n\nConstraints:\n• 1 <= N <= 10^5\n• 1 <= node->data, x <= 10^9",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"deleteAllOccurrencesOfAKeyInDll\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int deleteAllOccurrencesOfAKeyInDll(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int deleteAllOccurrencesOfAKeyInDll(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def deleteAllOccurrencesOfAKeyInDll(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    deleteAllOccurrencesOfAKeyInDll(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 137,
@@ -2462,8 +2462,8 @@
     "description": "Given a sorted Doubly Linked List of distinct positive integers and a target sum, find all pairs of nodes whose sum equals target using two pointers (left from head, right from tail).\n\nExample 1:\nInput: 1 <-> 2 <-> 4 <-> 5 <-> 6 <-> 8 <-> 9, target = 7\nOutput: [(1, 6), (2, 5)]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findPairsWithGivenSumInDll\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int findPairsWithGivenSumInDll(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int findPairsWithGivenSumInDll(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findPairsWithGivenSumInDll(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findPairsWithGivenSumInDll(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 138,
@@ -2480,8 +2480,8 @@
     "description": "Given the head of a sorted Doubly Linked List, remove all duplicate nodes so that each value appears only once.\n\nExample 1:\nInput: 1 <-> 1 <-> 1 <-> 2 <-> 3 <-> 4\nOutput: 1 <-> 2 <-> 3 <-> 4\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"removeDuplicatesFromSortedDll\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int removeDuplicatesFromSortedDll(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int removeDuplicatesFromSortedDll(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def removeDuplicatesFromSortedDll(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    removeDuplicatesFromSortedDll(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 139,
@@ -2534,8 +2534,8 @@
     "description": "Given a Linked List of size N, where every node represents a sub-linked-list and contains two pointers: next (points to the next node) and bottom (points to a linked list where this node is head). Each sub-linked-list is sorted. Flatten the linked list into a single sorted linked list using the bottom pointer.\n\nExample 1:\nInput: 5 -> 10 -> 19 -> 28 (with sorted bottom lists)\nOutput: 5 -> 7 -> 8 -> 10 -> 19 -> 20 -> 22 -> 28 -> 30 -> 35 -> 40 -> 45 -> 50\n\nConstraints:\n• 0 <= N <= 50",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"flatteningALinkedList\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int flatteningALinkedList(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int flatteningALinkedList(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def flatteningALinkedList(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    flatteningALinkedList(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 142,
@@ -2606,8 +2606,8 @@
     "description": "Given a stack of integers, sort it in descending order (largest element on top) using only recursion and no extra data structures.\n\nExample 1:\nInput: stack = [11, 2, 32, 3, 41]\nOutput: [41, 32, 11, 3, 2]\n\nConstraints:\n• 1 <= N <= 1000",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"sortAStackUsingRecursion\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int sortAStackUsingRecursion(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int sortAStackUsingRecursion(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def sortAStackUsingRecursion(self, n: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    sortAStackUsingRecursion(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 146,
@@ -2624,8 +2624,8 @@
     "description": "Given a stack St, reverse all elements of the stack using recursion without using any loop or extra array.\n\nExample 1:\nInput: St = [3, 2, 1, 7, 6]\nOutput: [6, 7, 1, 2, 3]\n\nConstraints:\n• 1 <= N <= 1000",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"reverseAStackUsingRecursion\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int reverseAStackUsingRecursion(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int reverseAStackUsingRecursion(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def reverseAStackUsingRecursion(self, n: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    reverseAStackUsingRecursion(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 147,
@@ -2678,8 +2678,8 @@
     "description": "Given an array nums of N integers and an integer K, count the number of subsequences whose elements sum up to K.\n\nExample 1:\nInput: nums = [4, 9, 2, 5, 1], K = 10\nOutput: 2\nExplanation: [9, 1] and [4, 5, 1].\n\nConstraints:\n• 1 <= N <= 25",
     "sampleInput": "[4,9,2,5,1]\n10",
     "sampleOutput": "2",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"countSubsequences\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int countSubsequences(vector<int>& nums, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int countSubsequences(int[] nums, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def countSubsequences(self, nums: list[int], k: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    countSubsequences(nums, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 150,
@@ -2732,8 +2732,8 @@
     "description": "Given an array arr of n integers, return a list of the sums of all possible subsets of arr in non-decreasing order.\n\nExample 1:\nInput: arr = [2, 3]\nOutput: [0, 2, 3, 5]\n\nExample 2:\nInput: arr = [5, 2, 1]\nOutput: [0, 1, 2, 3, 5, 6, 7, 8]\n\nConstraints:\n• 1 <= n <= 15\n• 0 <= arr[i] <= 10^4",
     "sampleInput": "[2,3]",
     "sampleOutput": "[0,2,3,5]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"subsetSums\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> subsetSums(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] subsetSums(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def subsetSums(self, arr: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    subsetSums(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 153,
@@ -2858,8 +2858,8 @@
     "description": "Consider a rat placed at (0, 0) in a square matrix mat of order N x N. It has to reach the destination at (N - 1, N - 1). Find all possible paths that the rat can take to reach from source to destination. The directions the rat can move are 'U' (up), 'D' (down), 'L' (left), 'R' (right). Value 0 represents a blocked cell and 1 represents an open cell.\n\nExample 1:\nInput: mat = [[1, 0, 0, 0], [1, 1, 0, 1], [1, 1, 0, 0], [0, 1, 1, 1]]\nOutput: [\"DDRDRR\", \"DRDDRR\"]\n\nConstraints:\n• 2 <= N <= 5",
     "sampleInput": "[[1,0,0,0],[1,1,0,1],[1,1,0,0],[0,1,1,1]]",
     "sampleOutput": "[\"DDRDRR\",\"DRDDRR\"]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findPath\",\"params\":[{\"name\":\"mat\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"string[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<string> findPath(vector<vector<int>>& mat) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public String[] findPath(int[][] mat) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findPath(self, mat: list[list[int]]) -> list[str]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findPath(mat) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 160,
@@ -2894,8 +2894,8 @@
     "description": "Given an undirected graph with V vertices and an integer M, determine if the graph can be colored with at most M colors such that no two adjacent vertices have the same color.\n\nExample 1:\nInput: V = 4, M = 3, edges = [(0,1), (1,2), (2,3), (3,0), (0,2)]\nOutput: true\n\nConstraints:\n• 1 <= V <= 20\n• 1 <= M <= V",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"graphColoring\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"M\",\"type\":\"integer\"},{\"name\":\"edges\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"boolean\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    bool graphColoring(int V, int M, vector<vector<int>>& edges) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public boolean graphColoring(int V, int M, int[][] edges) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def graphColoring(self, V: int, M: int, edges: list[list[int]]) -> bool:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    graphColoring(V, M, edges) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 162,
@@ -2948,8 +2948,8 @@
     "description": "Given a number N and a bit index K (0-based from LSB), check whether the K-th bit of N is 1 (set) or 0.\n\nExample 1:\nInput: N = 4, K = 2\nOutput: true\nExplanation: Binary of 4 is 100; 2nd bit is 1.\n\nConstraints:\n• 1 <= N <= 10^9",
     "sampleInput": "4\n2",
     "sampleOutput": "true",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"checkKthBit\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"boolean\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    bool checkKthBit(int n, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public boolean checkKthBit(int n, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def checkKthBit(self, n: int, k: int) -> bool:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    checkKthBit(n, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 165,
@@ -2984,8 +2984,8 @@
     "description": "You are given a positive integer N. Find the total count of set bits (1s in binary representation) for all numbers from 1 to N.\n\nExample 1:\nInput: N = 4\nOutput: 5\nExplanation: 1(1) + 2(1) + 3(2) + 4(1) = 5.\n\nExample 2:\nInput: N = 17\nOutput: 35\n\nConstraints:\n• 1 <= N <= 10^8",
     "sampleInput": "4",
     "sampleOutput": "5",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"countSetBits\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int countSetBits(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int countSetBits(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def countSetBits(self, n: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    countSetBits(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 167,
@@ -3056,8 +3056,8 @@
     "description": "Given two integers L and R, find the bitwise XOR of all integers from L to R inclusive in O(1) time.\n\nExample 1:\nInput: L = 4, R = 8\nOutput: 8\nExplanation: 4 ^ 5 ^ 6 ^ 7 ^ 8 = 8.\n\nConstraints:\n• 1 <= L <= R <= 10^9",
     "sampleInput": "4\n8",
     "sampleOutput": "8",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findXOR\",\"params\":[{\"name\":\"l\",\"type\":\"integer\"},{\"name\":\"r\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int findXOR(int l, int r) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int findXOR(int l, int r) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findXOR(self, l: int, r: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findXOR(l, r) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 171,
@@ -3092,8 +3092,8 @@
     "description": "Given an integer N, find its prime factorization in ascending order using Sieve of Eratosthenes / Smallest Prime Factor (SPF).\n\nExample 1:\nInput: N = 12246\nOutput: [2, 3, 13, 157]\n\nConstraints:\n• 2 <= N <= 2 * 10^5",
     "sampleInput": "12246",
     "sampleOutput": "[2,3,13,157]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"primeFactors\",\"params\":[{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> primeFactors(int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] primeFactors(int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def primeFactors(self, n: int) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    primeFactors(n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 173,
@@ -3110,8 +3110,8 @@
     "description": "Implement a Stack data structure using a fixed-size array supporting push(x), pop(), top(), and isEmpty() in O(1) time.\n\nExample 1:\nInput: push(2), push(3), pop(), push(4), pop()\nOutput: [3, 4]\n\nConstraints:\n• 1 <= Operations <= 10^4",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"implementStackUsingArrays\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int implementStackUsingArrays(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int implementStackUsingArrays(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def implementStackUsingArrays(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    implementStackUsingArrays(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 174,
@@ -3128,8 +3128,8 @@
     "description": "Implement a Queue data structure using an array supporting enqueue(x), dequeue(), front(), and isEmpty() in O(1) time.\n\nExample 1:\nInput: enqueue(2), enqueue(3), dequeue(), enqueue(4), dequeue()\nOutput: [2, 3]\n\nConstraints:\n• 1 <= Operations <= 10^4",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"implementQueueUsingArrays\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int implementQueueUsingArrays(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int implementQueueUsingArrays(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def implementQueueUsingArrays(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    implementQueueUsingArrays(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 175,
@@ -3254,8 +3254,8 @@
     "description": "Given an array arr of integers, for each element find the nearest smaller element on its left (or right depending on variant; standard Striver sheet: nearest smaller element to the left). If no such element exists, output -1.\n\nExample 1:\nInput: arr = [4, 5, 2, 10, 8]\nOutput: [-1, 4, -1, 2, 2]\n\nExample 2:\nInput: arr = [3, 2, 1]\nOutput: [-1, -1, -1]\n\nConstraints:\n• 1 <= arr.length <= 10^5",
     "sampleInput": "[4,5,2,10,8]",
     "sampleOutput": "[-1,4,-1,2,2]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"nextSmallerElement\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> nextSmallerElement(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] nextSmallerElement(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def nextSmallerElement(self, arr: list[int]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    nextSmallerElement(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 182,
@@ -3434,8 +3434,8 @@
     "description": "A celebrity is a person who is known to all but does not know anyone at a party. Given a square N x N matrix M where M[i][j] == 1 means person i knows person j, find the 0-based index of the celebrity in O(N) time, or return -1 if none exists.\n\nExample 1:\nInput: M = [[0, 1, 0], [0, 0, 0], [0, 1, 0]]\nOutput: 1\n\nConstraints:\n• 2 <= N <= 3000",
     "sampleInput": "[[0,1,0],[0,0,0],[0,1,0]]",
     "sampleOutput": "1",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"celebrity\",\"params\":[{\"name\":\"M\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int celebrity(vector<vector<int>>& M) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int celebrity(int[][] M) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def celebrity(self, M: list[list[int]]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    celebrity(M) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 192,
@@ -3668,8 +3668,8 @@
     "description": "Implement a Binary Max-Heap supporting insert(x), extractMax(), and getMax() operations in O(log N) time.\n\nExample 1:\nInput: insert(4), insert(2), insert(8), extractMax()\nOutput: 8\n\nConstraints:\n• 1 <= Operations <= 10^4",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"introductionToPriorityQueuesUsingBinaryHeaps\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int introductionToPriorityQueuesUsingBinaryHeaps(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int introductionToPriorityQueuesUsingBinaryHeaps(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def introductionToPriorityQueuesUsingBinaryHeaps(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    introductionToPriorityQueuesUsingBinaryHeaps(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 205,
@@ -3686,8 +3686,8 @@
     "description": "Given an array nums of size N, return true if it represents a valid Binary Min-Heap (nums[i] <= nums[2*i+1] and nums[i] <= nums[2*i+2]), otherwise false.\n\nExample 1:\nInput: nums = [10, 20, 30, 21, 23]\nOutput: true\n\nExample 2:\nInput: nums = [10, 20, 30, 25, 15]\nOutput: false\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[10,20,30,21,23]",
     "sampleOutput": "true",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"isMinHeap\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"boolean\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    bool isMinHeap(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public boolean isMinHeap(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def isMinHeap(self, nums: list[int]) -> bool:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    isMinHeap(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 206,
@@ -3722,8 +3722,8 @@
     "description": "Given an integer array arr and an integer k, find and return the k-th smallest element in the array.\n\nExample 1:\nInput: arr = [7, 10, 4, 3, 20, 15], k = 3\nOutput: 7\n\nConstraints:\n• 1 <= k <= N <= 10^5",
     "sampleInput": "[7,10,4,3,20,15]\n3",
     "sampleOutput": "7",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"kthSmallest\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int kthSmallest(vector<int>& arr, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int kthSmallest(int[] arr, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def kthSmallest(self, arr: list[int], k: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    kthSmallest(arr, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 208,
@@ -3740,8 +3740,8 @@
     "description": "Given K sorted arrays arranged in the form of a matrix of size K x K (or variable lengths), merge them into a single sorted array using a Min-Heap.\n\nExample 1:\nInput: arr = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\nOutput: [1, 2, 3, 4, 5, 6, 7, 8, 9]\n\nConstraints:\n• 1 <= K <= 100",
     "sampleInput": "[[1,2,3],[4,5,6],[7,8,9]]",
     "sampleOutput": "[1,2,3,4,5,6,7,8,9]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"mergeKArrays\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> mergeKArrays(vector<vector<int>>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] mergeKArrays(int[][] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def mergeKArrays(self, arr: list[list[int]]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    mergeKArrays(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 209,
@@ -3848,8 +3848,8 @@
     "description": "Given two integer arrays A and B of size N each, and an integer K. Find the maximum K valid sum combinations from all possible (A[i] + B[j]) pairs in descending order.\n\nExample 1:\nInput: A = [1, 4, 2, 3], B = [2, 5, 1, 6], K = 4\nOutput: [10, 9, 9, 8]\n\nConstraints:\n• 1 <= N <= 10^5\n• 1 <= K <= N",
     "sampleInput": "[1,4,2,3]\n[2,5,1,6]\n4",
     "sampleOutput": "[10,9,9,8]",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"maxCombinations\",\"params\":[{\"name\":\"A\",\"type\":\"integer[]\"},{\"name\":\"B\",\"type\":\"integer[]\"},{\"name\":\"K\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> maxCombinations(vector<int>& A, vector<int>& B, int K) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] maxCombinations(int[] A, int[] B, int K) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def maxCombinations(self, A: list[int], B: list[int], K: int) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    maxCombinations(A, B, K) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 215,
@@ -3884,8 +3884,8 @@
     "description": "Given weights and values of N items, put these items in a knapsack of capacity W to get the maximum total value in the knapsack. Unlike 0/1 Knapsack, you are allowed to break items into fractions.\n\nExample 1:\nInput: values = [60, 100, 120], weights = [10, 20, 30], W = 50\nOutput: 240.00\nExplanation: Take items of weight 10 and 20, plus 2/3 of weight 30 item.\n\nConstraints:\n• 1 <= N <= 10^5\n• 1 <= W <= 10^9",
     "sampleInput": "[60,100,120]\n[10,20,30]\n50",
     "sampleOutput": "240",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"fractionalKnapsack\",\"params\":[{\"name\":\"values\",\"type\":\"integer[]\"},{\"name\":\"weights\",\"type\":\"integer[]\"},{\"name\":\"W\",\"type\":\"integer\"}],\"return\":{\"type\":\"double\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    double fractionalKnapsack(vector<int>& values, vector<int>& weights, int W) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public double fractionalKnapsack(int[] values, int[] weights, int W) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def fractionalKnapsack(self, values: list[int], weights: list[int], W: int) -> float:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    fractionalKnapsack(values, weights, W) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 217,
@@ -3902,8 +3902,8 @@
     "description": "Given a value V and standard currency denominations [1, 2, 5, 10, 20, 50, 100, 500, 1000], find the minimum number of coins/notes needed to make the change for V.\n\nExample 1:\nInput: V = 49\nOutput: 5\nExplanation: 20 + 20 + 5 + 2 + 2 = 49.\n\nConstraints:\n• 1 <= V <= 10^6",
     "sampleInput": "49",
     "sampleOutput": "5",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"minCoins\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int minCoins(int V) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int minCoins(int V) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def minCoins(self, V: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    minCoins(V) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 218,
@@ -3956,8 +3956,8 @@
     "description": "There is one meeting room in a firm. There are N meetings in the form of (start[i], end[i]). Find the maximum number of meetings that can be accommodated in the meeting room when only one meeting can be held at a particular time.\n\nExample 1:\nInput: start = [1, 3, 0, 5, 8, 5], end = [2, 4, 6, 7, 9, 9]\nOutput: 4\nExplanation: Maximum 4 meetings can be held: (1,2), (3,4), (5,7), (8,9).\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[1,3,0,5,8,5]\n[2,4,6,7,9,9]",
     "sampleOutput": "4",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"maxMeetings\",\"params\":[{\"name\":\"start\",\"type\":\"integer[]\"},{\"name\":\"end\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int maxMeetings(vector<int>& start, vector<int>& end) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int maxMeetings(int[] start, int[] end) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def maxMeetings(self, start: list[int], end: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    maxMeetings(start, end) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 221,
@@ -4010,8 +4010,8 @@
     "description": "Given arrival and departure times of all trains that reach a railway station, find the minimum number of platforms required for the railway station so that no train is kept waiting.\n\nExample 1:\nInput: arr = [900, 940, 950, 1100, 1500, 1800], dep = [910, 1200, 1120, 1130, 1900, 2000]\nOutput: 3\nExplanation: At time 1100-1120, three trains are at the station simultaneously.\n\nConstraints:\n• 1 <= N <= 5 * 10^4",
     "sampleInput": "[900,940,950,1100,1500,1800]\n[910,1200,1120,1130,1900,2000]",
     "sampleOutput": "3",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findPlatform\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"dep\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int findPlatform(vector<int>& arr, vector<int>& dep) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int findPlatform(int[] arr, int[] dep) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findPlatform(self, arr: list[int], dep: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findPlatform(arr, dep) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 224,
@@ -4028,8 +4028,8 @@
     "description": "Given a set of N jobs where each job i has a deadline and profit associated with it. Each job takes 1 unit of time to complete and only one job can be scheduled at a time. Find the number of jobs done and the maximum profit.\n\nExample 1:\nInput: Jobs = [(1,4,20), (2,1,10), (3,1,40), (4,1,30)]\nOutput: [2, 60]\nExplanation: Job 3 (profit 40) and Job 1 (profit 20) give total profit 60.\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"jobScheduling\",\"params\":[{\"name\":\"jobs\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> jobScheduling(vector<vector<int>>& jobs) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] jobScheduling(int[][] jobs) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def jobScheduling(self, jobs: list[list[int]]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    jobScheduling(jobs) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 225,
@@ -4280,8 +4280,8 @@
     "description": "Given a Binary Tree, find its Boundary Traversal in anti-clockwise direction starting from the root:\n1. Left boundary (top-down, excluding leaf nodes)\n2. All leaf nodes (left to right)\n3. Right boundary (bottom-up, excluding root and leaf nodes)\n\nExample 1:\nInput: root = [1, 2, 3, 4, 5, 6, 7, null, null, 8, 9]\nOutput: [1, 2, 4, 8, 9, 6, 7, 3]\n\nExample 2:\nInput: root = [1, null, 2, null, 3, null, 4]\nOutput: [1, 4, 3, 2]\n\nConstraints:\n• 1 <= Number of nodes <= 10^5\n• 1 <= Node->data <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"boundaryTraversalOfBinaryTree\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int boundaryTraversalOfBinaryTree(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int boundaryTraversalOfBinaryTree(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def boundaryTraversalOfBinaryTree(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    boundaryTraversalOfBinaryTree(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 239,
@@ -4316,8 +4316,8 @@
     "description": "Given a binary tree, print the top view of the binary tree from left to right. A node x is there in output if x is the topmost node at its horizontal distance from the root.\n\nExample 1:\nInput: root = [1, 2, 3, 4, 5, 6, 7]\nOutput: [4, 2, 1, 3, 7]\n\nExample 2:\nInput: root = [10, 20, 30, 40, 60, 90, 100]\nOutput: [40, 20, 10, 30, 100]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"topViewOfBinaryTree\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int topViewOfBinaryTree(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int topViewOfBinaryTree(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def topViewOfBinaryTree(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    topViewOfBinaryTree(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 241,
@@ -4334,8 +4334,8 @@
     "description": "Given a binary tree, return an array where elements represent the bottom view of the binary tree from left to right. If there are multiple bottom-most nodes at a horizontal distance, print the later one in level traversal.\n\nExample 1:\nInput: root = [1, 3, 2]\nOutput: [3, 1, 2]\n\nExample 2:\nInput: root = [20, 8, 22, 5, 3, 4, 25, null, null, 10, 14]\nOutput: [5, 10, 4, 14, 25]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"bottomViewOfBinaryTree\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int bottomViewOfBinaryTree(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int bottomViewOfBinaryTree(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def bottomViewOfBinaryTree(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    bottomViewOfBinaryTree(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 242,
@@ -4388,8 +4388,8 @@
     "description": "Given a Binary Tree with distinct node values and a target node value B, return the path from the root node to node B.\n\nExample 1:\nInput: root = [1, 2, 3, 4, 5, 6, 7], B = 5\nOutput: [1, 2, 5]\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"rootToNodePathInBinaryTree\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int rootToNodePathInBinaryTree(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int rootToNodePathInBinaryTree(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def rootToNodePathInBinaryTree(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    rootToNodePathInBinaryTree(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 245,
@@ -4442,8 +4442,8 @@
     "description": "Given a Binary Tree, check whether all non-leaf nodes satisfy the Children Sum Property: node->data == (left->data + right->data), or convert the tree to satisfy it by only incrementing node values.\n\nExample 1:\nInput: root = [10, 4, 6, 1, 3, 2, 4]\nOutput: true\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"checkForChildrenSumProperty\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int checkForChildrenSumProperty(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int checkForChildrenSumProperty(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def checkForChildrenSumProperty(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    checkForChildrenSumProperty(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 248,
@@ -4568,8 +4568,8 @@
     "description": "Given the root of a Binary Search Tree (BST), find the minimum and maximum values present in the BST.\n\nExample 1:\nInput: root = [5, 4, 6, 3, null, null, 7, 1]\nOutput: min = 1, max = 7\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"findMinMaxInBst\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int findMinMaxInBst(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int findMinMaxInBst(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def findMinMaxInBst(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    findMinMaxInBst(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 255,
@@ -4586,8 +4586,8 @@
     "description": "Given a Binary Search Tree and a key X, find the Ceil of X in the BST (smallest value in the BST that is >= X). Return -1 if no such value exists.\n\nExample 1:\nInput: root = [5, 1, 7, null, 2, null, null, null, 3], X = 3\nOutput: 3\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"ceilInABst\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int ceilInABst(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int ceilInABst(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def ceilInABst(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    ceilInABst(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 256,
@@ -4604,8 +4604,8 @@
     "description": "Given a Binary Search Tree and a key X, find the Floor of X in the BST (largest value in the BST that is <= X). Return -1 if no such value exists.\n\nExample 1:\nInput: root = [10, 5, 15, 2, 6], X = 7\nOutput: 6\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"floorInABst\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int floorInABst(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int floorInABst(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def floorInABst(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    floorInABst(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 257,
@@ -4730,8 +4730,8 @@
     "description": "Given the root of a BST and a key, find the inorder predecessor and inorder successor of the key in the BST.\n\nExample 1:\nInput: root = [10, 2, 11, 1, 5, null, null, null, null, 3, 6], key = 8\nOutput: predecessor = 6, successor = 10\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"inorderSuccessorPredecessorInBst\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int inorderSuccessorPredecessorInBst(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int inorderSuccessorPredecessorInBst(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def inorderSuccessorPredecessorInBst(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    inorderSuccessorPredecessorInBst(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 264,
@@ -4802,8 +4802,8 @@
     "description": "Given a binary tree, find the size (number of nodes) of the largest subtree which is also a Binary Search Tree (BST).\n\nExample 1:\nInput: root = [1, 4, 4, 6, 8]\nOutput: 1\nExplanation: Each leaf node is a BST of size 1.\n\nExample 2:\nInput: root = [6, 6, 3, null, 2, 9, 3, null, 8, 8, 2]\nOutput: 2\n\nConstraints:\n• 1 <= Number of nodes <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"largestBstInBinaryTree\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int largestBstInBinaryTree(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int largestBstInBinaryTree(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def largestBstInBinaryTree(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    largestBstInBinaryTree(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 268,
@@ -4820,8 +4820,8 @@
     "description": "Given a directed/undirected graph with V vertices (0 to V-1) and adjacency list adj, perform a Breadth First Search (BFS) traversal starting from vertex 0 and return the traversal order.\n\nExample 1:\nInput: V = 5, adj = [[1, 2, 3], [], [4], [], []]\nOutput: [0, 1, 2, 3, 4]\n\nConstraints:\n• 1 <= V, E <= 10^4",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"bfsOfGraph\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"adj\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> bfsOfGraph(int V, vector<vector<int>>& adj) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] bfsOfGraph(int V, int[][] adj) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def bfsOfGraph(self, V: int, adj: list[list[int]]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    bfsOfGraph(V, adj) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 269,
@@ -4838,8 +4838,8 @@
     "description": "Given a connected undirected graph represented by an adjacency list adj with V vertices (0 to V-1), perform a Depth First Search (DFS) traversal starting from vertex 0.\n\nExample 1:\nInput: V = 5, adj = [[2, 3, 1], [0], [0, 4], [0], [2]]\nOutput: [0, 2, 4, 3, 1]\n\nConstraints:\n• 1 <= V, E <= 10^4",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"dfsOfGraph\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"adj\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> dfsOfGraph(int V, vector<vector<int>>& adj) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] dfsOfGraph(int V, int[][] adj) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def dfsOfGraph(self, V: int, adj: list[list[int]]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    dfsOfGraph(V, adj) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 270,
@@ -4910,8 +4910,8 @@
     "description": "Given an undirected graph with V vertices and E edges, check whether it contains any cycle or not.\n\nExample 1:\nInput: V = 5, adj = [[1], [0, 2, 4], [1, 3], [2, 4], [1, 3]]\nOutput: true\nExplanation: 1 -> 2 -> 3 -> 4 -> 1 forms a cycle.\n\nExample 2:\nInput: V = 4, adj = [[], [2], [1, 3], [2]]\nOutput: false\n\nConstraints:\n• 1 <= V, E <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"isCycleUndirected\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"adj\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"boolean\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    bool isCycleUndirected(int V, vector<vector<int>>& adj) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public boolean isCycleUndirected(int V, int[][] adj) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def isCycleUndirected(self, V: int, adj: list[list[int]]) -> bool:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    isCycleUndirected(V, adj) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 274,
@@ -5036,8 +5036,8 @@
     "description": "Given a Directed Graph with V vertices (0 to V-1) and E edges, check whether it contains any cycle.\n\nExample 1:\nInput: V = 4, edges = [[0, 1], [1, 2], [2, 3], [3, 3]]\nOutput: true\n\nExample 2:\nInput: V = 3, edges = [[0, 1], [1, 2]]\nOutput: false\n\nConstraints:\n• 1 <= V, E <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"isCycleDirected\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"edges\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"boolean\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    bool isCycleDirected(int V, vector<vector<int>>& edges) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public boolean isCycleDirected(int V, int[][] edges) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def isCycleDirected(self, V: int, edges: list[list[int]]) -> bool:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    isCycleDirected(V, edges) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 281,
@@ -5054,8 +5054,8 @@
     "description": "Given a Directed Acyclic Graph (DAG) with V vertices and E edges, find any valid Topological Sort of the graph. In a topological sort, for every directed edge u -> v, vertex u appears before v.\n\nExample 1:\nInput: V = 4, adj = [[], [0], [0], [0]]\nOutput: [3, 2, 1, 0]\n\nConstraints:\n• 2 <= V <= 10^4\n• 1 <= E <= (V*(V-1))/2",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"topoSort\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"adj\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> topoSort(int V, vector<vector<int>>& adj) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] topoSort(int V, int[][] adj) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def topoSort(self, V: int, adj: list[list[int]]) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    topoSort(V, adj) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 282,
@@ -5126,8 +5126,8 @@
     "description": "Given a sorted dictionary of an alien language having N words and K starting alphabets of standard dictionary, find the order of characters in the alien language. Return an empty string if no valid ordering exists.\n\nExample 1:\nInput: words = [\"baa\", \"abcd\", \"abca\", \"cab\", \"cad\"], K = 4\nOutput: \"bdac\"\n\nConstraints:\n• 1 <= N <= 10^4\n• 1 <= K <= 26",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"alienOrder\",\"params\":[{\"name\":\"words\",\"type\":\"string[]\"},{\"name\":\"K\",\"type\":\"integer\"}],\"return\":{\"type\":\"string\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    string alienOrder(vector<string>& words, int K) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public String alienOrder(String[] words, int K) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def alienOrder(self, words: list[str], K: int) -> str:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    alienOrder(words, K) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 286,
@@ -5144,8 +5144,8 @@
     "description": "Given an undirected graph with N vertices (0 to N-1) and M edges of unit weight (1), find the shortest path from source vertex src to all other vertices. Use -1 for unreachable vertices.\n\nExample 1:\nInput: N = 9, edges = [[0,1],[0,3],[3,4],[4,5],[5,6],[1,2],[2,6],[6,7],[7,8],[6,8]], src = 0\nOutput: [0, 1, 2, 1, 2, 3, 3, 4, 4]\n\nConstraints:\n• 1 <= N <= 10^4",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"shortestPathUnit\",\"params\":[{\"name\":\"N\",\"type\":\"integer\"},{\"name\":\"edges\",\"type\":\"integer[][]\"},{\"name\":\"src\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> shortestPathUnit(int N, vector<vector<int>>& edges, int src) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] shortestPathUnit(int N, int[][] edges, int src) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def shortestPathUnit(self, N: int, edges: list[list[int]], src: int) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    shortestPathUnit(N, edges, src) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 287,
@@ -5162,8 +5162,8 @@
     "description": "Given a Directed Acyclic Graph (DAG) of N vertices (0 to N-1) and M weighted edges, find the shortest path from vertex 0 to all other vertices using Topological Sort.\n\nExample 1:\nInput: N = 4, edges = [[0,1,2], [0,2,1]], src = 0\nOutput: [0, 2, 1, -1]\n\nConstraints:\n• 1 <= N <= 1000",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"shortestPathDAG\",\"params\":[{\"name\":\"N\",\"type\":\"integer\"},{\"name\":\"edges\",\"type\":\"integer[][]\"},{\"name\":\"src\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> shortestPathDAG(int N, vector<vector<int>>& edges, int src) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] shortestPathDAG(int N, int[][] edges, int src) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def shortestPathDAG(self, N: int, edges: list[list[int]], src: int) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    shortestPathDAG(N, edges, src) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 288,
@@ -5180,8 +5180,8 @@
     "description": "Given a weighted, undirected and connected graph of V vertices and an adjacency list adj where adj[i] contains pairs [v, w] (edge to v with weight w), find the shortest distance of all the vertices from the source vertex S.\n\nExample 1:\nInput: V = 3, adj = [[[1, 1], [2, 6]], [[2, 3], [0, 1]], [[1, 3], [0, 6]]], S = 2\nOutput: [4, 3, 0]\n\nConstraints:\n• 1 <= V <= 10^5\n• 0 <= w <= 10^4",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"dijkstra\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"edges\",\"type\":\"integer[][]\"},{\"name\":\"S\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> dijkstra(int V, vector<vector<int>>& edges, int S) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] dijkstra(int V, int[][] edges, int S) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def dijkstra(self, V: int, edges: list[list[int]], S: int) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    dijkstra(V, edges, S) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 289,
@@ -5288,8 +5288,8 @@
     "description": "Given a weighted and directed graph of V vertices and E edges, find the shortest distance of all the vertices from the source vertex S. If the graph contains a negative weight cycle, return [-1].\n\nExample 1:\nInput: V = 3, edges = [[0, 1, 5], [1, 0, 3], [1, 2, -1], [2, 0, 1]], S = 2\nOutput: [1, 6, 0]\n\nConstraints:\n• 1 <= V <= 500\n• 1 <= E <= V*(V-1)",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"bellmanFord\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"edges\",\"type\":\"integer[][]\"},{\"name\":\"S\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> bellmanFord(int V, vector<vector<int>>& edges, int S) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] bellmanFord(int V, int[][] edges, int S) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def bellmanFord(self, V: int, edges: list[list[int]], S: int) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    bellmanFord(V, edges, S) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 295,
@@ -5306,8 +5306,8 @@
     "description": "Given a weighted directed graph as an adjacency matrix of size N x N where matrix[i][j] denotes the weight of edge from i to j (-1 means no direct edge). Find the shortest distances between every pair of vertices in-place.\n\nExample 1:\nInput: matrix = [[0, 1, 43], [1, 0, 6], [-1, -1, 0]]\nOutput: [[0, 1, 7], [1, 0, 6], [-1, -1, 0]]\n\nConstraints:\n• 1 <= N <= 100",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"floydWarshall\",\"params\":[{\"name\":\"matrix\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer[][]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<vector<int>> floydWarshall(vector<vector<int>>& matrix) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[][] floydWarshall(int[][] matrix) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def floydWarshall(self, matrix: list[list[int]]) -> list[list[int]]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    floydWarshall(matrix) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 296,
@@ -5324,8 +5324,8 @@
     "description": "Given a weighted, undirected, and connected graph with V vertices and E edges, find the sum of weights of the edges of the Minimum Spanning Tree (MST) using Prim's Algorithm.\n\nExample 1:\nInput: V = 3, edges = [[0, 1, 5], [1, 2, 3], [0, 2, 1]]\nOutput: 4\nExplanation: Edges (0, 2) with weight 1 and (1, 2) with weight 3 form MST of total weight 4.\n\nConstraints:\n• 2 <= V <= 10^4",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"primMST\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"edges\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int primMST(int V, vector<vector<int>>& edges) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int primMST(int V, int[][] edges) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def primMST(self, V: int, edges: list[list[int]]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    primMST(V, edges) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 297,
@@ -5342,8 +5342,8 @@
     "description": "Implement a Disjoint Set Union (DSU) data structure supporting findParent(u) with path compression and unionByRank(u, v) / unionBySize(u, v) in O(alpha(N)) amortized time.\n\nExample 1:\nInput: union(1, 2), union(2, 3), find(1) == find(3)\nOutput: true\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"disjointSetUnionByRankPathCompression\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int disjointSetUnionByRankPathCompression(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int disjointSetUnionByRankPathCompression(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def disjointSetUnionByRankPathCompression(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    disjointSetUnionByRankPathCompression(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 298,
@@ -5360,8 +5360,8 @@
     "description": "Given a weighted, undirected, and connected graph with V vertices and E edges, find the sum of weights of the Minimum Spanning Tree (MST) using Kruskal's Algorithm and Disjoint Set Union (DSU).\n\nExample 1:\nInput: V = 3, edges = [[0, 1, 5], [1, 2, 3], [0, 2, 1]]\nOutput: 4\n\nConstraints:\n• 2 <= V <= 10^4",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"kruskalMST\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"edges\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int kruskalMST(int V, vector<vector<int>>& edges) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int kruskalMST(int V, int[][] edges) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def kruskalMST(self, V: int, edges: list[list[int]]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    kruskalMST(V, edges) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 299,
@@ -5468,8 +5468,8 @@
     "description": "Given a Directed Graph with V vertices and E edges, find the number of Strongly Connected Components (SCCs) in the graph using Kosaraju's Algorithm.\n\nExample 1:\nInput: V = 5, edges = [[1,0],[0,2],[2,1],[0,3],[3,4]]\nOutput: 3\nExplanation: SCCs are {0,1,2}, {3}, {4}.\n\nConstraints:\n• 1 <= V <= 5000",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"kosarajuSCC\",\"params\":[{\"name\":\"V\",\"type\":\"integer\"},{\"name\":\"edges\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int kosarajuSCC(int V, vector<vector<int>>& edges) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int kosarajuSCC(int V, int[][] edges) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def kosarajuSCC(self, V: int, edges: list[list[int]]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    kosarajuSCC(V, edges) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 305,
@@ -5504,8 +5504,8 @@
     "description": "A frog wants to climb a staircase with N steps. The height of step i is heights[i]. From step i, the frog can jump to i+1 or i+2, paying energy |heights[i] - heights[j]|. Find the minimum total energy to reach step N-1.\n\nExample 1:\nInput: heights = [10, 20, 30, 10]\nOutput: 20\nExplanation: 0 -> 1 -> 3 costs |10-20| + |20-10| = 20.\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[10,20,30,10]",
     "sampleOutput": "20",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"frogJump\",\"params\":[{\"name\":\"heights\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int frogJump(vector<int>& heights) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int frogJump(int[] heights) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def frogJump(self, heights: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    frogJump(heights) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 307,
@@ -5558,8 +5558,8 @@
     "description": "A ninja has N days of training. Each day has 3 activities with merit points points[i][0..2]. The ninja cannot do the same activity on two consecutive days. Find the maximum merit points achievable over N days.\n\nExample 1:\nInput: points = [[1, 2, 5], [3, 1, 1], [3, 3, 3]]\nOutput: 11\nExplanation: Day 0: Activity 2 (5) + Day 1: Activity 0 (3) + Day 2: Activity 1/2 (3) = 11.\n\nConstraints:\n• 1 <= N <= 10^5",
     "sampleInput": "[[1,2,5],[3,1,1],[3,3,3]]",
     "sampleOutput": "11",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"ninjaTraining\",\"params\":[{\"name\":\"points\",\"type\":\"integer[][]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int ninjaTraining(vector<vector<int>>& points) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int ninjaTraining(int[][] points) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def ninjaTraining(self, points: list[list[int]]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    ninjaTraining(points) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 310,
@@ -5684,8 +5684,8 @@
     "description": "Given an array of N positive integers and an integer target K, determine if there exists a subset of the array whose sum equals K.\n\nExample 1:\nInput: arr = [1, 2, 3, 4], K = 4\nOutput: true\n\nExample 2:\nInput: arr = [2, 5, 1, 6, 7], K = 4\nOutput: false\n\nConstraints:\n• 1 <= N <= 10^3\n• 1 <= K <= 10^3",
     "sampleInput": "[1,2,3,4]\n4",
     "sampleOutput": "true",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"subsetSumToK\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"},{\"name\":\"k\",\"type\":\"integer\"}],\"return\":{\"type\":\"boolean\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    bool subsetSumToK(vector<int>& arr, int k) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public boolean subsetSumToK(int[] arr, int k) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def subsetSumToK(self, arr: list[int], k: int) -> bool:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    subsetSumToK(arr, k) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 317,
@@ -5720,8 +5720,8 @@
     "description": "You are given weights and values of N items, and a knapsack of capacity W. Put a subset of these items into the knapsack such that the total weight does not exceed W and the total value is maximized. Each item can be picked at most once.\n\nExample 1:\nInput: val = [1, 2, 3], wt = [4, 5, 1], W = 4\nOutput: 3\n\nExample 2:\nInput: val = [60, 100, 120], wt = [10, 20, 30], W = 50\nOutput: 220\n\nConstraints:\n• 1 <= N <= 1000\n• 1 <= W <= 1000",
     "sampleInput": "[60,100,120]\n[10,20,30]\n50",
     "sampleOutput": "220",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"knapsack\",\"params\":[{\"name\":\"val\",\"type\":\"integer[]\"},{\"name\":\"wt\",\"type\":\"integer[]\"},{\"name\":\"W\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int knapsack(vector<int>& val, vector<int>& wt, int W) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int knapsack(int[] val, int[] wt, int W) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def knapsack(self, val: list[int], wt: list[int], W: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    knapsack(val, wt, W) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 319,
@@ -5792,8 +5792,8 @@
     "description": "Given a rod of length N inches and an array price[] where price[i] denotes the value of a piece of length i+1. Determine the maximum value obtainable by cutting up the rod and selling the pieces.\n\nExample 1:\nInput: price = [1, 5, 8, 9, 10, 17, 17, 20], N = 8\nOutput: 22\nExplanation: Cut into lengths 2 and 6 for 5 + 17 = 22.\n\nConstraints:\n• 1 <= N <= 1000",
     "sampleInput": "[1,5,8,9,10,17,17,20]\n8",
     "sampleOutput": "22",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"cutRod\",\"params\":[{\"name\":\"price\",\"type\":\"integer[]\"},{\"name\":\"n\",\"type\":\"integer\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int cutRod(vector<int>& price, int n) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int cutRod(int[] price, int n) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def cutRod(self, price: list[int], n: int) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    cutRod(price, n) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 323,
@@ -5828,8 +5828,8 @@
     "description": "Given two strings str1 and str2, find the length of the longest common substring (contiguous characters).\n\nExample 1:\nInput: str1 = \"ABCDGH\", str2 = \"ACDGHR\"\nOutput: 4\nExplanation: Longest common substring is \"CDGH\".\n\nConstraints:\n• 1 <= str1.length, str2.length <= 1000",
     "sampleInput": "\"ABCDGH\"\n\"ACDGHR\"",
     "sampleOutput": "4",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"longestCommonSubstring\",\"params\":[{\"name\":\"str1\",\"type\":\"string\"},{\"name\":\"str2\",\"type\":\"string\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int longestCommonSubstring(string str1, string str2) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int longestCommonSubstring(String str1, String str2) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def longestCommonSubstring(self, str1: str, str2: str) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    longestCommonSubstring(str1, str2) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 325,
@@ -6080,8 +6080,8 @@
     "description": "Given an array nums of N positive integers, find the maximum length of a Bitonic Subsequence (first strictly increasing, then strictly decreasing; can also be purely increasing or purely decreasing).\n\nExample 1:\nInput: nums = [1, 11, 2, 10, 4, 5, 2, 1]\nOutput: 6\nExplanation: [1, 2, 10, 4, 2, 1] has length 6.\n\nConstraints:\n• 1 <= N <= 10^3",
     "sampleInput": "[1,11,2,10,4,5,2,1]",
     "sampleOutput": "6",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"longestBitonicSequence\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int longestBitonicSequence(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int longestBitonicSequence(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def longestBitonicSequence(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    longestBitonicSequence(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 339,
@@ -6116,8 +6116,8 @@
     "description": "Given an array arr[] of size N representing dimensions of N-1 matrices where the i-th matrix has dimensions arr[i-1] x arr[i]. Find the minimum number of scalar multiplications needed to multiply the chain.\n\nExample 1:\nInput: arr = [40, 20, 30, 10, 30]\nOutput: 26000\n\nExample 2:\nInput: arr = [10, 30, 5, 60]\nOutput: 4500\n\nConstraints:\n• 2 <= N <= 100\n• 1 <= arr[i] <= 500",
     "sampleInput": "[40,20,30,10,30]",
     "sampleOutput": "26000",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"matrixMultiplication\",\"params\":[{\"name\":\"arr\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int matrixMultiplication(vector<int>& arr) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int matrixMultiplication(int[] arr) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def matrixMultiplication(self, arr: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    matrixMultiplication(arr) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 341,
@@ -6242,8 +6242,8 @@
     "description": "Implement a Trie data structure that supports:\n• insert(word): Inserts string word into the trie.\n• countWordsEqualTo(word): Returns number of instances of word in the trie.\n• countWordsStartingWith(prefix): Returns number of words starting with prefix.\n• erase(word): Erases one occurrence of word from the trie.\n\nExample 1:\nInput: insert(\"apple\"), insert(\"apple\"), countWordsEqualTo(\"apple\"), countWordsStartingWith(\"app\"), erase(\"apple\"), countWordsEqualTo(\"apple\")\nOutput: [2, 2, 1]\n\nConstraints:\n• 1 <= word.length, prefix.length <= 2000",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"implementTrieIiPrefixTree\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int implementTrieIiPrefixTree(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int implementTrieIiPrefixTree(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def implementTrieIiPrefixTree(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    implementTrieIiPrefixTree(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 348,
@@ -6260,8 +6260,8 @@
     "description": "Given an array of strings words, find the longest string in words such that every prefix of it is also present in words. If multiple strings have the same length, return the lexicographically smallest one. If none exists, return \"None\".\n\nExample 1:\nInput: words = [\"n\", \"ni\", \"nin\", \"ninj\", \"ninja\", \"ninga\"]\nOutput: \"ninja\"\n\nConstraints:\n• 1 <= words.length <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"longestWordWithAllPrefixes\",\"params\":[{\"name\":\"nums\",\"type\":\"integer[]\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int longestWordWithAllPrefixes(vector<int>& nums) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int longestWordWithAllPrefixes(int[] nums) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def longestWordWithAllPrefixes(self, nums: list[int]) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    longestWordWithAllPrefixes(nums) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 349,
@@ -6278,8 +6278,8 @@
     "description": "Given a string s, count the total number of distinct substrings of s (including the empty substring, or non-empty depending on convention — standard Trie: count non-empty + 1).\n\nExample 1:\nInput: s = \"abab\"\nOutput: 8\nExplanation: \"\", \"a\", \"ab\", \"aba\", \"abab\", \"b\", \"ba\", \"bab\".\n\nConstraints:\n• 1 <= s.length <= 1000",
     "sampleInput": "\"abab\"",
     "sampleOutput": "8",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"countDistinctSubstrings\",\"params\":[{\"name\":\"s\",\"type\":\"string\"}],\"return\":{\"type\":\"integer\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    int countDistinctSubstrings(string s) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int countDistinctSubstrings(String s) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def countDistinctSubstrings(self, s: str) -> int:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    countDistinctSubstrings(s) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 350,
@@ -6332,8 +6332,8 @@
     "description": "Given two strings text and pattern, find all 0-based (or 1-based) starting indices where pattern occurs in text using Rolling Hash (Rabin-Karp Algorithm).\n\nExample 1:\nInput: text = \"ababcababa\", pattern = \"aba\"\nOutput: [0, 5, 7]\n\nConstraints:\n• 1 <= text.length, pattern.length <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"rabinKarp\",\"params\":[{\"name\":\"text\",\"type\":\"string\"},{\"name\":\"pattern\",\"type\":\"string\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> rabinKarp(string text, string pattern) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] rabinKarp(String text, String pattern) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def rabinKarp(self, text: str, pattern: str) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    rabinKarp(text, pattern) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 353,
@@ -6368,8 +6368,8 @@
     "description": "Given a string text and a pattern, find all occurrences of pattern in text in O(N + M) time using the Z-Algorithm (Z-array).\n\nExample 1:\nInput: text = \"aabxaabxcaabxaabxay\", pattern = \"aabx\"\nOutput: [0, 4, 9, 13]\n\nConstraints:\n• 1 <= text.length, pattern.length <= 10^5",
     "sampleInput": "",
     "sampleOutput": "",
-    "functionMeta": null,
-    "starterCode": null
+    "functionMeta": "{\"name\":\"zSearch\",\"params\":[{\"name\":\"text\",\"type\":\"string\"},{\"name\":\"pattern\",\"type\":\"string\"}],\"return\":{\"type\":\"integer[]\"}}",
+    "starterCode": "{\"C++\":\"class Solution {\\npublic:\\n    vector<int> zSearch(string text, string pattern) {\\n        // Write your solution here\\n        \\n    }\\n};\",\"Java\":\"class Solution {\\n    public int[] zSearch(String text, String pattern) {\\n        // Write your solution here\\n        \\n    }\\n}\",\"Python\":\"class Solution:\\n    def zSearch(self, text: str, pattern: str) -> list[int]:\\n        # Write your solution here\\n        pass\",\"JavaScript\":\"class Solution {\\n    zSearch(text, pattern) {\\n        // Write your solution here\\n        \\n    }\\n}\"}"
   },
   {
     "questionNumber": 355,

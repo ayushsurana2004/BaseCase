@@ -60,6 +60,7 @@ public class DataSeeder implements CommandLineRunner {
         String title,
         String slug,
         String leetcodeUrl,
+        String gfgUrl,
         String tufUrl,
         String description,
         String sampleInput,
@@ -215,6 +216,7 @@ public class DataSeeder implements CommandLineRunner {
                 q.setDifficulty(Difficulty.valueOf(item.difficulty()));
                 q.setDescription(item.description());
                 q.setLeetcodeUrl(item.leetcodeUrl());
+                q.setGfgUrl(item.gfgUrl());
                 q.setTufUrl(item.tufUrl());
                 q.setSampleInput(item.sampleInput());
                 q.setSampleOutput(item.sampleOutput());

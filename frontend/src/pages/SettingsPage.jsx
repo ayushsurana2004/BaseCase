@@ -43,6 +43,16 @@ export default function SettingsPage() {
                   <span className="text-xs font-bold text-indigo-600">{s.totalQuestions} Questions</span>
                 </div>
                 <p className="text-xs text-slate-500 mt-1">{s.description}</p>
+                {s.sourceUrl && (
+                  <a
+                    href={s.sourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-block text-xs font-semibold text-indigo-600 hover:underline mt-2"
+                  >
+                    Open Official Sheet →
+                  </a>
+                )}
               </div>
             ))}
           </div>

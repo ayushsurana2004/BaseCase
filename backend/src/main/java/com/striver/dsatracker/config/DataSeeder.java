@@ -100,7 +100,7 @@ public class DataSeeder implements CommandLineRunner {
         s180Sheet.setName("Striver's 180 - Master DSA Patterns");
         s180Sheet.setSlug("striver-180");
         s180Sheet.setDescription("High-yield interview patterns and curated SDE sheet problems.");
-        s180Sheet.setSourceUrl("https://takeuforward.org/interviews/strivers-sde-sheet-top-coding-interview-problems/");
+        s180Sheet.setSourceUrl("https://takeuforward.org/prep-hub/strivers-180-master-dsa-patterns?open=2217%2C2218");
         s180Sheet.setTotalQuestions(s180Items.size());
         s180Sheet = sheetRepository.save(s180Sheet);
 

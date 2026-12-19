@@ -63,7 +63,9 @@ public class DataSeeder implements CommandLineRunner {
         String tufUrl,
         String description,
         String sampleInput,
-        String sampleOutput
+        String sampleOutput,
+        String functionMeta,
+        String starterCode
     ) {}
 
     @Override
@@ -144,6 +146,8 @@ public class DataSeeder implements CommandLineRunner {
                 q.setTufUrl(item.tufUrl());
                 q.setSampleInput(item.sampleInput());
                 q.setSampleOutput(item.sampleOutput());
+                q.setFunctionMeta(item.functionMeta());
+                q.setStarterCode(item.starterCode());
                 return questionRepository.save(q);
             });
 

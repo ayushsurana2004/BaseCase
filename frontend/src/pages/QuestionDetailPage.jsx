@@ -78,6 +78,16 @@ export default function QuestionDetailPage() {
   const [submitting, setSubmitting] = useState(false);
   const [expandedCodeId, setExpandedCodeId] = useState(null);
 
+  const getStarterForLang = (d, lang) => {
+    if (d?.starterCode) {
+      try {
+        const parsed = JSON.parse(d.starterCode);
+        if (parsed[lang]) return parsed[lang];
+      } catch {}
+    }
+    return STARTER_CODE[lang] || '';
+  };
+
   const loadAll = async () => {
     setLoading(true);
     try {
@@ -87,6 +97,7 @@ export default function QuestionDetailPage() {
       setNotes(d.personalNotes || '');
       if (d.sampleInput) setStdin(d.sampleInput);
       if (d.sampleOutput) setExpectedOutput(d.sampleOutput);
+      setCode(getStarterForLang(d, editorLang));
     } finally {
       setLoading(false);
     }
@@ -98,7 +109,7 @@ export default function QuestionDetailPage() {
 
   const handleLangChange = (newLang) => {
     setEditorLang(newLang);
-    setCode(STARTER_CODE[newLang] || '');
+    setCode(getStarterForLang(detail, newLang));
     setExecResult(null);
     setShowHint(false);
   };

@@ -37,6 +37,12 @@ public class Question {
     @Column(name = "sample_output", columnDefinition = "TEXT")
     private String sampleOutput;
 
+    @Column(name = "function_meta", columnDefinition = "TEXT")
+    private String functionMeta;
+
+    @Column(name = "starter_code", columnDefinition = "TEXT")
+    private String starterCode;
+
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
     public String getTitle() { return title; }
@@ -57,4 +63,8 @@ public class Question {
     public void setSampleInput(String sampleInput) { this.sampleInput = sampleInput; }
     public String getSampleOutput() { return sampleOutput; }
     public void setSampleOutput(String sampleOutput) { this.sampleOutput = sampleOutput; }
+    public String getFunctionMeta() { return functionMeta; }
+    public void setFunctionMeta(String functionMeta) { this.functionMeta = functionMeta; }
+    public String getStarterCode() { return starterCode; }
+    public void setStarterCode(String starterCode) { this.starterCode = starterCode; }
 }

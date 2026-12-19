@@ -117,6 +117,7 @@ public class SheetService {
             sq.getQuestion().getTufUrl(),
             sq.getQuestion().getSampleInput(),
             sq.getQuestion().getSampleOutput(),
+            sq.getQuestion().getStarterCode(),
             p != null ? p.getStatus() : SolvingStatus.NOT_STARTED,
             p != null && p.isFavourite(),
             p != null && p.isNeedsRevision(),

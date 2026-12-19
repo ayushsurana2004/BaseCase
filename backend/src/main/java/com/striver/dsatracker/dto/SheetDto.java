@@ -61,6 +61,7 @@ public class SheetDto {
         String tufUrl,
         String sampleInput,
         String sampleOutput,
+        String starterCode,
         SolvingStatus status,
         boolean isFavourite,
         boolean needsRevision,

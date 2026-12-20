@@ -98,7 +98,12 @@ public class CodeExecutionService {
             }
         }
 
-        String hint = errorHintService.generateHint(result, req.language(), outcome.stderr(), outcome.compileOutput(), sq);
+        String hint;
+        if (aiReview != null && (aiReview.failingTestCase() != null || aiReview.suggestion() != null)) {
+            hint = aiReview.failingTestCase() != null ? aiReview.failingTestCase() : aiReview.suggestion();
+        } else {
+            hint = errorHintService.generateHint(result, req.language(), outcome.stderr(), outcome.compileOutput(), sq);
+        }
 
         boolean recorded = false;
         Integer attemptNumber = null;

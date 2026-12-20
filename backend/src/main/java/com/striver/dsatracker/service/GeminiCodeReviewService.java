@@ -4,6 +4,8 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.striver.dsatracker.entity.AttemptResult;
 import com.striver.dsatracker.entity.Question;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.*;
 import org.springframework.http.client.SimpleClientHttpRequestFactory;
@@ -15,6 +17,8 @@ import java.util.Map;
 
 @Service
 public class GeminiCodeReviewService {
+
+    private static final Logger log = LoggerFactory.getLogger(GeminiCodeReviewService.class);
 
     public record AiReviewResult(
         AttemptResult verdict,
@@ -124,8 +128,20 @@ public class GeminiCodeReviewService {
 
             ResponseEntity<String> resp = restTemplate.postForEntity(url, new HttpEntity<>(body, headers), String.class);
             JsonNode root = objectMapper.readTree(resp.getBody());
-            String text = root.path("candidates").path(0).path("content").path("parts").path(0).path("text").asText("");
-            if (text.isBlank()) return null;
+            JsonNode parts = root.path("candidates").path(0).path("content").path("parts");
+            String text = "";
+            if (parts.isArray()) {
+                for (JsonNode part : parts) {
+                    if (!part.path("thought").asBoolean(false)) {
+                        String t = part.path("text").asText("");
+                        if (!t.isBlank()) text = t;
+                    }
+                }
+            }
+            if (text.isBlank()) {
+                log.warn("Gemini returned empty response for {}", question.getSlug());
+                return null;
+            }
 
             String cleaned = text.trim();
             if (cleaned.startsWith("```")) {
@@ -143,6 +159,7 @@ public class GeminiCodeReviewService {
 
             return new AiReviewResult(verdict, tc, sc, opt, summary, failing.isBlank() ? null : failing, suggestion);
         } catch (Exception e) {
+            log.warn("Gemini code review failed for {}: {}", question.getSlug(), e.getMessage());
             return null;
         }
     }

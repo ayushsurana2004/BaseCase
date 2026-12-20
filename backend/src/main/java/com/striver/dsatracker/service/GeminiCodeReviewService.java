@@ -39,11 +39,11 @@ public class GeminiCodeReviewService {
     public GeminiCodeReviewService(
         ObjectMapper objectMapper,
         @Value("${app.gemini.api-key:}") String apiKey,
-        @Value("${app.gemini.model:gemini-2.5-flash}") String model
+        @Value("${app.gemini.model:gemini-3.5-flash-lite}") String model
     ) {
         this.objectMapper = objectMapper;
         this.apiKey = apiKey != null ? apiKey.trim() : "";
-        this.activeModel = model != null && !model.isBlank() ? model.trim() : "gemini-2.5-flash";
+        this.activeModel = model != null && !model.isBlank() ? model.trim() : "gemini-3.5-flash-lite";
 
         SimpleClientHttpRequestFactory rf = new SimpleClientHttpRequestFactory();
         rf.setConnectTimeout(5000);
@@ -169,7 +169,12 @@ public class GeminiCodeReviewService {
                         }
                     }
                     if (!supportsGenerate || !name.contains("gemini")) continue;
-                    if (name.contains("flash")) return name;
+                    if (name.contains("tts") || name.contains("image") || name.contains("nano-banana")
+                        || name.contains("transcribe") || name.contains("robotics") || name.contains("computer-use")) {
+                        continue;
+                    }
+                    if (name.equals("gemini-3.5-flash-lite") || name.equals("gemini-flash-latest")) return name;
+                    if (name.contains("flash") && fallback == null) fallback = name;
                     if (fallback == null) fallback = name;
                 }
             }

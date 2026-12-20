@@ -93,7 +93,8 @@ public class CodeExecutionService {
         if (req.submit()) {
             String compilerErr = !outcome.compileOutput().isBlank() ? outcome.compileOutput() : outcome.stderr();
             aiReview = geminiCodeReviewService.reviewSubmission(sq.getQuestion(), req.language(), req.code(), result, compilerErr);
-            if (aiReview != null && result == AttemptResult.ACCEPTED && aiReview.verdict() != AttemptResult.OTHER) {
+            if (aiReview != null && aiReview.verdict() != null
+                && result == AttemptResult.ACCEPTED && aiReview.verdict() != AttemptResult.OTHER) {
                 result = aiReview.verdict();
             }
         }

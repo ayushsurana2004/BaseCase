@@ -170,7 +170,7 @@ public class CodeExecutionService {
         Path bin = dir.resolve("main");
         Files.writeString(src, code, StandardCharsets.UTF_8);
 
-        ProcessResult comp = runProcess(dir, List.of("g++", "-std=c++17", "-O2", src.toString(), "-o", bin.toString()), "", 10);
+        ProcessResult comp = runProcess(dir, List.of("g++", "-std=c++17", src.toString(), "-o", bin.toString()), "", 30);
         if (comp == null) return null; // g++ not installed
         if (comp.timedOut() || comp.exitCode() != 0) {
             return new RunOutcome(AttemptResult.COMPILATION_ERROR, "", "", comp.stderr() + comp.stdout(), comp.exitCode());
@@ -189,7 +189,7 @@ public class CodeExecutionService {
         Path src = dir.resolve("Main.java");
         Files.writeString(src, code, StandardCharsets.UTF_8);
 
-        ProcessResult comp = runProcess(dir, List.of("javac", src.toString()), "", 10);
+        ProcessResult comp = runProcess(dir, List.of("javac", src.toString()), "", 30);
         if (comp == null) return null;
         if (comp.timedOut() || comp.exitCode() != 0) {
             return new RunOutcome(AttemptResult.COMPILATION_ERROR, "", "", comp.stderr() + comp.stdout(), comp.exitCode());

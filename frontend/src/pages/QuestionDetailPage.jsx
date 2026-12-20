@@ -786,6 +786,64 @@ export default function QuestionDetailPage() {
                 </div>
               )}
 
+              {(execResult.aiSummary || execResult.aiFailingTestCase || execResult.aiSuggestion) && (
+                <div className="p-3.5 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 space-y-2.5 text-xs">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="font-semibold text-slate-900 dark:text-white">
+                      AI Code Review
+                    </span>
+                    <div className="flex flex-wrap items-center gap-1.5 font-mono text-[11px]">
+                      {execResult.aiTimeComplexity && (
+                        <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-zinc-800 text-slate-700 dark:text-zinc-200">
+                          Time: {execResult.aiTimeComplexity}
+                        </span>
+                      )}
+                      {execResult.aiSpaceComplexity && (
+                        <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-zinc-800 text-slate-700 dark:text-zinc-200">
+                          Space: {execResult.aiSpaceComplexity}
+                        </span>
+                      )}
+                      {execResult.aiOptimal !== null && execResult.aiOptimal !== undefined && (
+                        <span
+                          className={`px-2 py-0.5 rounded font-semibold ${
+                            execResult.aiOptimal
+                              ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300'
+                              : 'bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300'
+                          }`}
+                        >
+                          {execResult.aiOptimal ? 'Optimal' : 'Can Optimize'}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  {execResult.aiSummary && (
+                    <p className="text-slate-700 dark:text-zinc-300 leading-relaxed">
+                      {execResult.aiSummary}
+                    </p>
+                  )}
+
+                  {execResult.aiFailingTestCase && (
+                    <div className="p-2.5 rounded-lg bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60 text-amber-900 dark:text-amber-200 space-y-1">
+                      <div className="font-semibold flex items-center gap-1.5">
+                        <Lightbulb className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+                        Hint — Failing Test Case
+                      </div>
+                      <pre className="font-mono text-[11px] whitespace-pre-wrap overflow-x-auto">
+                        {execResult.aiFailingTestCase}
+                      </pre>
+                    </div>
+                  )}
+
+                  {execResult.aiSuggestion && (
+                    <div className="text-slate-600 dark:text-zinc-400 leading-relaxed">
+                      <span className="font-semibold text-slate-800 dark:text-zinc-200">Suggestion: </span>
+                      {execResult.aiSuggestion}
+                    </div>
+                  )}
+                </div>
+              )}
+
               {execResult.compileOutput && (
                 <div>
                   <div className="text-[11px] font-semibold text-rose-600 mb-1">Compiler Output</div>

@@ -20,6 +20,12 @@ public class CodeExecutionDto {
         Integer exitCode,
         String hint,
         boolean attemptRecorded,
-        Integer attemptNumber
+        Integer attemptNumber,
+        String aiSummary,
+        String aiTimeComplexity,
+        String aiSpaceComplexity,
+        Boolean aiOptimal,
+        String aiFailingTestCase,
+        String aiSuggestion
     ) {}
 }

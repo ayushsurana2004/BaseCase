@@ -42,6 +42,7 @@ public class CodeExecutionService {
     private final SheetQuestionRepository sheetQuestionRepository;
     private final AttemptService attemptService;
     private final ErrorHintService errorHintService;
+    private final GeminiCodeReviewService geminiCodeReviewService;
     private final ObjectMapper objectMapper;
     private final RestTemplate restTemplate;
     private final String wandboxUrl;
@@ -50,12 +51,14 @@ public class CodeExecutionService {
         SheetQuestionRepository sheetQuestionRepository,
         AttemptService attemptService,
         ErrorHintService errorHintService,
+        GeminiCodeReviewService geminiCodeReviewService,
         ObjectMapper objectMapper,
         @Value("${app.runner.wandbox-url:https://wandbox.org/api/compile.json}") String wandboxUrl
     ) {
         this.sheetQuestionRepository = sheetQuestionRepository;
         this.attemptService = attemptService;
         this.errorHintService = errorHintService;
+        this.geminiCodeReviewService = geminiCodeReviewService;
         this.objectMapper = objectMapper;
         this.restTemplate = new RestTemplate();
         this.wandboxUrl = wandboxUrl;
@@ -66,7 +69,9 @@ public class CodeExecutionService {
             .orElseThrow(() -> new ResourceNotFoundException("Sheet question not found: " + sheetQuestionId));
 
         String wrappedCode = wrapWithDriverIfNeeded(req.language(), req.code(), sq.getQuestion().getFunctionMeta());
-        String stdin = req.stdin() != null ? req.stdin() : "";
+        String stdin = (req.stdin() != null && !req.stdin().isBlank())
+            ? req.stdin()
+            : (req.submit() && sq.getQuestion().getSampleInput() != null ? sq.getQuestion().getSampleInput() : "");
 
         RunOutcome outcome = tryLocalExecution(req.language(), wrappedCode, stdin);
         if (outcome == null) {
@@ -74,10 +79,23 @@ public class CodeExecutionService {
         }
 
         AttemptResult result = outcome.result();
-        if (result == AttemptResult.ACCEPTED && req.expectedOutput() != null && !req.expectedOutput().isBlank()) {
+        String effectiveExpected = (req.expectedOutput() != null && !req.expectedOutput().isBlank())
+            ? req.expectedOutput()
+            : (req.submit() && (req.stdin() == null || req.stdin().isBlank()) ? sq.getQuestion().getSampleOutput() : null);
+
+        if (result == AttemptResult.ACCEPTED && effectiveExpected != null && !effectiveExpected.isBlank()) {
             String actualNorm = normalize(outcome.stdout());
-            String expectedNorm = normalize(req.expectedOutput());
+            String expectedNorm = normalize(effectiveExpected);
             result = actualNorm.equals(expectedNorm) ? AttemptResult.ACCEPTED : AttemptResult.WRONG_ANSWER;
+        }
+
+        GeminiCodeReviewService.AiReviewResult aiReview = null;
+        if (req.submit()) {
+            String compilerErr = !outcome.compileOutput().isBlank() ? outcome.compileOutput() : outcome.stderr();
+            aiReview = geminiCodeReviewService.reviewSubmission(sq.getQuestion(), req.language(), req.code(), result, compilerErr);
+            if (aiReview != null && result == AttemptResult.ACCEPTED && aiReview.verdict() != AttemptResult.OTHER) {
+                result = aiReview.verdict();
+            }
         }
 
         String hint = errorHintService.generateHint(result, req.language(), outcome.stderr(), outcome.compileOutput(), sq);
@@ -85,7 +103,8 @@ public class CodeExecutionService {
         boolean recorded = false;
         Integer attemptNumber = null;
         if (req.submit() && result != AttemptResult.OTHER) {
-            String note = hint != null ? "In-app run • " + hint : "In-app run passed";
+            // Only record execution verdict and submitted code in DB; AI review details stay transient.
+            String note = result == AttemptResult.ACCEPTED ? "In-app submit passed" : "In-app submit failed (" + result + ")";
             AttemptItemDto saved = attemptService.recordAttempt(
                 userId,
                 sheetQuestionId,
@@ -103,7 +122,13 @@ public class CodeExecutionService {
             outcome.exitCode(),
             hint,
             recorded,
-            attemptNumber
+            attemptNumber,
+            aiReview != null ? aiReview.summary() : null,
+            aiReview != null ? aiReview.timeComplexity() : null,
+            aiReview != null ? aiReview.spaceComplexity() : null,
+            aiReview != null ? aiReview.isOptimal() : null,
+            aiReview != null ? aiReview.failingTestCase() : null,
+            aiReview != null ? aiReview.suggestion() : null
         );
     }
 

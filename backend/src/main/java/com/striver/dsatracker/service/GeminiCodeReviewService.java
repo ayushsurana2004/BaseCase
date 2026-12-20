@@ -34,7 +34,7 @@ public class GeminiCodeReviewService {
     private final ObjectMapper objectMapper;
     private final RestTemplate restTemplate;
     private final String apiKey;
-    private final String model;
+    private volatile String activeModel;
 
     public GeminiCodeReviewService(
         ObjectMapper objectMapper,
@@ -43,7 +43,7 @@ public class GeminiCodeReviewService {
     ) {
         this.objectMapper = objectMapper;
         this.apiKey = apiKey != null ? apiKey.trim() : "";
-        this.model = model != null && !model.isBlank() ? model.trim() : "gemini-2.5-flash";
+        this.activeModel = model != null && !model.isBlank() ? model.trim() : "gemini-2.5-flash";
 
         SimpleClientHttpRequestFactory rf = new SimpleClientHttpRequestFactory();
         rf.setConnectTimeout(5000);
@@ -119,19 +119,18 @@ public class GeminiCodeReviewService {
         );
 
         try {
-            return callGemini(model, prompt, question.getSlug());
+            return callGemini(activeModel, prompt, question.getSlug());
         } catch (HttpStatusCodeException ex) {
-            if ((ex.getStatusCode().value() == 404 || ex.getStatusCode().value() == 400)
-                && !"gemini-2.0-flash".equals(model)) {
-                try {
-                    return callGemini("gemini-2.0-flash", prompt, question.getSlug());
-                } catch (Exception fallbackEx) {
-                    log.warn("Gemini fallback failed for {}: {}", question.getSlug(), fallbackEx.getMessage());
-                    return new AiReviewResult(
-                        null, null, null, null,
-                        "AI review unavailable (" + ex.getStatusCode().value() + "). Only local compiler check ran.",
-                        null, null
-                    );
+            if (ex.getStatusCode().value() == 404 || ex.getStatusCode().value() == 400) {
+                String discovered = discoverFlashModel();
+                if (discovered != null && !discovered.equals(activeModel)) {
+                    try {
+                        AiReviewResult res = callGemini(discovered, prompt, question.getSlug());
+                        activeModel = discovered;
+                        return res;
+                    } catch (Exception fallbackEx) {
+                        log.warn("Gemini discovered model {} failed for {}: {}", discovered, question.getSlug(), fallbackEx.getMessage());
+                    }
                 }
             }
             log.warn("Gemini HTTP error {} for {}: {}", ex.getStatusCode().value(), question.getSlug(), ex.getResponseBodyAsString());
@@ -147,6 +146,37 @@ public class GeminiCodeReviewService {
                 "AI review unavailable (" + e.getClass().getSimpleName() + "). Only local compiler check ran.",
                 null, null
             );
+        }
+    }
+
+    private String discoverFlashModel() {
+        try {
+            String url = "https://generativelanguage.googleapis.com/v1beta/models?key=" + apiKey;
+            ResponseEntity<String> resp = restTemplate.getForEntity(url, String.class);
+            JsonNode models = objectMapper.readTree(resp.getBody()).path("models");
+            String fallback = null;
+            if (models.isArray()) {
+                for (JsonNode m : models) {
+                    String name = m.path("name").asText("").replaceFirst("^models/", "");
+                    JsonNode methods = m.path("supportedGenerationMethods");
+                    boolean supportsGenerate = false;
+                    if (methods.isArray()) {
+                        for (JsonNode meth : methods) {
+                            if ("generateContent".equals(meth.asText())) {
+                                supportsGenerate = true;
+                                break;
+                            }
+                        }
+                    }
+                    if (!supportsGenerate || !name.contains("gemini")) continue;
+                    if (name.contains("flash")) return name;
+                    if (fallback == null) fallback = name;
+                }
+            }
+            return fallback;
+        } catch (Exception e) {
+            log.warn("Failed to list Gemini models: {}", e.getMessage());
+            return null;
         }
     }
 

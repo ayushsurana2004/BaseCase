@@ -4,8 +4,10 @@ import com.striver.dsatracker.dto.AuthDto.*;
 import com.striver.dsatracker.entity.User;
 import com.striver.dsatracker.service.AuthService;
 import jakarta.validation.Valid;
+import org.springframework.http.HttpStatus;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.server.ResponseStatusException;
 
 @RestController
 @RequestMapping("/api/auth")
@@ -39,6 +41,9 @@ public class AuthController {
 
     @GetMapping("/me")
     public UserDto me(@AuthenticationPrincipal User user) {
+        if (user == null) {
+            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Session expired. Please sign in again.");
+        }
         return new UserDto(user.getId(), user.getName(), user.getEmail());
     }
 }

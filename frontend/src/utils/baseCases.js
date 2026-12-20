@@ -219,18 +219,15 @@ export function buildBaseCasesForQuestion(detail) {
     cases.push({ label, stdin: clean, expected: (expected || '').trim(), isSample });
   };
 
-  if (detail.sampleInput) {
+  // Include ALL examples from the problem description with their exact input & expected output
+  const examples = parseExamplesFromDescription(detail.description);
+  if (examples.length > 0) {
+    examples.forEach((ex, i) => {
+      addCase(`Ex ${i + 1}`, ex.input, ex.output, true);
+    });
+  } else if (detail.sampleInput) {
     addCase('Sample', detail.sampleInput, detail.sampleOutput || '', true);
   }
-
-  // Add Example 2 (and Example 3 if present) from description when distinct
-  const examples = parseExamplesFromDescription(detail.description);
-  examples.forEach((ex, i) => {
-    if (i === 0 && detail.sampleInput) return;
-    if (cases.length < 3) {
-      addCase(`Ex ${i + 1}`, ex.input, ex.output, true);
-    }
-  });
 
   const params = detectParamKinds(detail);
   if (params.length === 0 || params.some((p) => p.kind === 'unknown')) {

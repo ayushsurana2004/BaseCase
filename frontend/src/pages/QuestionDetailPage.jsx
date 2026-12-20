@@ -129,8 +129,14 @@ export default function QuestionDetailPage() {
       setDetail(d);
       setHistory(h);
       setNotes(d.personalNotes || '');
-      if (d.sampleInput) setStdin(d.sampleInput);
-      if (d.sampleOutput) setExpectedOutput(d.sampleOutput);
+      const initialCases = buildBaseCasesForQuestion(d);
+      if (initialCases.length > 0 && initialCases[0].isSample) {
+        setStdin(initialCases[0].stdin);
+        setExpectedOutput(initialCases[0].expected || '');
+      } else {
+        if (d.sampleInput) setStdin(d.sampleInput);
+        if (d.sampleOutput) setExpectedOutput(d.sampleOutput);
+      }
       setCode(getStarterForLang(d, editorLang));
       api.getEditorial(id).then(setEditorial).catch(() => {});
     } finally {
